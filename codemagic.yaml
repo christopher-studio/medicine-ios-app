@@ -1,5 +1,13 @@
-# Codemagic CI — お薬ガイド (medicine-guide) unsigned build.
-# Fallback route for capability-gap C1 (primary route: Xcode Cloud).
+# Codemagic CI — お薬ガイド (medicine-guide).
+# ios-unsigned: fallback route for capability-gap C1 (primary route was
+# Xcode Cloud) — proves the build passes without signing.
+# ios-testflight: signed App Store build + TestFlight upload (L27-1).
+# Signing is managed automatically by Codemagic through the App Store
+# Connect integration named "codemagic" (API key with certificate /
+# profile creation delegated to Codemagic; do NOT pre-create a
+# distribution certificate from another machine — its private key
+# would not be in Codemagic's keychain, and distribution certificates
+# are limited to 2 per account).
 # Goal of this workflow: prove the iOS build passes end-to-end WITHOUT
 # code signing (the GitHub Actions macOS runners kept failing on
 # capacity). Web assets are committed under ios/App/App/public, so no
@@ -48,3 +56,50 @@ workflows:
     artifacts:
       - $CM_BUILD_DIR/DerivedData/Build/Products/Release-iphoneos/App.app
       - $CM_BUILD_DIR/xcodebuild.log
+  ios-testflight:
+    name: iOS TestFlight build (signed)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    # Manual start only (no triggering: block) — a TestFlight upload
+    # must never happen as a side effect of a push.
+    integrations:
+      # Name must match the App Store Connect integration registered
+      # in Codemagic (Key ID 56SW45CYAC, Team 8QRTMXPL8G).
+      app_store_connect: codemagic
+    environment:
+      # Automatic code signing: Codemagic fetches or creates the
+      # distribution certificate and the App Store provisioning
+      # profile for this bundle ID via the integration above.
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: io.github.christopherstudio.medicine
+      vars:
+        APP_STORE_APP_ID: "6852680026"
+        BUNDLE_ID: io.github.christopherstudio.medicine
+    scripts:
+      - name: Install Node dependencies (Podfile reads node_modules)
+        script: |
+          npm ci
+      - name: Install CocoaPods dependencies
+        script: |
+          cd ios/App && pod install
+      - name: Set build number (unique per Codemagic build counter)
+        script: |
+          cd ios/App
+          agvtool new-version -all "$BUILD_NUMBER"
+      - name: Build signed IPA for App Store
+        script: |
+          xcode-project build-ipa \
+            --workspace ios/App/App.xcworkspace \
+            --scheme App \
+            --config Release
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        # After the first successful upload, an internal test group
+        # can be pinned here, e.g.:
+        # beta_groups:
+        #   - Internal
