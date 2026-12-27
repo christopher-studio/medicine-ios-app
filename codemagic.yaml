@@ -3,7 +3,12 @@
 # Goal of this workflow: prove the iOS build passes end-to-end WITHOUT
 # code signing (the GitHub Actions macOS runners kept failing on
 # capacity). Web assets are committed under ios/App/App/public, so no
-# npm/Capacitor sync step is needed before the Xcode build.
+# Capacitor sync step is needed before the Xcode build — but `npm ci`
+# IS required: ios/App/Podfile require_relative's
+# node_modules/@capacitor/ios/scripts/pods_helpers and every Capacitor
+# pod is path-based into node_modules, which is gitignored and absent
+# from a fresh checkout. (First build 2026-12-27 failed at pod install
+# for exactly this reason.)
 workflows:
   ios-unsigned:
     name: iOS unsigned build
@@ -17,6 +22,9 @@ workflows:
           include: true
           source: true
     scripts:
+      - name: Install Node dependencies (Podfile reads node_modules)
+        script: |
+          npm ci
       - name: Install CocoaPods dependencies
         script: |
           cd ios/App && pod install
