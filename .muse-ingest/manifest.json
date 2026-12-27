@@ -1,9 +1,0 @@
-{
- "target": "assets-src/splash.png",
- "sha256": "2a10eff461575f18a757ea6fd631ef771894a615c66957086d0b8c59903c72ce",
- "parts": [
-  ".muse-ingest/chunks/assets-src_splash.png.part000.b64",
-  ".muse-ingest/chunks/assets-src_splash.png.part001.b64",
-  ".muse-ingest/chunks/assets-src_splash.png.part002.b64"
- ]
-}
