@@ -1,0 +1,150 @@
+name: iOS build (unsigned)
+
+# Test-build pipeline for the MEDICINE (お薬ガイド) Capacitor app.
+#
+# This repo intentionally does NOT contain the app's web assets (www/ is
+# ~317 MB). At build time the workflow checks out the public website
+# repository next to this one and assembles www/ from it, following the
+# exact file list in bundle/bundle-files.json (see tools/assemble.cjs).
+# The website checkout is PINNED to the site commit recorded in
+# bundle/bundle-meta.json (written by tools/build-bundle-list.cjs when
+# the list is regenerated), so site updates after the list was made can
+# no longer drift the build. If the pinned tree itself disagrees with
+# the list, assembly still fails loudly.
+#
+# Everything is UNSIGNED: CODE_SIGNING_ALLOWED=NO on every xcodebuild
+# invocation. No Apple Developer account / certificates are used.
+# Signing, provisioning and App Store Connect upload are added later,
+# once the Apple Developer Program enrollment exists (owner decision).
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+# Runner pinning (2026-12-26, from LEARNING-2026-12-26.md area 4):
+# `macos-latest` floats and `macos-14` was retired on 2026-11-02, so the
+# image is pinned to macos-15 with an explicit Xcode 26.x selection
+# (macos-15 defaults to Xcode 16.4, whose SDK Apple rejects for uploads
+# from 2026-04-28). The simulator build uses a generic destination so
+# it does not depend on which simulator models a given image ships.
+# One build at a time: queued duplicates only fight over the same
+# scarce macOS arm64 capacity.
+concurrency:
+  group: ios-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - name: Checkout app repo
+        uses: actions/checkout@v4
+        with:
+          path: app
+
+      - name: Read pinned website commit
+        id: bundlepin
+        run: |
+          node <<'EOF'
+          const fs = require('fs');
+          const meta = JSON.parse(fs.readFileSync('app/bundle/bundle-meta.json', 'utf8'));
+          if (!meta.siteSha) {
+            console.error('bundle/bundle-meta.json has no siteSha — regenerate the bundle list with tools/build-bundle-list.cjs');
+            process.exit(1);
+          }
+          console.log('website repo pinned at ' + meta.siteSha + ' (list generated ' + meta.generatedAt + ')');
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'site_sha=' + meta.siteSha + '\n');
+          EOF
+
+      - name: Checkout website repo (asset source, pinned)
+        uses: actions/checkout@v4
+        with:
+          repository: christopher-studio/christopher-studio.github.io
+          ref: ${{ steps.bundlepin.outputs.site_sha }}
+          path: site
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: Select Xcode 26.x
+        run: |
+          latest26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$latest26" ]; then
+            echo "No Xcode 26.x on this runner image; available:"
+            ls -d /Applications/Xcode_*.app || true
+            exit 1
+          fi
+          echo "Selecting $latest26"
+          sudo xcode-select -s "$latest26"
+          xcodebuild -version
+
+      - name: Install dependencies
+        working-directory: app
+        run: npm ci
+
+      - name: Assemble www/ from the website checkout
+        working-directory: app
+        run: node tools/assemble.cjs --site ../site
+
+      - name: Sync web assets into the iOS project
+        working-directory: app
+        run: npx cap sync ios
+
+      - name: Show available simulators
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available
+
+      - name: Build for iOS Simulator (unsigned)
+        working-directory: app/ios/App
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build 2>&1 | tee "$RUNNER_TEMP/xcodebuild-sim.log"
+
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-logs
+          path: |
+            ${{ runner.temp }}/xcodebuild-sim.log
+          if-no-files-found: ignore
+
+      - name: Archive (unsigned)
+        working-directory: app/ios/App
+        run: |
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/MEDICINE.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            archive
+
+      - name: Package the unsigned app bundle from the archive
+        run: |
+          cd "$RUNNER_TEMP/MEDICINE.xcarchive/Products/Applications"
+          zip -r "$RUNNER_TEMP/MEDICINE-unsigned-app.zip" App.app
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: medicine-ios-unsigned
+          path: |
+            ${{ runner.temp }}/MEDICINE-unsigned-app.zip
+          if-no-files-found: error
