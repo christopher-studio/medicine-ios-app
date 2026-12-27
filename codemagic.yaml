@@ -2,12 +2,19 @@
 # ios-unsigned: fallback route for capability-gap C1 (primary route was
 # Xcode Cloud) — proves the build passes without signing.
 # ios-testflight: signed App Store build + TestFlight upload (L27-1).
-# Signing is managed automatically by Codemagic through the App Store
-# Connect integration named "codemagic" (API key with certificate /
-# profile creation delegated to Codemagic; do NOT pre-create a
-# distribution certificate from another machine — its private key
-# would not be in Codemagic's keychain, and distribution certificates
-# are limited to 2 per account).
+# Signing files are created during the build by the Codemagic CLI
+# tools (app-store-connect fetch-signing-files --create) using the
+# App Store Connect integration named "codemagic". Do NOT use the
+# `ios_signing` environment block here: it only FETCHES signing files
+# that already exist in the Apple Developer portal, and the first
+# signed build (2026-12-27) failed with "No matching profiles found"
+# because the account had 0 certificates / 0 profiles. The --create
+# flag makes the CLI create the distribution certificate and the App
+# Store provisioning profile via the ASC API on first run and fetch
+# them on later runs. Also do NOT pre-create a distribution
+# certificate from another machine — its private key would not be in
+# Codemagic's keychain, and distribution certificates are limited to
+# 2 per account.
 # Goal of this workflow: prove the iOS build passes end-to-end WITHOUT
 # code signing (the GitHub Actions macOS runners kept failing on
 # capacity). Web assets are committed under ios/App/App/public, so no
@@ -67,15 +74,14 @@ workflows:
       # in Codemagic (Key ID 56SW45CYAC, Team 8QRTMXPL8G).
       app_store_connect: codemagic
     environment:
-      # Automatic code signing: Codemagic fetches or creates the
-      # distribution certificate and the App Store provisioning
-      # profile for this bundle ID via the integration above.
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: io.github.christopherstudio.medicine
+      # No `ios_signing` block on purpose: signing is set up by the
+      # CLI steps in `scripts` below (fetch-signing-files --create),
+      # which can CREATE the certificate/profile via the integration
+      # above. The integration also supplies the ASC API credentials
+      # to the Codemagic CLI tools.
       vars:
         APP_STORE_APP_ID: "6852680026"
-        BUNDLE_ID: io.github.christopherstudio.medicine
+        APP_BUNDLE_ID: io.github.christopherstudio.medicine
     scripts:
       - name: Install Node dependencies (Podfile reads node_modules)
         script: |
@@ -83,6 +89,20 @@ workflows:
       - name: Install CocoaPods dependencies
         script: |
           cd ios/App && pod install
+      - name: Set up keychain for code signing
+        script: |
+          keychain initialize
+      - name: Fetch or create signing files (certificate + App Store profile)
+        script: |
+          app-store-connect fetch-signing-files "$APP_BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --create
+      - name: Add signing certificate to keychain
+        script: |
+          keychain add-certificates
+      - name: Apply provisioning profiles to Xcode project
+        script: |
+          xcode-project use-profiles
       - name: Set build number (unique per Codemagic build counter)
         script: |
           cd ios/App
