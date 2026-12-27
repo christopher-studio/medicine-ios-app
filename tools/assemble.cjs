@@ -40,6 +40,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const { applyStandaloneTransform } = require('./standalone-transform.cjs');
 const { buildDataFoundation } = require('./data-foundation.cjs');
+const { buildAppExtras } = require('./app-extras.cjs');
 const { injectNativeShell } = require('./inject-native-shell.cjs');
 
 const root = path.join(__dirname, '..');
@@ -149,23 +150,33 @@ console.log('standalone transform: ' + transformReport.pages.length + ' pages ch
 const shell = injectNativeShell(outDir, path.join(root, 'native', 'native-shell.js'));
 console.log('native shell: ' + JSON.stringify(shell));
 
-const dfTag = '<script src="data-foundation.js"></script>';
-fs.copyFileSync(path.join(root, 'native', 'data-foundation.js'), path.join(outDir, 'medicine-guide', 'data-foundation.js'));
+const appModules = ['data-foundation.js', 'safety-info.js', 'disclaimer.js'];
+for (const m of appModules) {
+  fs.copyFileSync(path.join(root, 'native', m), path.join(outDir, 'medicine-guide', m));
+}
 let dfInjected = 0;
 for (const entry of fs.readdirSync(path.join(outDir, 'medicine-guide'))) {
   if (!/\.html?$/i.test(entry)) continue;
   const p = path.join(outDir, 'medicine-guide', entry);
-  const html = fs.readFileSync(p, 'utf8');
-  if (html.includes('data-foundation.js')) continue;
-  if (html.includes('</body>')) {
-    fs.writeFileSync(p, html.replace('</body>', dfTag + '\n</body>'));
-    dfInjected++;
+  let html = fs.readFileSync(p, 'utf8');
+  let changed = false;
+  for (const m of appModules) {
+    if (html.includes(m)) continue;
+    if (html.includes('</body>')) {
+      html = html.replace('</body>', '<script src="' + m + '"></script>\n</body>');
+      changed = true;
+    }
   }
+  if (changed) { fs.writeFileSync(p, html); dfInjected++; }
 }
-console.log('data-foundation module injected into ' + dfInjected + ' pages');
+console.log('app modules (' + appModules.join(', ') + ') injected into ' + dfInjected + ' pages');
 
 // --- data foundation build ---------------------------------------------------------
 const df = buildDataFoundation(outDir);
 console.log('data foundation: ' + JSON.stringify(df));
+
+// --- app extras build (safety info + disclaimer, PLAN §6 step 2) -------------------
+const extras = buildAppExtras(outDir);
+console.log('app extras: ' + JSON.stringify(extras));
 
 console.log('\nassemble complete: www/ ready at ' + outDir);

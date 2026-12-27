@@ -1,0 +1,822 @@
+{
+ "generatedAt": "2026-12-27",
+ "source": "DailyMed SPL (NLM) — label-verbatim excerpts, sentence-extracted",
+ "records": {
+  "dextromethorphan": {
+   "name": "Dextromethorphan",
+   "src": {
+    "setid": "9a31b331-fbd3-42de-836b-1c3bb305419b",
+    "title": "LONG ACTING COUGH SOFTGELS (DEXTROMETHORPHAN HYDROBROMIDE) CAPSULE, LIQUID FILLED [CHAIN DRUG MARKETING ASSOCIATION, INC.]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Overdose warning: In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "acetaminophen": {
+   "name": "Acetaminophen",
+   "src": {
+    "setid": "2c69ba78-dee4-4bac-b247-21eb561ee38b",
+    "title": "REGULAR STRENGTH PAIN RELIEF (ACETAMINOPHEN) CAPSULE, LIQUID FILLED [BELMORA LLC]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Overdose warning In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222). do not take more than directed ( see overdose warning) adults and children 12 years and over .",
+    "seekCare": "rash If a skin reaction occurs, stop use and seek medical help right away."
+   }
+  },
+  "ibuprofen": {
+   "name": "Ibuprofen",
+   "src": {
+    "setid": "d6460cc3-c207-44e0-bf78-ad6fef055ed5",
+    "title": "GOOD SENSE IBUPROFEN (IBUPROFEN) TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222).",
+    "seekCare": "blisters If an allergic reaction occurs, stop use and seek medical help right away."
+   }
+  },
+  "naproxen": {
+   "name": "Naproxen",
+   "src": {
+    "setid": "c4909e43-57ba-44bc-a234-a02cc884891c",
+    "title": "ALL DAY PAIN RELIEF (NAPROXEN SODIUM) TABLET, FILM COATED [WALMART INC.]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "seekCare": "Symptoms may include: blisters rash shock hives asthma (wheezing) skin reddening facial swelling If an allergic reaction occurs, stop use and seek medical help right away."
+   }
+  },
+  "aspirin": {
+   "name": "Aspirin",
+   "src": {
+    "setid": "f837c31f-24e5-a8df-e053-6394a90a0b36",
+    "title": "THOMPSON EXTRA STRENGTH NON-ASPIRIN (ACETAMINOPHEN) TABLET THOMPSON EXTRA STRENGTH NON-ASPIRIN (ACETAMINOPHEN) TABLET, FILM COATED [THOMPSON]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Overdose warning: In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222). Directions do not use more than directed (see overdose warning) ​Adults and children: (12 years and over) take 2 tablets every 6 hours while symptoms last do not take more than 6 tablets in 24 hours, unless directed by a doctor do not take for more than 10 days unless directed by a doctor Children under 12 years: Ask a doctor Other information store at room temperature 59º-86ºF (15º-30ºC) tamper-e",
+    "seekCare": "Symptoms may include: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away."
+   }
+  },
+  "diclofenac_gel": {
+   "name": "Diclofenac",
+   "src": {
+    "setid": "c933eaad-ba53-4130-90db-a66f89dfc29f",
+    "title": "DICLOFENAC SODIUM DELAYED RELEASE (DICLOFENAC SODIUM) TABLET, DELAYED RELEASE [PREFERRED PHARMACEUTICALS INC.]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Symptoms following acute NSAID overdosages have been typically limited to lethargy, drowsiness, nausea, vomiting, and epigastric pain, which have been generally reversible with supportive care. Gastrointestinal bleeding has occurred. Hypertension, acute renal failure, respiratory depression and coma have occurred, but were rare. (see WARNINGS; Cardiovascular Thrombotic Events, Gastrointestinal Bleeding, Ulceration, and Perforation, Hypertension, Renal Toxicity and Hyperkalemia) . Manage patients with symptomatic and supportive care following an NSAID overdosage. There are no specific antidotes."
+   }
+  },
+  "guaifenesin": {
+   "name": "Guaifenesin",
+   "src": {
+    "setid": "00c40e3b-6962-dfb4-e063-6294a90afec6",
+    "title": "GUAIFENESIN TABLET [SAM'S WEST INC]",
+    "published": "Dec 22, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "ask a health professional before use In case of overdose, get medical help or contact a Poison Control Center right away (1-800-222-1222)."
+   }
+  },
+  "loratadine": {
+   "name": "Loratadine",
+   "src": {
+    "setid": "836f566c-0296-408a-ad2a-6a77e1855218",
+    "title": "ALLERGY RELIEF (LORATADINE) TABLET [PREFERRED PHARMACEUTICALS INC.]",
+    "published": "Dec 17, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "seekCare": "Seek medical help right away."
+   }
+  },
+  "pseudoephedrine": {
+   "name": "Pseudoephedrine",
+   "src": {
+    "setid": "c05d7e27-6821-468f-b27d-9c0b02a07b0f",
+    "title": "SUDAFED SINUS CONGESTION (PSEUDOEPHEDRINE HYDROCHLORIDE) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "cetirizine": {
+   "name": "Cetirizine",
+   "src": {
+    "setid": "41d7af88-87b4-370e-e063-6294a90a8af6",
+    "title": "CETIRIZINE HYDROCHLORIDE SOLUTION [BIONPHARMA INC.]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Overdosage has been reported with cetirizine hydrochloride. In one adult patient who took 150 mg of cetirizine hydrochloride, the patient was somnolent but did not display any other clinical signs or abnormal blood chemistry or hematology results. In an 18 month old pediatric patient who took an overdose of cetirizine hydrochloride (approximately 180 mg), restlessness and irritability were observed initially; this was followed by drowsiness. Should overdose occur, treatment should be symptomatic or supportive, taking into account any concomitantly ingested medications. There is no known specific antidote to cetirizine hydrochloride."
+   }
+  },
+  "fexofenadine": {
+   "name": "Fexofenadine",
+   "src": {
+    "setid": "53e87aa4-9db3-9ded-e063-6294a90a319e",
+    "title": "FEXOFENADINE HYDROCHLORIDE TABLET [YYBA CORP]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "seekCare": "Seek medical help right away."
+   }
+  },
+  "chlorpheniramine": {
+   "name": "Chlorpheniramine",
+   "src": {
+    "setid": "b3d5d161-8d4c-f1bb-e053-2a95a90a5bc5",
+    "title": "MEDIQUE CHLORPHEN (CHLORPHENIRAMINE MALEATE) TABLET [UNIFIRST FIRST AID CORPORATION]",
+    "published": "Dec 22, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center (1-800-222-1222) right away."
+   }
+  },
+  "omeprazole": {
+   "name": "Omeprazole",
+   "src": {
+    "setid": "9cdde58a-ae8a-451f-92cf-cab178e4ba92",
+    "title": "OMEPRAZOLE SODIUM BICARBONATE CAPSULE [CIPLA USA INC.]",
+    "published": "Dec 14, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose of omeprazole and sodium bicarbonate capsules, take it as soon as you remember. If it is almost time for your next dose, do not take the missed dose.",
+    "overdosage": "If over-exposure occurs, call your Poison Control Center at 1-800-222-1222 for current information on the management of poisoning or overdosage. Omeprazole Reports have been received of overdosage with omeprazole in humans. Doses ranged up to 2400 mg (120 times the usual recommended clinical dose). Manifestations were variable, but included confusion, drowsiness, blurred vision, tachycardia, nausea, vomiting, diaphoresis, flushing, headache, dry mouth, and other adverse reactions similar to those seen in clinical experience with the recommended dosage [see Adverse Reactions ( 6)] . Symptoms were transient, and no serious clinical outcome has been reported when omeprazole was taken alone.",
+    "seekCare": "If over-exposure occurs, call your Poison Control Center at 1-800-222-1222 for current information on the management of poisoning or overdosage."
+   }
+  },
+  "diphenhydramine": {
+   "name": "Diphenhydramine",
+   "src": {
+    "setid": "10d478ff-ddc6-45da-87ff-cfe1b2b07a8e",
+    "title": "CHILDRENS BENADRYL DYE-FREE ALLERGY (DIPHENHYDRAMINE HYDROCHLORIDE) SOLUTION [KENVUE BRANDS LLC]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "famotidine": {
+   "name": "Famotidine",
+   "src": {
+    "setid": "0f343092-4fc7-1fff-e063-6294a90aba6e",
+    "title": "MAXIMUM STRENGTH PEPCID AC ICY COOL MINT (FAMOTIDINE) TABLET, FILM COATED [KENVUE BRANDS LLC]",
+    "published": "Dec 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "loperamide": {
+   "name": "Loperamide",
+   "src": {
+    "setid": "40d5e3ae-a9c0-43d7-a995-bd1a81a43e7e",
+    "title": "KAOPECTATE ADVANCED DIARRHEA PLUS GAS (LOPERAMIDE HYDROCHLORIDE) TABLET, COATED [KRAMER LABORATORIES, INC.]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "foodAlcohol": "drink plenty of clear fluids to help prevent dehydration caused by diarrhea take only on an empty stomach (1 hour before or 2 hours after a meal) take with a full (8 oz.) glass of water find right dose on chart below."
+   }
+  },
+  "bisacodyl": {
+   "name": "Bisacodyl",
+   "src": {
+    "setid": "967d33e1-932b-4714-890e-665a28b28cf0",
+    "title": "GENTLE LAXATIVE (BISACODYL) TABLET, DELAYED RELEASE [DISCOUNT DRUG MART]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "dimenhydrinate": {
+   "name": "Dimenhydrinate",
+   "src": {
+    "setid": "c4077301-db6c-473d-beb3-232d7134a13a",
+    "title": "MOTION SICKNESS RELIEF (DIMENHYDRINATE) TABLET [AMERISOURCE BERGEN]",
+    "published": "Oct 02, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "melatonin": {
+   "name": "Melatonin",
+   "src": {
+    "setid": "2a41728f-3270-42d7-aa4e-4c4572870d77",
+    "title": "GUNA-FEM (ADENOSINUM CICLOPHOSPHORICUM - LILIUM TIGRINUM - MELATONIN - SUS SCROFA ADRENAL GLAND - SUS SCROFA CORPUS LUTEUM - SUS SCROFA HYPOTHALAMUS - SUS SCROFA OVARY - SUS SCROFA PANCREAS - SUS SCROFA PINEAL GLAND - SUS SCROFA PITUITARY GLAND - SUS SCROFA THYMUS - THYROID -) SOLUTION/ DROPS [GUNA SPA]",
+    "published": "Jun 12, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "caffeine": {
+   "name": "Caffeine",
+   "src": {
+    "setid": "c340c5ef-e15d-53ce-e053-2995a90a73e7",
+    "title": "ACETAMINOPHEN ASPIRIN CAFFEINE (ACETAMINOPHEN ASPIRIN CAFFEINE) TABLET [CVS PHARMACY, INC]",
+    "published": "Dec 14, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "seekCare": "Symptoms may include: ■ skin reddening ■ blisters ■ rash If a skin reaction occurs, stop use and seek medical help right away Aspirin may cause a severe allergic reaction which may include: ■ hives ■ facial swelling ■ asthma (wheezing) ■ shock This product contains acetaminophen."
+   }
+  },
+  "simethicone": {
+   "name": "Simethicone",
+   "src": {
+    "setid": "dd2ca97e-89eb-4940-ac6e-abf1f9e1c6ea",
+    "title": "ANTIFLATULENT (SIMETHICONE) TABLET, CHEWABLE [APHENA PHARMA SOLUTIONS - TENNESSEE, LLC]",
+    "published": "Dec 22, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center (1-800-222-1222) immediately."
+   }
+  },
+  "doxylamine": {
+   "name": "Doxylamine",
+   "src": {
+    "setid": "c29f6f9a-7b55-30c3-e053-2995a90a9de7",
+    "title": "VICKS ZZZQUIL ULTRA (DOXYLAMINE SUCCINATE) TABLET [THE PROCTER & GAMBLE MANUFACTURING COMPANY]",
+    "published": "Nov 12, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Keep out of reach of children.In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "minoxidil": {
+   "name": "Minoxidil",
+   "src": {
+    "setid": "0354a7f5-5917-44dc-9963-411104008cb5",
+    "title": "MINOXIDIL TABLET [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+    "published": "Dec 21, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "There have been only a few instances of deliberate or accidental overdosage with minoxidil tablets. One patient recovered after taking 50 mg of minoxidil together with 500 mg of a barbiturate. When exaggerated hypotension is encountered, it is most likely to occur in association with residual sympathetic nervous system blockade from previous therapy (guanethidine-like effects or alpha-adrenergic blockage), which prevents the usual compensatory maintenance of blood pressure. Intravenous administration of normal saline will help to maintain blood pressure and facilitate urine formation in these patients."
+   }
+  },
+  "acyclovir_cream": {
+   "name": "Acyclovir",
+   "src": {
+    "setid": "8fdabab2-bc93-48ab-9c13-d22ec90fdcfc",
+    "title": "ACYCLOVIR TABLET [REMEDYREPACK INC.]",
+    "published": "Dec 21, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Overdoses involving ingestion of up to 100 capsules (20 g) have been reported. Adverse events that have been reported in association with overdosage include agitation, coma, seizures, and lethargy. Precipitation of acyclovir in renal tubules may occur when the solubility (2.5 mg/mL) is exceeded in the intratubular fluid. Overdosage has been reported following bolus injections or inappropriately high doses and in patients whose fluid and electrolyte balance were not properly monitored. This has resulted in elevated BUN and serum creatinine and subsequent renal failure."
+   }
+  },
+  "suvorexant": {
+   "name": "Suvorexant",
+   "src": {
+    "setid": "e5b72731-1acb-45b7-9c13-290ad12d3951",
+    "title": "BELSOMRA (SUVOREXANT) TABLET, FILM COATED [MERCK SHARP & DOHME LLC]",
+    "published": "Nov 13, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "There is limited premarketing clinical experience with an overdosage of BELSOMRA. In clinical pharmacology studies, healthy subjects who were administered morning doses of up to 240 mg of suvorexant showed dose-dependent increases in the frequency and duration of somnolence. General symptomatic and supportive measures should be used, along with immediate gastric lavage where appropriate. Intravenous fluids should be administered as needed. As in all cases of drug overdose, vital signs should be monitored and general supportive measures employed. The value of dialysis in the treatment of overdosage has not been determined."
+   }
+  },
+  "valerian": {
+   "name": "Valerian",
+   "src": {
+    "setid": "62c57cc4-28c9-406f-821d-1d48370968f2",
+    "title": "GUNA-SLEEP (AVENA SATIVA FLOWERING TOP - CANAKINUMAB - CHAMOMILE - HELLEBORUS NIGER ROOT - MELATONIN - MELISSA OFFICINALIS - PULSATILLA VULGARIS - SEROTONIN - STRYCHNOS IGNATII SEED - SUS SCROFA PINEAL GLAND - VALERIAN -) SOLUTION/ DROPS [GUNA SPA]",
+    "published": "Jun 11, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "ramelteon": {
+   "name": "Ramelteon",
+   "src": {
+    "setid": "b336438f-7951-d3b7-e053-2995a90a4d69",
+    "title": "RAMELTEON TABLET [DIRECT RX]",
+    "published": "Jan 20, 2025",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "General symptomatic and supportive measures should be used, along with immediate gastric lavage where appropriate. Intravenous fluids should be administered as needed. As in all cases of drug overdose, respiration, pulse, blood pressure, and other appropriate vital signs should be monitored, and general supportive measures employed. Hemodialysis does not effectively reduce exposure to ramelteon. Therefore, the use of dialysis in the treatment of overdosage is not appropriate. Poison Control Center As with the management of all overdosage, the possibility of multiple drug ingestion should be considered. Contact a poison control center for current information on the management of overdosage.",
+    "foodAlcohol": "7.2 Effect of Alcohol on Ramelteon Alcohol by itself impairs performance and can cause sleepiness. Since the intended effect of ramelteon is to promote sleep, patients should be cautioned not to consume alcohol when using ramelteon [see Clinical Pharmacology (12.5)]."
+   }
+  },
+  "zolpidem": {
+   "name": "Zolpidem",
+   "src": {
+    "setid": "9025a6f7-5501-4aba-875e-222ef39848c0",
+    "title": "ZOLPIDEM TARTRATE CAPSULE [TORRENT PHARMACEUTICALS LIMITED]",
+    "published": "Oct 26, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Signs and Symptoms In postmarketing experience of overdose with zolpidem tartrate alone, or in combination with CNS- depressant agents, impairment of consciousness ranging from somnolence to coma, cardiovascular and/or respiratory compromise, and fatal outcomes have been reported. Recommended Treatment General symptomatic and supportive measures should be used along with immediate gastric lavage where appropriate. Intravenous fluids should be administered as needed. Zolpidem tartrate's sedative hypnotic effect was shown to be reduced by flumazenil and therefore may be useful; however, flumazenil administration may contribute to the appearance of neurological symptoms (convulsions).",
+    "foodAlcohol": "Table 2: Clinically Important Drug Interactions with Zolpidem Tartrate Capsules Alcohol and Other CNS Depressants Clinical Impact Concomitant use of alcohol or other CNS depressants with zolpidem tartrate may lead to additive impairment of psychomotor performance and risk of CNS depression [see Clinical Pharmacology (12.3)] ."
+   }
+  },
+  "permethrin": {
+   "name": "Permethrin",
+   "src": {
+    "setid": "31de941a-d5b9-8de5-6695-daca8b57d010",
+    "title": "PERMETHRIN CREAM [DR. REDDY'S LABORATORIES, INC.]",
+    "published": "Aug 28, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "No instance of accidental ingestion of permethrin cream 5% has been reported. If ingested, gastric lavage and general supportive measures should be employed. Excessive topical use (see DOSAGE AND ADMINISTRATION) may result in increased irritation and erythema."
+   }
+  },
+  "tranexamic_acid": {
+   "name": "Tranexamic acid",
+   "src": {
+    "setid": "e5a52dad-e328-48f2-9182-4df46f5572ef",
+    "title": "TRANEXAMIC ACID TABLET [DR. REDDY'S LABORATORIES INC.]",
+    "published": "Dec 21, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose, take it when you remember, and then take your next dose at least six hours later. Do not take more than two tablets at a time to make up for missed doses.",
+    "overdosage": "There are no known cases of intentional overdose with tranexamic acid and no subjects in the clinical program took more than 2 times the prescribed amount of tranexamic acid in a 24-hour period (>7800 mg/day). However, cases of overdose of tranexamic acid have been reported. Based on these reports, symptoms of overdose may include gastrointestinal (nausea, vomiting, diarrhea); hypotensive (e.g., orthostatic symptoms); thromboembolic (arterial, venous, embolic); visual impairment; mental status changes; myoclonus; or rash. No specific information is available on the treatment of overdose with tranexamic acid."
+   }
+  },
+  "sumatriptan": {
+   "name": "Sumatriptan",
+   "src": {
+    "setid": "f2e7d756-1e12-462a-a43f-a9d860b11ee8",
+    "title": "SUMATRIPTAN (SUMATRIPTAN SUCCINATE) TABLET [PREFERRED PHARMACEUTICALS INC.]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Patients in clinical trials (N = 670) received single oral doses of 140 to 300 mg without significant adverse reactions. Volunteers (N = 174) received single oral doses of 140 to 400 mg without serious adverse reactions. Overdose in animals has been fatal and has been heralded by convulsions, tremor, paralysis, inactivity, ptosis, erythema of the extremities, abnormal respiration, cyanosis, ataxia, mydriasis, salivation, and lacrimation. The elimination half-life of sumatriptan is approximately 2.5 hours [see Clinical Pharmacology (12.3)], and therefore monitoring of patients after overdose with sumatriptan tablets should continue for at least 12 hours or while symptoms or signs persist."
+   }
+  },
+  "indomethacin": {
+   "name": "Indomethacin",
+   "src": {
+    "setid": "971c4d53-7876-4f42-ba2d-c391714fa341",
+    "title": "INDOMETHACIN (INDOMETHACIN) CAPSULE [PREFERRED PHARMACEUTICALS INC.]",
+    "published": "Dec 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Symptoms following acute NSAID overdosages have been typically limited to lethargy, drowsiness, nausea, vomiting, and epigastric pain, which have been generally reversible with supportive care. Gastrointestinal bleeding has occurred. Hypertension, acute renal failure, respiratory depression, and coma have occurred, but were rare [ see Warnings and Precautions ( 5.1, 5.2, 5.4, 5.6) ]. Manage patients with symptomatic and supportive care following an NSAID overdosage. There are no specific antidotes."
+   }
+  },
+  "betamethasone": {
+   "name": "Betamethasone valerate",
+   "src": {
+    "setid": "985d1f62-4bff-4bf1-b7c7-96cb456ef83d",
+    "title": "BETAMETHASONE VALERATE CREAM [PREFERRED PHARMACEUTICALS INC.]",
+    "published": "Dec 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Topically applied corticosteroids can be absorbed in sufficient amounts to produce systemic effects (see PRECAUTIONS )."
+   }
+  },
+  "lemborexant": {
+   "name": "Lemborexant",
+   "src": {
+    "setid": "7074cb65-77b3-45d2-8e8d-da8dc0f70bfd",
+    "title": "DAYVIGO (LEMBOREXANT) TABLET, FILM COATED [EISAI INC.]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "There is limited clinical experience with DAYVIGO overdose. In clinical pharmacology studies, healthy patients who were administered multiple doses of up to 75 mg (7.5 times the maximum recommended dose) of DAYVIGO showed dose-dependent increases in the frequency of somnolence. There is no available specific antidote to an overdose of DAYVIGO. In the event of overdose, standard medical practice for the management of any overdose should be used. In managing overdose, provide supportive care, including close medical supervision and monitoring and consider the possibility of multiple drug involvement."
+   }
+  },
+  "secukinumab": {
+   "name": "Secukinumab",
+   "src": {
+    "setid": "77c4b13e-7df3-42d4-81db-3d0cddb7f67a",
+    "title": "COSENTYX (SECUKINUMAB) INJECTION COSENTYX (SECUKINUMAB) INJECTION, SOLUTION, CONCENTRATE [NOVARTIS PHARMACEUTICALS CORPORATION]",
+    "published": "Nov 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In the event of overdosage, it is recommended that the patient be monitored for any signs or symptoms of adverse reactions and appropriate symptomatic treatment be instituted. Consider contacting the Poison Help line (1-800-222-1222) or a medical toxicologist for additional overdose management recommendations."
+   }
+  },
+  "sucralfate": {
+   "name": "Sucralfate",
+   "src": {
+    "setid": "6327b90d-1ff0-e51f-e063-6294a90a78e0",
+    "title": "SUCRALFATE TABLET [COUPLER LLC]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Due to limited experience in humans with overdosage of sucralfate, no specific treatment recommendations can be given. Acute oral toxicity studies in animals, however, using doses up to 12 g/kg body weight, could not find a lethal dose. Sucralfate is only minimally absorbed from the gastrointestinal tract. Risks associated with acute overdosage should, therefore, be minimal. In rare reports describing sucralfate overdose, most patients remained asymptomatic. Those few reports where adverse events were described included symptoms of dyspepsia, abdominal pain, nausea, and vomiting.",
+    "foodAlcohol": "Active Duodenal Ulcer : The recommended adult oral dosage for duodenal ulcer is 1 g four times per day on an empty stomach."
+   }
+  },
+  "pilocarpine": {
+   "name": "Pilocarpine",
+   "src": {
+    "setid": "4ee2a840-1203-473a-aa42-316a3ddf2fbe",
+    "title": "QLOSI (PILOCARPINE HYDROCHLORIDE) SOLUTION [ORASIS PHARMACEUTICALS, INC.]",
+    "published": "Nov 16, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Systemic toxicity following topical ocular administration of pilocarpine is rare, but occasionally patients who are sensitive may develop sweating and gastrointestinal overactivity. Accidental ingestion can produce sweating, salivation, nausea, tremors and slowing of the pulse and a decrease in blood pressure. In moderate overdosage, spontaneous recovery is to be expected and is aided by intravenous fluids to compensate for dehydration. For patients demonstrating severe poisoning, atropine, the pharmacologic antagonist to pilocarpine, should be used."
+   }
+  },
+  "rocuronium": {
+   "name": "Rocuronium",
+   "src": {
+    "setid": "ad34ecc7-ff1f-4ee5-a235-e453873d0313",
+    "title": "ROCURONIUM (ROCURONIUM BROMIDE) INJECTION, SOLUTION [PHLOW CORPORATION]",
+    "published": "Dec 11, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "Overdosage with neuromuscular blocking agents may result in neuromuscular block beyond the time needed for surgery and anesthesia. The primary treatment is maintenance of a patent airway, controlled ventilation, and adequate sedation until recovery of normal neuromuscular function is assured. Once evidence of recovery from neuromuscular block is observed, further recovery may be facilitated by administration of an anticholinesterase agent in conjunction with an appropriate anticholinergic agent. Reversal of Neuromuscular Blockade: Anticholinesterase agents should not be administered prior to the demonstration of some spontaneous recovery from neuromuscular blockade."
+   }
+  },
+  "trastuzumab": {
+   "name": "Trastuzumab",
+   "src": {
+    "setid": "6b7938e6-14c7-4a65-9605-967542ecfb8f",
+    "title": "OGIVRI (TRASTUZUMAB-DKST) KIT OGIVRI (TRASTUZUMAB-DKST) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [MYLAN INSTITUTIONAL LLC]",
+    "published": "Jan 10, 2024",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If the patient has missed a dose of Ogivri by one week or less, then the usual maintenance dose (weekly schedule: 2 mg/kg; three-weekly schedule: 6 mg/kg) should be administered as soon as possible. If the patient has missed a dose of Ogivri by more than one week, a re-loading dose of Ogivri should be administered over approximately 90 minutes (weekly schedule: 4 mg/kg; three-weekly schedule: 8 mg/kg) as soon as poss",
+    "overdosage": "There is no experience with overdosage in human clinical trials. Single doses higher than 8 mg/kg have not been tested."
+   }
+  },
+  "amoxicillin": {
+   "name": "Amoxicillin",
+   "src": {
+    "setid": "102c62ca-da20-4866-84a8-e3513824af4a",
+    "title": "AMOXICILLIN CAPSULE [REMEDYREPACK INC.]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdosage, discontinue amoxicillin, treat symptomatically, and institute supportive measures as required. A prospective study of 51 pediatric patients at a poison-control center suggested that overdosages of less than 250 mg/kg of amoxicillin are not associated with significant clinical symptoms. Interstitial nephritis resulting in oliguric renal failure has been reported in a small number of patients after overdosage with amoxicillin 1. Crystalluria, in some cases leading to renal failure, has also been reported after amoxicillin overdosage in adult and pediatric patients."
+   }
+  },
+  "metformin": {
+   "name": "Metformin",
+   "src": {
+    "setid": "6d6ee6f8-9650-ff4f-e053-2991aa0acf19",
+    "title": "METFORMIN (METFORMIN ER 500 MG) TABLET, EXTENDED RELEASE METFORMIN (METFORMIN ER 750 MG) TABLET, EXTENDED RELEASE [GRANULES PHARMACEUTICALS INC.]",
+    "published": "Dec 21, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose of metformin hydrochloride extended-release tablets, take your next dose as prescribed unless your healthcare provider tells you differently.",
+    "overdosage": "In the event of an overdose with metformin hydrochloride extended-release tablets, consider contacting the Poison Help line (1-800-222-1222) or a medical toxicologist for additional overdosage management recommendations. Overdose of metformin hydrochloride has occurred, including ingestion of amounts greater than 50 grams. Hypoglycemia was reported in approximately 10% of cases, but no causal association with metformin has been established. Lactic acidosis has been reported in approximately 32% of metformin overdose cases [see Warnings and Precautions (5.1) ]. Metformin is dialyzable with a clearance of up to 170 mL/min under good hemodynamic conditions.",
+    "foodAlcohol": "Alcohol Clinical Impact: Alcohol is known to potentiate the effect of metformin on lactate metabolism. Intervention: Warn patients against excessive alcohol intake while receiving metformin hydrochloride extended-release tablets."
+   }
+  },
+  "oseltamivir": {
+   "name": "Oseltamivir",
+   "src": {
+    "setid": "82df3237-636b-7bf9-3ba0-2b476e74bf4c",
+    "title": "OSELTAMIVIR PHOSPHATE FOR ORAL SUSPENSION (OSELTAMIVIR PHOSPHATE) POWDER, FOR SUSPENSION [ALVOGEN INC.]",
+    "published": "Oct 09, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "Instruct patients to take any missed doses as soon as they remember, except if it is near the next scheduled dose (within 2 hours), and then continue to take oseltamivir phosphate for oral suspension at the usual times.",
+    "overdosage": "Reports of overdoses with oseltamivir phosphate for oral suspension have been received from clinical trials and during postmarketing experience. In the majority of cases reporting overdose, no adverse reactions were reported. Adverse reactions reported following overdose were similar in nature to those observed with therapeutic doses of oseltamivir phosphate for oral suspension [see Adverse Reactions (6)].",
+    "foodAlcohol": "The oral suspension may be taken with or without food; however, tolerability may be enhanced if oseltamivir phosphate for oral suspension is taken with food."
+   }
+  },
+  "atorvastatin": {
+   "name": "Atorvastatin",
+   "src": {
+    "setid": "266d62d0-dd2b-32a4-e063-6394a90a2e5e",
+    "title": "ATORVASTATIN CALCIUM TABLET [COUPLER LLC]",
+    "published": "Dec 11, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "Missed Doses If a dose is missed, advise patients not to take the missed dose and resume with the nextscheduled dose.",
+    "overdosage": "No specific antidotes for atorvastatin calcium tablets are known. Contact Poison Control (1‑800-222-1222) for latest recommendations. Due to extensive drug binding to plasma proteins, hemodialysis is not expected to significantly enhance atorvastatin calcium tablets clearance."
+   }
+  },
+  "amlodipine": {
+   "name": "Amlodipine",
+   "src": {
+    "setid": "c6b1a481-670f-423a-9262-8b7fd8d595c7",
+    "title": "AMLODIPINE BESYLATE TABLET [REMEDYREPACK INC.]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose, take it as soon as you remember.",
+    "overdosage": "Overdosage might be expected to cause excessive peripheral vasodilation with marked hypotension and possibly a reflex tachycardia. In humans, experience with intentional overdosage of amlodipine is limited. Single oral doses of amlodipine maleate equivalent to 40 mg amlodipine/kg and 100 mg amlodipine/kg in mice and rats, respectively, caused deaths. Single oral amlodipine maleate doses equivalent to 4 or more mg amlodipine/kg or higher in dogs (11 or more times the maximum recommended human dose on a mg/m 2basis) caused a marked peripheral vasodilation and hypotension. If massive overdose should occur, initiate active cardiac and respiratory monitoring."
+   }
+  },
+  "losartan": {
+   "name": "Losartan",
+   "src": {
+    "setid": "35856cd6-3fc7-2c03-e063-6294a90a2f69",
+    "title": "LOSARTAN POTASSIUM TABLET [BRYANT RANCH PREPACK]",
+    "published": "Dec 09, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose, take it as soon as you remember. If it is close to your next dose, do not take the missed dose.",
+    "overdosage": "Significant lethality was observed in mice and rats after oral administration of 1000 mg/kg and 2000 mg/kg, respectively, about 44 and 170 times the maximum recommended human dose on a mg/m2basis. Limited data are available in regard to overdosage in humans. The most likely manifestation of overdosage would be hypotension and tachycardia; bradycardia could occur from parasympathetic (vagal) stimulation. If symptomatic hypotension should occur, supportive treatment should be instituted. Neither losartan nor its active metabolite can be removed by hemodialysis."
+   }
+  },
+  "warfarin": {
+   "name": "Warfarin",
+   "src": {
+    "setid": "ba8b4ead-d080-91e7-e053-2995a90a82fe",
+    "title": "WARFARIN SODIUM TABLET [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+    "published": "Dec 22, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "The patient should not double the dose the next day to make up for a missed dose. If the prescribed dose of warfarin sodium is missed, take the dose as soon as possible on the same day but do not take a double dose of warfarin sodium the next day to make up for missed doses [see Dosage and Administration (2.6) ].",
+    "overdosage": "Therefore, these preparations should be used only in exceptional or life-threatening bleeding episodes secondary to warfarin sodium overdosage. Warfarin sodium tablets, USP are contraindicated in patients with: Hemorrhagic tendencies or blood dyscrasias Recent or contemplated surgery of the central nervous system or eye, or traumatic surgery resulting in large open surfaces [see Warnings and Precautions (5.8) ] Bleeding tendencies associated with: Active ulceration or overt bleeding of the gastrointestinal, genitou"
+   }
+  },
+  "clopidogrel": {
+   "name": "Clopidogrel",
+   "src": {
+    "setid": "edae8df1-caf9-ff72-1304-5ae8b355f8e7",
+    "title": "CLOPIDOGREL (CLOPIDOGREL BISULFATE) TABLET, FILM COATED [APOTEX CORP.]",
+    "published": "Dec 17, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose, take clopidogrel tablets as soon as you remember. If it is almost time for your next dose, skip the missed dose.",
+    "overdosage": "Platelet inhibition by clopidogrel is irreversible and will last for the life of the platelet. Overdose following clopidogrel administration may result in bleeding complications. A single oral dose of clopidogrel at 1,500 or 2,000 mg/kg was lethal to mice and to rats and at 3,000 mg/kg to baboons. Symptoms of acute toxicity were vomiting, prostration, difficult breathing, and gastrointestinal hemorrhage in animals. Based on biological plausibility, platelet transfusion may restore clotting ability."
+   }
+  },
+  "apixaban": {
+   "name": "Apixaban",
+   "src": {
+    "setid": "7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e",
+    "title": "ELIQUIS (APIXABAN) TABLET, FILM COATED [REMEDYREPACK INC.]",
+    "published": "Dec 09, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "The dose should not be doubled to make up for a missed dose. Do not take 2 doses of ELIQUIS at the same time to make up for a missed dose.",
+    "overdosage": "Overdose of ELIQUIS increases the risk of bleeding [see Warnings and Precautions (5.2)] . In healthy subjects, administration of activated charcoal 2 and 6 hours after ingestion of a 20-mg dose of apixaban reduced mean apixaban AUC by 50% and 27%, respectively. Thus, administration of activated charcoal may be useful in the management of ELIQUIS overdose or accidental ingestion. Consider contacting the Poison Help line (1-800-222-1222) or a medical toxicologist for additional overdose management recommendations."
+   }
+  },
+  "donepezil": {
+   "name": "Donepezil",
+   "src": {
+    "setid": "98e451e1-e4d7-4439-a675-c5457ba20975",
+    "title": "ARICEPT (DONEPEZIL HYDROCHLORIDE) TABLET, FILM COATED ARICEPT ODT (DONEPEZIL HYDROCHLORIDE) TABLET, ORALLY DISINTEGRATING [EISAI INC.]",
+    "published": "Dec 18, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose of ARICEPT, just wait.",
+    "overdosage": "Because strategies for the management of overdose are continually evolving, it is advisable to contact a Poison Control Center to determine the latest recommendations for the management of an overdose of any drug. As in any case of overdose, general supportive measures should be utilized. Overdosage with cholinesterase inhibitors can result in cholinergic crisis characterized by severe nausea, vomiting, salivation, sweating, bradycardia, hypotension, respiratory depression, collapse, and convulsions. Increasing muscle weakness is a possibility and may result in death if respiratory muscles are involved."
+   }
+  },
+  "sertraline": {
+   "name": "Sertraline",
+   "src": {
+    "setid": "fa260c6c-9f6a-46a3-91ce-5665739d87e7",
+    "title": "SERTRALINE HYDROCHLORIDE SOLUTION [BRYANT RANCH PREPACK]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "missedDose": "If you miss a dose of sertraline hydrochloride oral solution, take the missed dose as soon as you remember. If it is almost time for the next dose, skip the missed dose and take your next dose at the regular time.",
+    "overdosage": "The following have been reported with sertraline overdosage: Seizures, which may be delayed, and altered mental status including coma. Cardiovascular toxicity, which may be delayed, including QRS and QTc interval prolongation. Hypertension most commonly seen, but rarely can see hypotension alone or with co-ingestants including alcohol. Serotonin syndrome (patients with a multiple drug overdosage with other proserotonergic drugs may have a higher risk). Gastrointestinal decontamination with activated charcoal should be considered in patients who present early after a sertraline overdose."
+   }
+  },
+  "levothyroxine": {
+   "name": "Levothyroxine",
+   "src": {
+    "setid": "412fc3f4-d9e0-49c5-b042-a6010aea7e5e",
+    "title": "LEVOTHYROXINE SODIUM TABLET [PREFERRED PHARMACEUTICALS INC.]",
+    "published": "Dec 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "The signs and symptoms of overdosage are those of hyperthyroidism [see Warnings and Precautions (5) and Adverse Reactions (6)]. In addition, confusion and disorientation may occur. Cerebral embolism, shock, coma, and death have been reported. Seizures occurred in a 3-year-old child ingesting 3.6 mg of levothyroxine. Symptoms may not necessarily be evident or may not appear until several days after ingestion of levothyroxine sodium. Reduce the Levothyroxine Sodium Tablets dose or discontinue temporarily if signs or symptoms of overdosage occur. Initiate appropriate supportive treatment as dictated by the patient's medical status."
+   }
+  },
+  "prednisolone": {
+   "name": "Prednisolone",
+   "src": {
+    "setid": "7262fc84-3db2-4475-8ae4-6bec4477cb81",
+    "title": "PREDNISOLONE SODIUM PHOSPHATE SOLUTION [PREFERRED PHARMACEUTICALS INC.]",
+    "published": "Dec 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "The effects of accidental ingestion of large quantities of prednisolone over a very short period of time have not been reported, but prolonged use of the drug can produce mental symptoms, moon face, abnormal fat deposits, fluid retention, excessive appetite, weight gain, hypertrichosis, acne, striae, ecchymosis, increased sweating, pigmentation, dry scaly skin, thinning scalp hair, increased blood pressure, tachycardia, thrombophlebitis, decreased resistance to infection, negative nitrogen balance with delayed bone and wound healing, headache, weakness, menstrual disorders, accentuated menopausal symptoms, neuropathy, fractures, osteoporosis, peptic ulcer, decreased glucose tolerance, hypoka"
+   }
+  },
+  "oxymetazoline": {
+   "name": "Oxymetazoline",
+   "src": {
+    "setid": "6c949602-e0c8-40ce-8fb3-5147f406fa04",
+    "title": "NASAL (OXYMETAZOLINE HYDROCHLORIDE) SPRAY, METERED [RITE AID CORPORATION]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "retain carton for future reference on full labeling benzalkonium chloride solution, benzyl alcohol, dibasic sodium phosphate, edetate disodium, microcrystalline cellulose and carboxymethylcellulose sodium, monobasic sodium phosphate, polyethylene glycol, povidone, purified water 1-800-719-9260 Compare to the active ingredient in Afrin® No Drip Original MAXIMUM STRENGTH NASAL SPRAY OXYMETAZOLINE HCl NASAL DECONGESTANT",
+    "seekCare": "If swallowed, get medical help or contact a Poison Control Center right away (1-800-222-1222)."
+   }
+  },
+  "hydrocortisone": {
+   "name": "Hydrocortisone",
+   "src": {
+    "setid": "560a4abf-31dd-333f-e063-6294a90a3505",
+    "title": "CAREALL HYDROCORTISONE MAXIMUM STRENGTH (HYDROCORTISONE) CREAM [NEW WORLD IMPORTS, INC.]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "Ceteareth-20, Cetearyl Alcohol, Ethylhexylglycerin, Glycerin, Glyceryl 1-stearate, Mineral Oil, Phenoxyethanol, Water, White Petrolatum Keep out of reach of children.",
+    "seekCare": "if swallowed, get medical help or contat a poinson control center right away."
+   }
+  },
+  "macrogol": {
+   "name": "polyethylene glycol 3350",
+   "src": {
+    "setid": "161629f6-6193-4712-bba7-7d5b174a9338",
+    "title": "PEG3350 (POLYETHYLENE GLYCOL 3350) POWDER, FOR SOLUTION [MAJOR PHARMACEUTICALS]",
+    "published": "Dec 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "seekCare": "In case of overdose, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "clotrimazole": {
+   "name": "Clotrimazole",
+   "src": {
+    "setid": "53472e4c-868f-18f5-e063-6394a90abce7",
+    "title": "CLOTRIMAZOLE CREAM [YYBA CORP]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "store between 20° to 25°C (68° to 77°F) see flap of carton or crimp of tube for lot number and expiration date 2-octyldodecanol, benzyl alcohol, cetostearyl alcohol, cetyl esters wax, polysorbate 60, purified water, sorbitan monostearate call 866-933-6337 Cures Most Vaginal Yeast Infections 3 Day Treatment 3 Day Vaginal Cream Clotrimazole Vaginal Cream USP (2%) Vaginal Antifungal Educational Brochure Enclosed",
+    "seekCare": "Keep out of reach of children.If swallowed, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "iron": {
+   "name": "ferrous sulfate",
+   "src": {
+    "setid": "662cc31c-e977-4f7b-b9e4-3d932982103c",
+    "title": "FERROUS SULFATE TABLET [PADAGIS US LLC]",
+    "published": "Oct 29, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "overdosage": "WARNING: Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under 6. In case of accidental overdose, call a doctor or poison control center immediately."
+   }
+  },
+  "aluminum_chloride": {
+   "name": "Aluminum chloride",
+   "src": {
+    "setid": "5eec485d-2b2e-754a-e063-6394a90a63ea",
+    "title": "DZUL ANTIPERSPIRANT (ALUMINUM CHLORIDE) LOTION [CABALL SALES, INC.]",
+    "published": "Dec 21, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "Apply to underarms only Water (Aqua), Steareth-2, Isopropyl Palmitate, Steareth-21, Sodium Hydroxide, Dimethicone, Glycerin, Polyacrylate Crosspolymer-6, Glyceryl Stearate, Fragrance (Parfum), Hydroxypropyl Starch Phosphate, Aloe Barbadensis Leaf Extract, Benzyl Alcohol, Salicylic Acid, Sorbic Acid.",
+    "seekCare": "If swallowed seek medical help or contact a poison control center right away."
+   }
+  },
+  "carbamide_peroxide": {
+   "name": "Carbamide peroxide",
+   "src": {
+    "setid": "404619f5-4b99-03a7-e063-6294a90a3f41",
+    "title": "EAR WASH REFILL EQUATE (CARBAMIDE PEROXIDE) KIT [WALMART]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "seekCare": "Do not use if tamper-evident safety seal is broken or missing Carbamide peroxide 6.5%____________Softens and remove ear wax Earwax removal aid for occasional use as an aid to soften, loosen, and remove excessive earwax For use in the ear only ear drainage or discharge ear pain irritation, or rash in the ear dizziness an injury or perforation (hole) of the ear drum recently had ear surgery avoid contact with the eyes "
+   }
+  },
+  "vitamin_d": {
+   "name": "Vitamin D",
+   "src": {
+    "setid": "a8aa37f4-7e94-4425-beea-49c938294a23",
+    "title": "VITAMIN D (ERGOCALCIFEROL) CAPSULE [BRYANT RANCH PREPACK]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "Ergocalciferol, also called vitamin D 2, is 9,10-secoergosta-5,7,10(19), 22-tetraen-3-ol, (3β,5Z,7E,22 E)-; (C 28H 44O) with a molecular weight of 396.65, and has the following structural formula: Inactive Ingredients: FD&C Blue #1, FD&C Yellow #5, Gelatin, Glycerin, Lecithin, Medium chain triglyceride, Purified water, Shellac glaze, N-Butyl alcohol, Simethicone, Soybean oil and Titanium dioxide."
+   }
+  },
+  "salicylic_acid": {
+   "name": "Salicylic acid",
+   "src": {
+    "setid": "33ac397c-55af-4a50-b5ce-80f8a8801581",
+    "title": "PROACTIV CLEAN ACNE CLEARING HYDRATOR (SALICYLIC ACID) GEL [ALCHEMEE, LLC]",
+    "published": "Dec 25, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "Water, Glycerin, Glyceryl Stearate SE, Propanediol, Cetyl Phosphate, Cetyl Alcohol, Stearic Acid, Dicaprylyl Carbonate, Undecane, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Hydroxide, Pentylene Glycol, Cetearyl Alcohol, Tridecane, Bakuchiol, Caprylyl Glycol, Xanthan Gum, Ethylhexylglycerin, Tocopheryl Acetate, Sodium Hyaluronate, Phenoxyethanol, Tocopherol 1-800-950-4695 proactiv® proactivclean TM Acne Clea",
+    "seekCare": "If swallowed, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "chlorhexidine": {
+   "name": "Chlorhexidine",
+   "src": {
+    "setid": "125ac9df-03db-83e9-e063-6394a90afeab",
+    "title": "SURGICAL SCRUB BRUSH/SPONGE WITH NAIL CLEANER 4% CHG (CHLORHEXIDINE GLUCONATE) SPONGE [XINXIANG XINDA TECHNOLOGY CO.,LTD]",
+    "published": "Dec 23, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "Cocamide DEA, Fragrance POFL147, Glucono-deltalactone, Hydroxyethylcellulose, Iso-Propyl alcohol, Lauramine oxide, Glycerol, Alkyl Polyglycoside, Purified Water ● Store at 20-25° (68-77°F).",
+    "seekCare": "If swallowed or gets in eyes,get medical help or contact a Poison Control Center immediately."
+   }
+  },
+  "petrolatum": {
+   "name": "Petrolatum",
+   "src": {
+    "setid": "0a17bf6f-6114-4647-a509-65999255c37b",
+    "title": "AQUAPHOR HEALING (PETROLATUM) OINTMENT [BEIERSDORF INC]",
+    "published": "Dec 24, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "Mineral Oil, Ceresin, Lanolin Alcohol, Panthenol, Glycerin, Bisabolol Questions or comments?",
+    "seekCare": "If swallowed, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "allantoin": {
+   "name": "Allantoin",
+   "src": {
+    "setid": "60496d64-bcc2-b9c9-e063-6294a90aba5e",
+    "title": "BETTERLIDS EYE (ALLANTOIN COLLOIDAL OATMEAL) CREAM [GUANGZHOU YAPHEON HEALTH INDUSTRY CO., LTD.]",
+    "published": "Nov 30, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "foodAlcohol": "Warnings For external use only When using this product do not get into eyes Stop use and ask a doctor if condition worsens symptoms last more than 7 days or clear up and occur again within a few days apply as needed to the eyelid skin for use on the skin around the eye, not in the eye Inactive ingredients Avena sativa (oat) kernel extract, C10-30 alkyl acrylate crosspolymer, caprylic/capric triglyceride, caprylyl gly",
+    "seekCare": "If swallowed, get medical help or contact a Poison Control Center right away."
+   }
+  },
+  "ketotifen_eye": {
+   "name": "Ketotifen fumarate",
+   "src": {
+    "setid": "7d0146a9-5073-4e24-954f-75b84affadc2",
+    "title": "EYE ITCH RELIEF (KETOTIFEN FUMARATE) SOLUTION/ DROPS [CVS PHARMACY]",
+    "published": "Sep 02, 2026",
+    "source": "DailyMed (FDA label)"
+   },
+   "fields": {
+    "seekCare": "For external use only Do not use if you are sensitive to any ingredient in this product if solution changes color or becomes cloudy to treat contact lens related irritation When using this product remove contact lenses before use wait at least 10 minutes before re-inserting contact lenses after use do not touch tip of container to any surface to avoid contamination replace cap after each use Stop use and ask a doctor"
+   }
+  }
+ }
+}
