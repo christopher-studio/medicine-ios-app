@@ -1,8 +1,0 @@
-{
- "target": "assets/icon-only.png",
- "sha256": "0ded7e19a941d1c015bab619689b783ec808b1ddc93a20cc10d84016de9e7461",
- "parts": [
-  ".muse-ingest/chunks/assets_icon-only.png.part000.b64",
-  ".muse-ingest/chunks/assets_icon-only.png.part001.b64"
- ]
-}
