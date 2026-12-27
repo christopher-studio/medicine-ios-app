@@ -1,2 +1,0 @@
-R5 transport test via Zapier GitHub Create or Update File.
-Created 2026-12-27 for B1 route verification. Safe to delete.
