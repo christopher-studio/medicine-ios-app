@@ -1,0 +1,42 @@
+# Codemagic CI — お薬ガイド (medicine-guide) unsigned build.
+# Fallback route for capability-gap C1 (primary route: Xcode Cloud).
+# Goal of this workflow: prove the iOS build passes end-to-end WITHOUT
+# code signing (the GitHub Actions macOS runners kept failing on
+# capacity). Web assets are committed under ios/App/App/public, so no
+# npm/Capacitor sync step is needed before the Xcode build.
+workflows:
+  ios-unsigned:
+    name: iOS unsigned build
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+          include: true
+          source: true
+    scripts:
+      - name: Install CocoaPods dependencies
+        script: |
+          cd ios/App && pod install
+      - name: Build unsigned (no code signing)
+        script: |
+          cd ios/App
+          xcodebuild build \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath "$CM_BUILD_DIR/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_ENTITLEMENTS="" \
+            | tee "$CM_BUILD_DIR/xcodebuild.log"
+      - name: Verify the .app bundle was produced
+        script: |
+          APP=$(find "$CM_BUILD_DIR/DerivedData/Build/Products" -name "App.app" -maxdepth 3 | head -1)
+          test -n "$APP" && ls -la "$APP" && echo "UNSIGNED BUILD OK: $APP"
+    artifacts:
+      - $CM_BUILD_DIR/DerivedData/Build/Products/Release-iphoneos/App.app
+      - $CM_BUILD_DIR/xcodebuild.log
