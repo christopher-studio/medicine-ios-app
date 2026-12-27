@@ -1,0 +1,4 @@
+{
+ "dataVersion": "1.0.0",
+ "note": "Bump by hand when the bundled data changes meaningfully. assemble.cjs merges this into www/medicine-guide/data-version.json with build facts (generatedAt, siteSha, per-dataset sha256)."
+}

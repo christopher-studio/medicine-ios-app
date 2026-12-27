@@ -1,0 +1,28 @@
+{
+	"appId": "io.github.christopherstudio.medicine",
+	"appName": "お薬ガイド",
+	"webDir": "www",
+	"ios": {
+		"backgroundColor": "#EEF3F2",
+		"contentInset": "never",
+		"preferredContentMode": "mobile",
+		"limitsNavigationsToAppBoundDomains": false
+	},
+	"server": {
+		"androidScheme": "https"
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchAutoHide": false
+		}
+	},
+	"packageClassList": [
+		"AppPlugin",
+		"FilesystemPlugin",
+		"CAPNetworkPlugin",
+		"PreferencesPlugin",
+		"SharePlugin",
+		"SplashScreenPlugin",
+		"StatusBarPlugin"
+	]
+}

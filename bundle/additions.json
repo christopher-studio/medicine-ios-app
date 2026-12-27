@@ -1,0 +1,2457 @@
+[
+ {
+  "from": "studio-dual.js",
+  "to": "studio-dual.js",
+  "bytes": 18545
+ },
+ {
+  "from": "studio-dual.css",
+  "to": "studio-dual.css",
+  "bytes": 2650
+ },
+ {
+  "from": "landing.js",
+  "to": "shared/landing.js",
+  "bytes": 30325
+ },
+ {
+  "from": "fonts/fonts.css",
+  "to": "medicine-guide/fonts/fonts.css",
+  "bytes": 435253
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNWW3YTUtP2d7DRA.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNWW3YTUtP2d7DRA.woff2",
+  "bytes": 1660
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNWWPYTUtP2d4.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNWWPYTUtP2d4.woff2",
+  "bytes": 9680
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNWWfYTUtP2d7DRA.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNWWfYTUtP2d7DRA.woff2",
+  "bytes": 4672
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.10.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.10.woff2",
+  "bytes": 19732
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.100.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.100.woff2",
+  "bytes": 10072
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.101.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.101.woff2",
+  "bytes": 8316
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.102.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.102.woff2",
+  "bytes": 9084
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.103.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.103.woff2",
+  "bytes": 9292
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.104.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.104.woff2",
+  "bytes": 9284
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.105.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.105.woff2",
+  "bytes": 9464
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.106.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.106.woff2",
+  "bytes": 10064
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.107.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.107.woff2",
+  "bytes": 8900
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.108.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.108.woff2",
+  "bytes": 9900
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.109.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.109.woff2",
+  "bytes": 8436
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.11.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.11.woff2",
+  "bytes": 20444
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.110.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.110.woff2",
+  "bytes": 8152
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.111.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.111.woff2",
+  "bytes": 9076
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.112.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.112.woff2",
+  "bytes": 8428
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.113.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.113.woff2",
+  "bytes": 7688
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.114.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.114.woff2",
+  "bytes": 7792
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.115.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.115.woff2",
+  "bytes": 8216
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.116.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.116.woff2",
+  "bytes": 8328
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.117.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.117.woff2",
+  "bytes": 6236
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.118.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.118.woff2",
+  "bytes": 6812
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.119.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.119.woff2",
+  "bytes": 18000
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.12.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.12.woff2",
+  "bytes": 17076
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.13.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.13.woff2",
+  "bytes": 16088
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.14.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.14.woff2",
+  "bytes": 17152
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.15.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.15.woff2",
+  "bytes": 20048
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.16.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.16.woff2",
+  "bytes": 16012
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.17.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.17.woff2",
+  "bytes": 18660
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.18.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.18.woff2",
+  "bytes": 16816
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.19.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.19.woff2",
+  "bytes": 18836
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.2.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.2.woff2",
+  "bytes": 928
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.20.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.20.woff2",
+  "bytes": 15076
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.21.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.21.woff2",
+  "bytes": 17348
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.22.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.22.woff2",
+  "bytes": 17328
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.23.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.23.woff2",
+  "bytes": 23916
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.24.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.24.woff2",
+  "bytes": 20944
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.25.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.25.woff2",
+  "bytes": 20020
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.26.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.26.woff2",
+  "bytes": 14648
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.27.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.27.woff2",
+  "bytes": 13856
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.28.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.28.woff2",
+  "bytes": 17632
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.29.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.29.woff2",
+  "bytes": 15056
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.3.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.3.woff2",
+  "bytes": 7596
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.30.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.30.woff2",
+  "bytes": 19432
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.31.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.31.woff2",
+  "bytes": 20300
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.32.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.32.woff2",
+  "bytes": 18248
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.33.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.33.woff2",
+  "bytes": 14268
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.34.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.34.woff2",
+  "bytes": 20000
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.35.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.35.woff2",
+  "bytes": 17748
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.36.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.36.woff2",
+  "bytes": 14416
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.37.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.37.woff2",
+  "bytes": 17932
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.38.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.38.woff2",
+  "bytes": 13988
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.39.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.39.woff2",
+  "bytes": 20748
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.4.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.4.woff2",
+  "bytes": 1680
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.40.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.40.woff2",
+  "bytes": 17180
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.41.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.41.woff2",
+  "bytes": 18668
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.42.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.42.woff2",
+  "bytes": 15304
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.43.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.43.woff2",
+  "bytes": 14936
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.44.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.44.woff2",
+  "bytes": 16232
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.45.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.45.woff2",
+  "bytes": 12464
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.46.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.46.woff2",
+  "bytes": 12200
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.47.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.47.woff2",
+  "bytes": 14500
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.48.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.48.woff2",
+  "bytes": 15476
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.49.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.49.woff2",
+  "bytes": 14488
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.5.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.5.woff2",
+  "bytes": 16176
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.50.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.50.woff2",
+  "bytes": 6792
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.51.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.51.woff2",
+  "bytes": 2616
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.52.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.52.woff2",
+  "bytes": 9396
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.53.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.53.woff2",
+  "bytes": 5616
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.54.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.54.woff2",
+  "bytes": 1720
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.55.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.55.woff2",
+  "bytes": 1608
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.56.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.56.woff2",
+  "bytes": 4164
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.57.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.57.woff2",
+  "bytes": 1264
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.58.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.58.woff2",
+  "bytes": 6824
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.59.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.59.woff2",
+  "bytes": 4636
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.6.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.6.woff2",
+  "bytes": 19252
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.60.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.60.woff2",
+  "bytes": 10748
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.61.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.61.woff2",
+  "bytes": 10716
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.62.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.62.woff2",
+  "bytes": 9880
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.63.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.63.woff2",
+  "bytes": 9000
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.64.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.64.woff2",
+  "bytes": 11436
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.65.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.65.woff2",
+  "bytes": 10656
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.66.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.66.woff2",
+  "bytes": 9396
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.67.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.67.woff2",
+  "bytes": 9324
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.68.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.68.woff2",
+  "bytes": 10524
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.69.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.69.woff2",
+  "bytes": 10024
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.7.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.7.woff2",
+  "bytes": 20880
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.70.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.70.woff2",
+  "bytes": 9864
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.71.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.71.woff2",
+  "bytes": 9308
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.72.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.72.woff2",
+  "bytes": 10940
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.73.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.73.woff2",
+  "bytes": 9900
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.74.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.74.woff2",
+  "bytes": 9168
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.75.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.75.woff2",
+  "bytes": 9476
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.76.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.76.woff2",
+  "bytes": 9364
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.77.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.77.woff2",
+  "bytes": 10096
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.78.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.78.woff2",
+  "bytes": 10368
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.79.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.79.woff2",
+  "bytes": 9936
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.8.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.8.woff2",
+  "bytes": 18808
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.80.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.80.woff2",
+  "bytes": 9476
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.81.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.81.woff2",
+  "bytes": 9084
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.82.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.82.woff2",
+  "bytes": 9900
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.83.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.83.woff2",
+  "bytes": 9876
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.84.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.84.woff2",
+  "bytes": 9224
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.85.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.85.woff2",
+  "bytes": 8704
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.86.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.86.woff2",
+  "bytes": 8756
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.87.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.87.woff2",
+  "bytes": 9924
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.88.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.88.woff2",
+  "bytes": 8964
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.89.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.89.woff2",
+  "bytes": 9292
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.9.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.9.woff2",
+  "bytes": 17464
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.90.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.90.woff2",
+  "bytes": 9856
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.91.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.91.woff2",
+  "bytes": 9672
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.92.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.92.woff2",
+  "bytes": 9080
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.93.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.93.woff2",
+  "bytes": 9360
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.94.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.94.woff2",
+  "bytes": 9836
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.95.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.95.woff2",
+  "bytes": 8972
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.96.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.96.woff2",
+  "bytes": 9152
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.97.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.97.woff2",
+  "bytes": 8780
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.98.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.98.woff2",
+  "bytes": 9820
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.99.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqodNaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.99.woff2",
+  "bytes": 9832
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PWW3YTUtP2d7DRA.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PWW3YTUtP2d7DRA.woff2",
+  "bytes": 1672
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PWWPYTUtP2d4.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PWWPYTUtP2d4.woff2",
+  "bytes": 9564
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PWWfYTUtP2d7DRA.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PWWfYTUtP2d7DRA.woff2",
+  "bytes": 4688
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.10.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.10.woff2",
+  "bytes": 19296
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.100.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.100.woff2",
+  "bytes": 10088
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.101.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.101.woff2",
+  "bytes": 8264
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.102.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.102.woff2",
+  "bytes": 9072
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.103.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.103.woff2",
+  "bytes": 9228
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.104.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.104.woff2",
+  "bytes": 9316
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.105.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.105.woff2",
+  "bytes": 9372
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.106.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.106.woff2",
+  "bytes": 10060
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.107.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.107.woff2",
+  "bytes": 8920
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.108.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.108.woff2",
+  "bytes": 9960
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.109.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.109.woff2",
+  "bytes": 8452
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.11.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.11.woff2",
+  "bytes": 19804
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.110.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.110.woff2",
+  "bytes": 8112
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.111.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.111.woff2",
+  "bytes": 9056
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.112.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.112.woff2",
+  "bytes": 8348
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.113.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.113.woff2",
+  "bytes": 7704
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.114.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.114.woff2",
+  "bytes": 7800
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.115.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.115.woff2",
+  "bytes": 8188
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.116.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.116.woff2",
+  "bytes": 8336
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.117.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.117.woff2",
+  "bytes": 6208
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.118.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.118.woff2",
+  "bytes": 6764
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.119.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.119.woff2",
+  "bytes": 17420
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.12.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.12.woff2",
+  "bytes": 16664
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.13.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.13.woff2",
+  "bytes": 15528
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.14.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.14.woff2",
+  "bytes": 16596
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.15.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.15.woff2",
+  "bytes": 19492
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.16.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.16.woff2",
+  "bytes": 15652
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.17.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.17.woff2",
+  "bytes": 18076
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.18.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.18.woff2",
+  "bytes": 16388
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.19.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.19.woff2",
+  "bytes": 18876
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.2.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.2.woff2",
+  "bytes": 928
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.20.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.20.woff2",
+  "bytes": 15220
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.21.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.21.woff2",
+  "bytes": 17004
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.22.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.22.woff2",
+  "bytes": 17212
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.23.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.23.woff2",
+  "bytes": 22856
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.24.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.24.woff2",
+  "bytes": 20468
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.25.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.25.woff2",
+  "bytes": 19448
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.26.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.26.woff2",
+  "bytes": 14464
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.27.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.27.woff2",
+  "bytes": 13692
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.28.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.28.woff2",
+  "bytes": 17352
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.29.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.29.woff2",
+  "bytes": 14952
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.3.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.3.woff2",
+  "bytes": 7604
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.30.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.30.woff2",
+  "bytes": 19268
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.31.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.31.woff2",
+  "bytes": 19696
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.32.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.32.woff2",
+  "bytes": 17796
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.33.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.33.woff2",
+  "bytes": 13844
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.34.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.34.woff2",
+  "bytes": 19668
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.35.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.35.woff2",
+  "bytes": 17372
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.36.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.36.woff2",
+  "bytes": 14200
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.37.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.37.woff2",
+  "bytes": 17864
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.38.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.38.woff2",
+  "bytes": 13584
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.39.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.39.woff2",
+  "bytes": 20260
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.4.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.4.woff2",
+  "bytes": 1640
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.40.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.40.woff2",
+  "bytes": 16436
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.41.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.41.woff2",
+  "bytes": 18492
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.42.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.42.woff2",
+  "bytes": 15180
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.43.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.43.woff2",
+  "bytes": 14364
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.44.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.44.woff2",
+  "bytes": 16160
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.45.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.45.woff2",
+  "bytes": 12452
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.46.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.46.woff2",
+  "bytes": 12240
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.47.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.47.woff2",
+  "bytes": 14460
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.48.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.48.woff2",
+  "bytes": 15200
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.49.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.49.woff2",
+  "bytes": 14204
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.5.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.5.woff2",
+  "bytes": 15960
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.50.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.50.woff2",
+  "bytes": 6864
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.51.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.51.woff2",
+  "bytes": 2540
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.52.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.52.woff2",
+  "bytes": 9180
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.53.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.53.woff2",
+  "bytes": 5720
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.54.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.54.woff2",
+  "bytes": 1652
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.55.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.55.woff2",
+  "bytes": 1616
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.56.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.56.woff2",
+  "bytes": 4140
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.57.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.57.woff2",
+  "bytes": 1264
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.58.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.58.woff2",
+  "bytes": 6596
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.59.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.59.woff2",
+  "bytes": 4580
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.6.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.6.woff2",
+  "bytes": 18208
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.60.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.60.woff2",
+  "bytes": 10776
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.61.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.61.woff2",
+  "bytes": 10656
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.62.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.62.woff2",
+  "bytes": 9872
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.63.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.63.woff2",
+  "bytes": 8984
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.64.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.64.woff2",
+  "bytes": 11316
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.65.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.65.woff2",
+  "bytes": 10632
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.66.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.66.woff2",
+  "bytes": 9328
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.67.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.67.woff2",
+  "bytes": 9292
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.68.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.68.woff2",
+  "bytes": 10568
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.69.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.69.woff2",
+  "bytes": 9940
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.7.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.7.woff2",
+  "bytes": 19676
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.70.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.70.woff2",
+  "bytes": 10008
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.71.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.71.woff2",
+  "bytes": 9380
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.72.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.72.woff2",
+  "bytes": 10856
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.73.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.73.woff2",
+  "bytes": 9916
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.74.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.74.woff2",
+  "bytes": 9172
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.75.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.75.woff2",
+  "bytes": 9404
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.76.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.76.woff2",
+  "bytes": 9284
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.77.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.77.woff2",
+  "bytes": 10000
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.78.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.78.woff2",
+  "bytes": 10412
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.79.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.79.woff2",
+  "bytes": 9888
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.8.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.8.woff2",
+  "bytes": 17952
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.80.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.80.woff2",
+  "bytes": 9576
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.81.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.81.woff2",
+  "bytes": 9024
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.82.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.82.woff2",
+  "bytes": 9876
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.83.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.83.woff2",
+  "bytes": 9888
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.84.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.84.woff2",
+  "bytes": 9252
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.85.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.85.woff2",
+  "bytes": 8724
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.86.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.86.woff2",
+  "bytes": 8716
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.87.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.87.woff2",
+  "bytes": 9816
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.88.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.88.woff2",
+  "bytes": 8968
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.89.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.89.woff2",
+  "bytes": 9316
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.9.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.9.woff2",
+  "bytes": 17028
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.90.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.90.woff2",
+  "bytes": 9836
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.91.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.91.woff2",
+  "bytes": 9656
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.92.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.92.woff2",
+  "bytes": 8996
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.93.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.93.woff2",
+  "bytes": 9220
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.94.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.94.woff2",
+  "bytes": 9844
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.95.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.95.woff2",
+  "bytes": 8916
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.96.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.96.woff2",
+  "bytes": 9144
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.97.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.97.woff2",
+  "bytes": 8844
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.98.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.98.woff2",
+  "bytes": 9800
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.99.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqr9PaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.99.woff2",
+  "bytes": 9800
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LWW3YTUtP2d7DRA.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LWW3YTUtP2d7DRA.woff2",
+  "bytes": 1676
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LWWPYTUtP2d4.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LWWPYTUtP2d4.woff2",
+  "bytes": 9588
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LWWfYTUtP2d7DRA.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LWWfYTUtP2d7DRA.woff2",
+  "bytes": 4700
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.10.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.10.woff2",
+  "bytes": 19648
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.100.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.100.woff2",
+  "bytes": 10032
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.101.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.101.woff2",
+  "bytes": 8344
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.102.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.102.woff2",
+  "bytes": 9064
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.103.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.103.woff2",
+  "bytes": 9296
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.104.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.104.woff2",
+  "bytes": 9244
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.105.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.105.woff2",
+  "bytes": 9272
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.106.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.106.woff2",
+  "bytes": 10052
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.107.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.107.woff2",
+  "bytes": 8840
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.108.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.108.woff2",
+  "bytes": 9900
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.109.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.109.woff2",
+  "bytes": 8340
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.11.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.11.woff2",
+  "bytes": 19388
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.110.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.110.woff2",
+  "bytes": 8160
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.111.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.111.woff2",
+  "bytes": 9056
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.112.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.112.woff2",
+  "bytes": 8352
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.113.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.113.woff2",
+  "bytes": 7664
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.114.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.114.woff2",
+  "bytes": 7864
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.115.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.115.woff2",
+  "bytes": 8200
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.116.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.116.woff2",
+  "bytes": 8376
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.117.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.117.woff2",
+  "bytes": 6136
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.118.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.118.woff2",
+  "bytes": 6812
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.119.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.119.woff2",
+  "bytes": 18424
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.12.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.12.woff2",
+  "bytes": 15916
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.13.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.13.woff2",
+  "bytes": 15964
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.14.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.14.woff2",
+  "bytes": 17000
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.15.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.15.woff2",
+  "bytes": 20024
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.16.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.16.woff2",
+  "bytes": 15932
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.17.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.17.woff2",
+  "bytes": 18416
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.18.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.18.woff2",
+  "bytes": 16876
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.19.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.19.woff2",
+  "bytes": 18520
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.2.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.2.woff2",
+  "bytes": 940
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.20.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.20.woff2",
+  "bytes": 14836
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.21.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.21.woff2",
+  "bytes": 17444
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.22.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.22.woff2",
+  "bytes": 17236
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.23.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.23.woff2",
+  "bytes": 23600
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.24.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.24.woff2",
+  "bytes": 20592
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.25.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.25.woff2",
+  "bytes": 19616
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.26.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.26.woff2",
+  "bytes": 14640
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.27.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.27.woff2",
+  "bytes": 13736
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.28.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.28.woff2",
+  "bytes": 17532
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.29.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.29.woff2",
+  "bytes": 15108
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.3.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.3.woff2",
+  "bytes": 7652
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.30.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.30.woff2",
+  "bytes": 19352
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.31.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.31.woff2",
+  "bytes": 20028
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.32.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.32.woff2",
+  "bytes": 18172
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.33.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.33.woff2",
+  "bytes": 14112
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.34.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.34.woff2",
+  "bytes": 19948
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.35.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.35.woff2",
+  "bytes": 17448
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.36.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.36.woff2",
+  "bytes": 14276
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.37.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.37.woff2",
+  "bytes": 17872
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.38.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.38.woff2",
+  "bytes": 13700
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.39.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.39.woff2",
+  "bytes": 20580
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.4.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.4.woff2",
+  "bytes": 1632
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.40.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.40.woff2",
+  "bytes": 17048
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.41.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.41.woff2",
+  "bytes": 18524
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.42.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.42.woff2",
+  "bytes": 15156
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.43.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.43.woff2",
+  "bytes": 14816
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.44.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.44.woff2",
+  "bytes": 16144
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.45.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.45.woff2",
+  "bytes": 12392
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.46.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.46.woff2",
+  "bytes": 12120
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.47.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.47.woff2",
+  "bytes": 14372
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.48.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.48.woff2",
+  "bytes": 15448
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.49.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.49.woff2",
+  "bytes": 14332
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.5.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.5.woff2",
+  "bytes": 16092
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.50.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.50.woff2",
+  "bytes": 6748
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.51.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.51.woff2",
+  "bytes": 2640
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.52.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.52.woff2",
+  "bytes": 9344
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.53.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.53.woff2",
+  "bytes": 5584
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.54.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.54.woff2",
+  "bytes": 1764
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.55.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.55.woff2",
+  "bytes": 1616
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.56.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.56.woff2",
+  "bytes": 4168
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.57.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.57.woff2",
+  "bytes": 1272
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.58.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.58.woff2",
+  "bytes": 6712
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.59.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.59.woff2",
+  "bytes": 4620
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.6.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.6.woff2",
+  "bytes": 18716
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.60.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.60.woff2",
+  "bytes": 10784
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.61.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.61.woff2",
+  "bytes": 10684
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.62.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.62.woff2",
+  "bytes": 9852
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.63.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.63.woff2",
+  "bytes": 9012
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.64.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.64.woff2",
+  "bytes": 11364
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.65.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.65.woff2",
+  "bytes": 10652
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.66.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.66.woff2",
+  "bytes": 9448
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.67.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.67.woff2",
+  "bytes": 9240
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.68.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.68.woff2",
+  "bytes": 10504
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.69.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.69.woff2",
+  "bytes": 10008
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.7.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.7.woff2",
+  "bytes": 20412
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.70.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.70.woff2",
+  "bytes": 9848
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.71.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.71.woff2",
+  "bytes": 9276
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.72.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.72.woff2",
+  "bytes": 11012
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.73.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.73.woff2",
+  "bytes": 9876
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.74.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.74.woff2",
+  "bytes": 9096
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.75.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.75.woff2",
+  "bytes": 9496
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.76.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.76.woff2",
+  "bytes": 9368
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.77.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.77.woff2",
+  "bytes": 10032
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.78.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.78.woff2",
+  "bytes": 10452
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.79.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.79.woff2",
+  "bytes": 9960
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.8.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.8.woff2",
+  "bytes": 18628
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.80.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.80.woff2",
+  "bytes": 9476
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.81.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.81.woff2",
+  "bytes": 9068
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.82.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.82.woff2",
+  "bytes": 9780
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.83.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.83.woff2",
+  "bytes": 9848
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.84.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.84.woff2",
+  "bytes": 9140
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.85.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.85.woff2",
+  "bytes": 8720
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.86.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.86.woff2",
+  "bytes": 8752
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.87.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.87.woff2",
+  "bytes": 9740
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.88.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.88.woff2",
+  "bytes": 8956
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.89.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.89.woff2",
+  "bytes": 9272
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.9.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.9.woff2",
+  "bytes": 17248
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.90.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.90.woff2",
+  "bytes": 9868
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.91.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.91.woff2",
+  "bytes": 9676
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.92.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.92.woff2",
+  "bytes": 9048
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.93.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.93.woff2",
+  "bytes": 9328
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.94.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.94.woff2",
+  "bytes": 9780
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.95.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.95.woff2",
+  "bytes": 8992
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.96.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.96.woff2",
+  "bytes": 9124
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.97.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.97.woff2",
+  "bytes": 8752
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.98.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.98.woff2",
+  "bytes": 9720
+ },
+ {
+  "from": "fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.99.woff2",
+  "to": "medicine-guide/fonts/files/gNMVW2drQpDw0GjzrVNFf_valaDBcznOqs9LaWHSSmlNk8rxVYz1keqDognBR0dnbIQ0DZlb2g.99.woff2",
+  "bytes": 9848
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.10.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.10.woff2",
+  "bytes": 19564
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.100.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.100.woff2",
+  "bytes": 10004
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.101.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.101.woff2",
+  "bytes": 8344
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.102.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.102.woff2",
+  "bytes": 9040
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.103.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.103.woff2",
+  "bytes": 9232
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.104.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.104.woff2",
+  "bytes": 9252
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.105.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.105.woff2",
+  "bytes": 9268
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.106.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.106.woff2",
+  "bytes": 10044
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.107.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.107.woff2",
+  "bytes": 8808
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.108.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.108.woff2",
+  "bytes": 9928
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.109.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.109.woff2",
+  "bytes": 8312
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.11.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.11.woff2",
+  "bytes": 19640
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.110.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.110.woff2",
+  "bytes": 8088
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.111.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.111.woff2",
+  "bytes": 9028
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.112.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.112.woff2",
+  "bytes": 8396
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.113.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.113.woff2",
+  "bytes": 7728
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.114.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.114.woff2",
+  "bytes": 7724
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.115.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.115.woff2",
+  "bytes": 8240
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.116.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.116.woff2",
+  "bytes": 8308
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.117.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.117.woff2",
+  "bytes": 6128
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.118.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.118.woff2",
+  "bytes": 6860
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.119.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.119.woff2",
+  "bytes": 18240
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.12.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.12.woff2",
+  "bytes": 16692
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.13.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.13.woff2",
+  "bytes": 15728
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.14.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.14.woff2",
+  "bytes": 17016
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.15.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.15.woff2",
+  "bytes": 20040
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.16.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.16.woff2",
+  "bytes": 15904
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.17.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.17.woff2",
+  "bytes": 18364
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.18.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.18.woff2",
+  "bytes": 16740
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.19.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.19.woff2",
+  "bytes": 18432
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.2.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.2.woff2",
+  "bytes": 932
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.20.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.20.woff2",
+  "bytes": 14820
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.21.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.21.woff2",
+  "bytes": 17436
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.22.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.22.woff2",
+  "bytes": 17132
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.23.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.23.woff2",
+  "bytes": 23548
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.24.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.24.woff2",
+  "bytes": 20132
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.25.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.25.woff2",
+  "bytes": 19124
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.26.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.26.woff2",
+  "bytes": 14456
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.27.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.27.woff2",
+  "bytes": 13812
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.28.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.28.woff2",
+  "bytes": 17612
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.29.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.29.woff2",
+  "bytes": 15016
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.3.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.3.woff2",
+  "bytes": 7652
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.30.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.30.woff2",
+  "bytes": 19160
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.31.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.31.woff2",
+  "bytes": 19988
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.32.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.32.woff2",
+  "bytes": 18104
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.33.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.33.woff2",
+  "bytes": 13980
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.34.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.34.woff2",
+  "bytes": 19896
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.35.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.35.woff2",
+  "bytes": 17040
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.36.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.36.woff2",
+  "bytes": 14188
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.37.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.37.woff2",
+  "bytes": 17884
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.38.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.38.woff2",
+  "bytes": 13732
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.39.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.39.woff2",
+  "bytes": 20664
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.4.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.4.woff2",
+  "bytes": 1644
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.40.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.40.woff2",
+  "bytes": 16748
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.41.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.41.woff2",
+  "bytes": 18580
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.42.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.42.woff2",
+  "bytes": 15148
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.43.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.43.woff2",
+  "bytes": 14836
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.44.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.44.woff2",
+  "bytes": 16088
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.45.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.45.woff2",
+  "bytes": 12360
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.46.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.46.woff2",
+  "bytes": 12224
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.47.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.47.woff2",
+  "bytes": 14416
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.48.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.48.woff2",
+  "bytes": 15384
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.49.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.49.woff2",
+  "bytes": 14304
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.5.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.5.woff2",
+  "bytes": 16172
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.50.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.50.woff2",
+  "bytes": 6792
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.51.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.51.woff2",
+  "bytes": 2676
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.52.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.52.woff2",
+  "bytes": 9448
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.53.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.53.woff2",
+  "bytes": 5492
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.54.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.54.woff2",
+  "bytes": 1732
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.55.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.55.woff2",
+  "bytes": 1604
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.56.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.56.woff2",
+  "bytes": 4196
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.57.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.57.woff2",
+  "bytes": 1260
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.58.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.58.woff2",
+  "bytes": 6780
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.59.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.59.woff2",
+  "bytes": 4716
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.6.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.6.woff2",
+  "bytes": 18228
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.60.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.60.woff2",
+  "bytes": 10800
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.61.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.61.woff2",
+  "bytes": 10692
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.62.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.62.woff2",
+  "bytes": 9832
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.63.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.63.woff2",
+  "bytes": 8960
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.64.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.64.woff2",
+  "bytes": 11384
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.65.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.65.woff2",
+  "bytes": 10668
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.66.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.66.woff2",
+  "bytes": 9504
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.67.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.67.woff2",
+  "bytes": 9272
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.68.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.68.woff2",
+  "bytes": 10476
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.69.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.69.woff2",
+  "bytes": 10004
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.7.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.7.woff2",
+  "bytes": 20332
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.70.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.70.woff2",
+  "bytes": 9852
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.71.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.71.woff2",
+  "bytes": 9300
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.72.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.72.woff2",
+  "bytes": 11112
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.73.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.73.woff2",
+  "bytes": 9964
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.74.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.74.woff2",
+  "bytes": 9124
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.75.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.75.woff2",
+  "bytes": 9412
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.76.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.76.woff2",
+  "bytes": 9368
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.77.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.77.woff2",
+  "bytes": 10080
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.78.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.78.woff2",
+  "bytes": 10384
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.79.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.79.woff2",
+  "bytes": 10060
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.8.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.8.woff2",
+  "bytes": 18224
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.80.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.80.woff2",
+  "bytes": 9524
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.81.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.81.woff2",
+  "bytes": 9136
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.82.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.82.woff2",
+  "bytes": 9752
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.83.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.83.woff2",
+  "bytes": 9764
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.84.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.84.woff2",
+  "bytes": 9172
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.85.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.85.woff2",
+  "bytes": 8704
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.86.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.86.woff2",
+  "bytes": 8744
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.87.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.87.woff2",
+  "bytes": 9720
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.88.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.88.woff2",
+  "bytes": 9008
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.89.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.89.woff2",
+  "bytes": 9300
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.9.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.9.woff2",
+  "bytes": 17568
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.90.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.90.woff2",
+  "bytes": 9768
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.91.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.91.woff2",
+  "bytes": 9684
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.92.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.92.woff2",
+  "bytes": 9040
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.93.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.93.woff2",
+  "bytes": 9264
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.94.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.94.woff2",
+  "bytes": 9792
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.95.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.95.woff2",
+  "bytes": 8992
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.96.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.96.woff2",
+  "bytes": 9208
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.97.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.97.woff2",
+  "bytes": 8804
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.98.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.98.woff2",
+  "bytes": 9672
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.99.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOkj5iS2z4CnVHwbSaNYf6hPiImB7BfkJ3ZpFRYQ.99.woff2",
+  "bytes": 9808
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOojJoTE76QGF10A.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOojJoTE76QGF10A.woff2",
+  "bytes": 1676
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOojhoTE76QGF10A.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOojhoTE76QGF10A.woff2",
+  "bytes": 4704
+ },
+ {
+  "from": "fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOojxoTE76QGE.woff2",
+  "to": "medicine-guide/fonts/files/gNMYW2drQpDw0GjzrVNFf_valaDBcznOojxoTE76QGE.woff2",
+  "bytes": 9752
+ },
+ {
+  "from": "fonts/files/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLySOxKsv4RnUPU.woff2",
+  "to": "medicine-guide/fonts/files/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLySOxKsv4RnUPU.woff2",
+  "bytes": 13216
+ },
+ {
+  "from": "fonts/files/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLyTOxKsv4RnUPU.woff2",
+  "to": "medicine-guide/fonts/files/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLyTOxKsv4RnUPU.woff2",
+  "bytes": 32672
+ },
+ {
+  "from": "fonts/files/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxKsv4Rn.woff2",
+  "to": "medicine-guide/fonts/files/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxKsv4Rn.woff2",
+  "bytes": 34940
+ }
+]

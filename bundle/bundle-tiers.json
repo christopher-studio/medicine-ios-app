@@ -1,0 +1,22 @@
+{
+ "note": "T1=初期バンドル確定分。T2=分割する場合の初回DL候補（hi LOD＋断層アトラス）。確定リスト本体は bundle-files.json（全件）。",
+ "tiers": {
+  "T1": {
+   "files": 424,
+   "bytes": 86792875,
+   "MiB": 82.77
+  },
+  "T2-atlas": {
+   "files": 12,
+   "bytes": 26654394,
+   "MiB": 25.42
+  },
+  "T2-hi": {
+   "files": 54,
+   "bytes": 90319721,
+   "MiB": 86.14
+  }
+ },
+ "totalFiles": 490,
+ "totalBytes": 203766990
+}
