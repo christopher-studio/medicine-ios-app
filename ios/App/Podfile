@@ -1,6 +1,6 @@
 require_relative '../../node_modules/@capacitor/ios/scripts/pods_helpers'
 
-platform :ios, '14.0'
+platform :ios, '16.0'
 use_frameworks!
 
 # workaround to avoid Xcode caching of Pods that requires
@@ -27,4 +27,14 @@ end
 
 post_install do |installer|
   assertDeploymentTarget(installer)
+  # DECISIONS.md fixes the app floor at iOS 16.0, and Xcode 27.x rejects
+  # deployment targets below 15.0. The Capacitor podspecs (in node_modules
+  # and ios/capacitor-cordova-ios-plugins) still declare 14.0, and
+  # assertDeploymentTarget only enforces >= 14.0, so force every pod
+  # target to 16.0 here.
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0'
+    end
+  end
 end
