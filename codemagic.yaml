@@ -21,7 +21,16 @@
 # expires 2027-12-27. Profile: "Medicine Guide App Store"
 # (VJFM2J94LB, UUID b5c66b0b-81cd-4e52-a4e7-3e060a7f1750), expires
 # 2027-12-27. The `ios_signing` block below makes Codemagic fetch
-# and apply exactly these files at build time.
+# and install exactly these files at build time — but fetching is
+# ALL it does. Applying the profile to the Xcode project and
+# generating ~/export_options.plist is the job of the
+# `xcode-project use-profiles` step, which must stay in the script
+# list: build #3 (2026-12-27) dropped it together with the other
+# CLI signing steps and failed in 3s at "Build signed IPA for App
+# Store" with `xcode-project: error: argument
+# --export-options-plist: Path "/Users/builder/export_options.plist"
+# does not exist`, because build-ipa defaults that argument to
+# $HOME/export_options.plist, a file only use-profiles creates.
 # Goal of this workflow: prove the iOS build passes end-to-end WITHOUT
 # code signing (the GitHub Actions macOS runners kept failing on
 # capacity). Web assets are committed under ios/App/App/public, so no
@@ -106,6 +115,14 @@ workflows:
         script: |
           cd ios/App
           agvtool new-version -all "$BUILD_NUMBER"
+      - name: Set up code signing settings on Xcode project
+        # Applies the profile that the `ios_signing` block fetched
+        # (Medicine Guide App Store, VJFM2J94LB) to App.xcodeproj and
+        # writes ~/export_options.plist, which the next step's
+        # build-ipa reads by default. Without this step build-ipa
+        # aborts on the missing plist (build #3 failure).
+        script: |
+          xcode-project use-profiles
       - name: Build signed IPA for App Store
         script: |
           xcode-project build-ipa \
