@@ -14,6 +14,28 @@
  *  3. Google Fonts <link> tags are replaced with the bundled local
  *     fonts.css (fonts are OFL-licensed; see bundle/fonts/).
  *  4. Any remaining href="../" is rewritten to the guide home.
+ *  5. Harm-reduction category gate (2026-12-27): the category's tab
+ *     button and view section are stripped, and
+ *     harmreduction-data.js is dropped from the tree, UNLESS
+ *     bundle/features.json sets {"harmreduction": true} — a
+ *     deliberate App Store submission-time decision (DECISIONS
+ *     「ハームリダクション枠」). Including it also requires the
+ *     data file to be listed in bundle/bundle-files.json.
+ *  6. STUDIO account snippet cut (2026-12-28): the site page carries
+ *     the STUDIO-ACCOUNT-SNIPPET (Firebase Realtime Database sync of
+ *     the user's name + on-device state, keyed by a transfer code).
+ *     The standalone app collects NO data (App Privacy: Data Not
+ *     Collected), so the whole marked block is cut, together with
+ *     its two references outside the block: the per-page
+ *     window.__STUDIO_ACCT_CFG__ assignment script and the
+ *     '#studio-acct-panel,' entries in the pull-to-refresh panel
+ *     selector lists. Same cut as the HANDS standalone transform.
+ *     After transforming, the whole www tree is scanned: any
+ *     surviving firebase / STUDIO_ACCT / studio-acct / arcade-drive
+ *     reference fails the build loudly. See
+ *     ~/workspace/medicine-firebase-strip-2026-12-28/RECORD.md and
+ *     the transmission inventory in medicine-app-store-submission-
+ *     2026-12-27/PRIVACY-TRANSMISSION-INVENTORY-2026-12-28.md.
  *
  * After transforming, the tree is scanned: any surviving reference to
  * ../anime|brain|film|signs|sound or href="../" fails the build loudly.
@@ -33,6 +55,13 @@ function walk(dir, out) {
     else if (e.isFile()) out.push(p);
   }
   return out;
+}
+
+function harmredEnabled() {
+  try {
+    const p = path.join(__dirname, '..', 'bundle', 'features.json');
+    return JSON.parse(fs.readFileSync(p, 'utf8')).harmreduction === true;
+  } catch { return false; }
 }
 
 function transformHtml(html, rel) {
@@ -58,6 +87,45 @@ function transformHtml(html, rel) {
     changes.push('portal-href');
     return 'href="index.html"';
   });
+  // 5. Harm-reduction category gate (see header note 5).
+  if (!harmredEnabled()) {
+    html = html.replace(/<button[^>]*data-view="view-harmred"[^>]*>[^<]*<\/button>/g, () => {
+      changes.push('harmred-tab-removed');
+      return '';
+    });
+    html = html.replace(/<section class="view" id="view-harmred">[\s\S]*?<\/section>/g, () => {
+      changes.push('harmred-section-removed');
+      return '';
+    });
+  }
+  // 6. STUDIO account snippet cut (see header note 6). Index-based
+  // slicing, not a regex: the block carries documentation prose with
+  // literal tags in it. A start marker without its end marker is
+  // site drift — fail loudly instead of shipping a half-cut page.
+  const ACCT_OPEN = '<!-- STUDIO-ACCOUNT-SNIPPET';
+  const ACCT_CLOSE = '<!-- /STUDIO-ACCOUNT-SNIPPET';
+  const aOpen = html.indexOf(ACCT_OPEN);
+  if (aOpen >= 0) {
+    const aClose = html.indexOf(ACCT_CLOSE, aOpen);
+    if (aClose < 0) throw new Error('account snippet: closing marker missing in ' + rel);
+    const aEnd = html.indexOf('-->', aClose);
+    if (aEnd < 0) throw new Error('account snippet: closing comment unterminated in ' + rel);
+    html = html.slice(0, aOpen) + html.slice(aEnd + 3);
+    changes.push('account-snippet-removed');
+  }
+  // The snippet's per-page config assignment (a reference to the
+  // removed block; inert alone, but part of the snippet wiring).
+  html = html.replace(/<script>window\.__STUDIO_ACCT_CFG__=[\s\S]*?<\/script>\s*/g, () => {
+    changes.push('account-cfg-removed');
+    return '';
+  });
+  // The pull-to-refresh module lists the account panel among the
+  // panels it must not hijack; the panel no longer exists, so drop
+  // just that selector entry (the remaining selectors stay valid).
+  html = html.replace(/#studio-acct-panel,/g, () => {
+    changes.push('account-panel-ref-removed');
+    return '';
+  });
   return { html, changes };
 }
 
@@ -74,6 +142,11 @@ function applyStandaloneTransform(wwwDir) {
       report.pages.push({ file: path.relative(wwwDir, file), changes });
     }
   }
+  // Harm-reduction data file: dropped unless the category is enabled.
+  if (!harmredEnabled()) {
+    const hrPath = path.join(guideDir, 'harmreduction-data.js');
+    if (fs.existsSync(hrPath)) { fs.unlinkSync(hrPath); report.harmredDataRemoved = true; }
+  }
   // Verification scan over every text file in the guide tree.
   const offenders = [];
   for (const file of walk(guideDir, [])) {
@@ -88,6 +161,21 @@ function applyStandaloneTransform(wwwDir) {
   report.offenders = offenders;
   if (offenders.length) {
     throw new Error('standalone transform incomplete: ' + JSON.stringify(offenders));
+  }
+  // Account/Firebase scan over EVERY text file in the www tree (not
+  // just the guide pages): the snippet cut above is only complete if
+  // no reference survives anywhere the app ships. See header note 6.
+  const ACCT_PATTERNS = ['firebase', 'STUDIO-ACCOUNT-SNIPPET', '__STUDIO_ACCT', 'studio-acct', 'arcade-drive'];
+  const acctOffenders = [];
+  for (const file of walk(wwwDir, [])) {
+    if (!/\.(html?|js|css|json)$/i.test(file)) continue;
+    const text = fs.readFileSync(file, 'utf8');
+    const hits = ACCT_PATTERNS.filter(p => text.toLowerCase().includes(p.toLowerCase()));
+    if (hits.length) acctOffenders.push({ file: path.relative(wwwDir, file), patterns: hits });
+  }
+  report.acctOffenders = acctOffenders;
+  if (acctOffenders.length) {
+    throw new Error('account snippet remnants survive the transform: ' + JSON.stringify(acctOffenders));
   }
   return report;
 }
