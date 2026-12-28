@@ -170,7 +170,7 @@ var FAMOUS = [{"id": "serotonin", "cid": 5202, "f": "C10H12N2O", "cat": "neuro",
       if(e.med) h += '<p class="fm-med">' + esc2(L2(FMSTR.medNote)) + '</p>';
       h += '<p class="fm-src">' + esc2(L2(FMSTR.srcLbl))
         + ': <a href="https://pubchem.ncbi.nlm.nih.gov/compound/' + e.cid + '" target="_blank" rel="noopener">PubChem CID ' + e.cid + '</a></p>';
-      if(window.__STUDIO_REPORT_BTN__) h += '<div class="studio-rpt-wrap">' + window.__STUDIO_REPORT_BTN__('MEDICINE', 'famous-' + e.id, L2(e.name)) + '</div>';
+      h += '<span hidden data-med-id="famous-' + e.id + '"></span>';
       h += '</div>';
     }
     return h + '</div>';

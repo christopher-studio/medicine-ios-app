@@ -2108,7 +2108,7 @@ return out;
       h += detailFlipHtml("i:" + g.id);
       if (window.__MAP3D_IDS__ && window.__MAP3D_IDS__[g.id]) h += '<div style="text-align:center;margin-top:14px"><button type="button" class="btn" data-map3d="' + g.id + '">' + esc(t("map3dBtn")) + '</button></div>';
       $("detailBody").innerHTML = h;
-      __rptMed(g.id, L(g.name));
+      __medDetailId(g.id);
       foldSections($("detailBody"));
       $("detailBody").querySelectorAll("[data-jump]").forEach(function(b){
         b.addEventListener("click", function(){
@@ -2304,7 +2304,7 @@ return out;
       h += detailFlipHtml("x:" + x.id);
       if (window.__MAP3D_IDS__ && window.__MAP3D_IDS__[x.id]) h += '<div style="text-align:center;margin-top:14px"><button type="button" class="btn" data-map3d="' + x.id + '">' + esc(t("map3dBtn")) + '</button></div>';
       $("detailBody").innerHTML = h;
-      __rptMed(x.id, xName(x));
+      __medDetailId(x.id);
       foldSections($("detailBody"));
       $("detailBody").querySelectorAll("[data-jump]").forEach(function(b){
         b.addEventListener("click", function(){

@@ -1,6 +1,6 @@
 {
  "dataVersion": "1.3.0",
- "generatedAt": "2026-12-28T11:09:04.626Z",
+ "generatedAt": "2026-12-28T19:10:43.056Z",
  "siteRepo": "christopher-studio/christopher-studio.github.io",
  "siteSha": null,
  "siteSnapshot": null,
@@ -42,8 +42,8 @@
   },
   {
    "file": "medicine-guide/core-data.js",
-   "bytes": 1532448,
-   "sha256": "cffaa10f67156d07df25152acbcfcfbe8ac249db99624276e92a76bf3922ac42"
+   "bytes": 1532437,
+   "sha256": "aacbc1a89a97641e24e6a549046cef2df2c3f0f8845da985143479f64c176cc6"
   },
   {
    "file": "medicine-guide/core-lazy.js",
@@ -92,13 +92,13 @@
   },
   {
    "file": "medicine-guide/elements-addon.js",
-   "bytes": 14761,
-   "sha256": "bedb97e82e10148aa8a668308337354369efff96a2d52f7bd995d57deef49a13"
+   "bytes": 15076,
+   "sha256": "05cce7632384f2ffcf6966f0a147ce862781afe7bb8aefee0faa41b629d057f5"
   },
   {
    "file": "medicine-guide/famous-src.js",
-   "bytes": 983198,
-   "sha256": "dab321ed7098cbeb4e6e55b778c33d26043cfb67b835eb87357441de87cf3ebc"
+   "bytes": 983106,
+   "sha256": "bc3d4ed5403f7b1d9abfb92833b42e99d1d7bbedbc5ca469525f4afdea844313"
   },
   {
    "file": "medicine-guide/flipside-data.js",
@@ -129,11 +129,6 @@
    "file": "medicine-guide/guide.js",
    "bytes": 889197,
    "sha256": "ce1e9a8841e511760fe9162d77088d76e9e8d43b99c6c1964f8f3f92da64ca5c"
-  },
-  {
-   "file": "medicine-guide/icon-picker.js",
-   "bytes": 32965,
-   "sha256": "b7126ca42dc40eb17f7ecff3e75c5dc840891db874078869774199d8f430fbcd"
   },
   {
    "file": "medicine-guide/icon-points.js",

@@ -10,8 +10,9 @@
    The generics & price section is Japan-only by design (country-dependent
    information): it renders only while the guide's #countrySel is JP, and
    re-renders when the country changes. Auto-render: the shim watches
-   #detailBody and reads the ingredient id from the host's own report button
-   (data-rpt "MEDICINE | <id> | <title>") — a unique ID anchor. */
+   #detailBody and reads the ingredient id from the data-med-id stamp
+   the app build places on (or inside) #detailBody — a unique ID anchor.
+   (Site builds read it from the host's report button instead.) */
 (function () {
   'use strict';
   var L = {
@@ -77,15 +78,19 @@
   try { var cs = document.currentScript; if (cs && cs.src) BASE = cs.src.replace(/[^\/]*$/, ''); } catch (e) {}
   var renderedKey = null;
   function currentId() {
-    var btn = document.querySelector('#detailBody .studio-rpt-btn');
-    if (!btn) return null;
-    var raw = btn.getAttribute('data-rpt');
+    /* App build: the report chip that used to carry the current
+       detail id is cut (standalone-transform note 8). The id is
+       stamped as data-med-id instead — on #detailBody itself for
+       ingredient / formula details (__medDetailId), on a hidden
+       marker inside it for famous details. */
+    var db = document.getElementById('detailBody');
+    if (!db) return null;
+    var raw = null;
+    var marker = db.querySelector('[data-med-id]');
+    if (marker) raw = marker.getAttribute('data-med-id');
+    if (!raw) raw = db.getAttribute('data-med-id');
     if (!raw) return null;
-    try {
-      var parts = decodeURIComponent(raw).split(' | ');
-      if (parts.length >= 2 && parts[0] === 'MEDICINE' && parts[1]) return parts[1].indexOf('famous-') === 0 ? parts[1].slice(7) : parts[1];
-    } catch (e) {}
-    return null;
+    return raw.indexOf('famous-') === 0 ? raw.slice(7) : raw;
   }
   function ensure() {
     var overlay = document.getElementById('detailOverlay');
