@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <script src="/native-shell.js"></script>
+<script src="data-update.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>人体の内側 | お薬ガイド MEDICINE</title>
@@ -110,8 +111,8 @@
 
 <script src="atlas-assets/spring.js"></script>
 <script src="atlas-assets/layer-stack.js"></script>
-<script src="atlas-assets/atlas-data.js"></script>
-<script src="atlas-assets/atlas-extra-names.js"></script>
+<script>window.MedicineDataUpdate?MedicineDataUpdate.writeScript("atlas-assets/atlas-data.js"):document.write('<script src="atlas-assets/atlas-data.js"><\/script>')</script>
+<script>window.MedicineDataUpdate?MedicineDataUpdate.writeScript("atlas-assets/atlas-extra-names.js"):document.write('<script src="atlas-assets/atlas-extra-names.js"><\/script>')</script>
 <script>
 'use strict';
 var LANGS = ['ja','en','ko','es','fr','zh','zht','pt','de','it'];
@@ -327,5 +328,12 @@ langSel.addEventListener('change', function () {
 applyLang();
 </script>
 <script src="data-foundation.js"></script>
+<script src="safety-info.js"></script>
+<script src="disclaimer.js"></script>
+<script src="report-error.js"></script>
+<script src="crash-log.js"></script>
+<script src="appearance.js"></script>
+<script src="app-icon.js"></script>
+<script src="icon-points.js"></script>
 </body>
 </html>

@@ -1,14 +1,24 @@
 {
- "dataVersion": "1.0.0",
- "generatedAt": "2026-12-27T06:16:12.322Z",
+ "dataVersion": "1.3.0",
+ "generatedAt": "2026-12-28T02:59:21.904Z",
  "siteRepo": "christopher-studio/christopher-studio.github.io",
- "siteSha": "265c86ede4dfe71a16e6017cce5cd2e8df0e9518",
- "siteSnapshot": "live-download from https://christopher-studio.github.io on 2026-12-26 (MST); every file size-verified against the live origin. 5 files had drifted from the 2026-12-26 plan list (body3d.js, core-data.js, core-lazy.js, index.html, xstr.js) and the live sizes were adopted.",
+ "siteSha": null,
+ "siteSnapshot": null,
  "datasets": [
   {
    "file": "medicine-guide/adoption.js",
    "bytes": 6350,
    "sha256": "469d4bab64d7175ab76fb14cf20d0bc1db48eafc8ddfac04112038b093bdb8a9"
+  },
+  {
+   "file": "medicine-guide/app-icon.js",
+   "bytes": 15959,
+   "sha256": "c46bd567ef02395f0bd46748e9bb35f7a236c2c95cf1b6596f5e84da5898dcc9"
+  },
+  {
+   "file": "medicine-guide/appearance.js",
+   "bytes": 6436,
+   "sha256": "4fb4a64f6551e259503d23611cf4060687c79a6a2b7cf626c4cf801ac8eb7136"
   },
   {
    "file": "medicine-guide/body3d-atlas.js",
@@ -32,13 +42,18 @@
   },
   {
    "file": "medicine-guide/core-data.js",
-   "bytes": 1493959,
-   "sha256": "60829ff09d5fa25083c992129aaa5157ac887e8c48f11c6d1cc3e50e53302282"
+   "bytes": 1532448,
+   "sha256": "cffaa10f67156d07df25152acbcfcfbe8ac249db99624276e92a76bf3922ac42"
   },
   {
    "file": "medicine-guide/core-lazy.js",
-   "bytes": 2016285,
-   "sha256": "6944a3af48b7dea48649fac3c3c288c56c7612da399396b4899d5ccf03987c4f"
+   "bytes": 2017854,
+   "sha256": "93197bb215f3f3001e2d8387e136088c998d6a4201fd4744a67bb9400921f13c"
+  },
+  {
+   "file": "medicine-guide/crash-log.js",
+   "bytes": 14068,
+   "sha256": "f3ec135680a3713e0a0d5efe1a035e3de855e43747aae190a357b8c0aadcfb63"
   },
   {
    "file": "medicine-guide/daily-spotlight.js",
@@ -51,9 +66,19 @@
    "sha256": "11b7e47afe0f812b11a0c8a72948c1c88a08034dfc8324f1c3deb42fed0c0d56"
   },
   {
+   "file": "medicine-guide/data-update.js",
+   "bytes": 33775,
+   "sha256": "d453021245bfede0c93d79a23d1c430386c4c67375bcc9ebc2ad867b786ef72d"
+  },
+  {
    "file": "medicine-guide/detail3d.js",
-   "bytes": 45852,
-   "sha256": "ef17f9d7a2e8094cef260b006f78cddbdb59ea70344bb35ab82234e763d3f157"
+   "bytes": 46370,
+   "sha256": "6c99a9dcc17be651401244d59e36d11f0b14e8b51257f11ce56029580169862c"
+  },
+  {
+   "file": "medicine-guide/disclaimer.js",
+   "bytes": 3443,
+   "sha256": "ee9174a7d9b7eaa5e3856239df0b39f801470ea69f245f5df4af740619a09bb2"
   },
   {
    "file": "medicine-guide/discovery-stories.json",
@@ -67,8 +92,8 @@
   },
   {
    "file": "medicine-guide/elements-addon.js",
-   "bytes": 14526,
-   "sha256": "48b9f682e96dc9543b00ca0d5b00923327b44b1d9ad526c0b0f8b837bd795199"
+   "bytes": 14761,
+   "sha256": "bedb97e82e10148aa8a668308337354369efff96a2d52f7bd995d57deef49a13"
   },
   {
    "file": "medicine-guide/famous-src.js",
@@ -102,8 +127,8 @@
   },
   {
    "file": "medicine-guide/guide.js",
-   "bytes": 825524,
-   "sha256": "fea40296c1c1fd2c47c12c92025ca59a7bbdbd353e23161262aa51edc7ae3ef3"
+   "bytes": 889197,
+   "sha256": "ce1e9a8841e511760fe9162d77088d76e9e8d43b99c6c1964f8f3f92da64ca5c"
   },
   {
    "file": "medicine-guide/icon-picker.js",
@@ -111,9 +136,19 @@
    "sha256": "b7126ca42dc40eb17f7ecff3e75c5dc840891db874078869774199d8f430fbcd"
   },
   {
+   "file": "medicine-guide/icon-points.js",
+   "bytes": 9357,
+   "sha256": "3a86028c95e1b4b307ef62f0469e53be4db326e7830da8492a121e39242abedf"
+  },
+  {
+   "file": "medicine-guide/illus-data.js",
+   "bytes": 7192,
+   "sha256": "c122ccf33cba92759125bc165accf85789046037a950f5b1a927d0da33ae84bf"
+  },
+  {
    "file": "medicine-guide/ing.js",
-   "bytes": 2596020,
-   "sha256": "369f7eb2e51a76a916863ce35954b54b2e8ff47170b97147c7cb0b39ae069887"
+   "bytes": 2596008,
+   "sha256": "462121c514a39f81a62ef2701774da2331a3220e74371f0f0b2688ffdada7039"
   },
   {
    "file": "medicine-guide/lasa-alerts.json",
@@ -142,8 +177,8 @@
   },
   {
    "file": "medicine-guide/map3d.js",
-   "bytes": 132728,
-   "sha256": "a19c5734a3da769ea598f1fba6c6c4aea51d60286278d6e8ddbe42c8861bc37e"
+   "bytes": 137250,
+   "sha256": "0308ea17216bdf1086bc53f8199a37e7621ee4907d0ec86f6e651b5269482ff6"
   },
   {
    "file": "medicine-guide/mechcards.js",
@@ -157,13 +192,33 @@
   },
   {
    "file": "medicine-guide/pkgimg.js",
-   "bytes": 1002109,
-   "sha256": "5adf553f823844370081796690ab061069c1c6b7dd1fe9bf6595394858062dbd"
+   "bytes": 1044003,
+   "sha256": "f312c3999c8ba96121cbf3c799090e69bd22e50debc65d093bc4870126dc5b3a"
   },
   {
    "file": "medicine-guide/qbank-i18n.js",
    "bytes": 286487,
    "sha256": "fe6e26e7605b944a1a27b7d19a1bdfe7ff18b06ba1c3a1316680695667037232"
+  },
+  {
+   "file": "medicine-guide/report-error.js",
+   "bytes": 15348,
+   "sha256": "82076afcd7c9df6b5f33eac57a2595db348fba1174214eef295b3933f0633273"
+  },
+  {
+   "file": "medicine-guide/safety-info.js",
+   "bytes": 7113,
+   "sha256": "a406147c84105af5a5b1d6c4a447fd2b4f0e15a9118a76325e1f7f6863cc8e6f"
+  },
+  {
+   "file": "medicine-guide/selfcare-data.js",
+   "bytes": 501839,
+   "sha256": "b285f0ef07e31f130053761736f609c44bcaf0f2b157c4a3d5484a97e2cae75b"
+  },
+  {
+   "file": "medicine-guide/structview.js",
+   "bytes": 19775,
+   "sha256": "9ded7c6c0bc902716e0c2a4aa651bc0876160b5b8671c83f2b18167babb237e5"
   },
   {
    "file": "medicine-guide/supp.js",
@@ -194,13 +249,1874 @@
    "file": "medicine-guide/xtr.js",
    "bytes": 3708396,
    "sha256": "5c1f73436e4f0893dc04766447964cc9c1ac0df820319047619878ca5c683048"
+  },
+  {
+   "file": "medicine-guide/assets/body-child-back-t3.webp",
+   "bytes": 105670,
+   "sha256": "c7761ed955c041f23aa2a8dd1735c2b44be5532574d246cbbe822379f147cc11"
+  },
+  {
+   "file": "medicine-guide/assets/body-child-front-t3.webp",
+   "bytes": 98972,
+   "sha256": "3d6c652e4ff281b3cb033b90fec4090f75ca2c2608579680ca0f183b3379426c"
+  },
+  {
+   "file": "medicine-guide/assets/body-man-back-t3.webp",
+   "bytes": 108880,
+   "sha256": "0b1f4bf04770659dbff81bdcad4592e94c3665f945fd34ea54b442aa7d3a20c4"
+  },
+  {
+   "file": "medicine-guide/assets/body-man-front-t3.webp",
+   "bytes": 97172,
+   "sha256": "52b8ebdd6bd9e5ec62930ad3bd3e461315acdcf28cc4e1f3d4df77cf26e9930d"
+  },
+  {
+   "file": "medicine-guide/assets/body-woman-back-t3.webp",
+   "bytes": 97286,
+   "sha256": "3bc45e0c38a1e9e162e82181b24229825ef090650bda09e032406eaa46a9ac29"
+  },
+  {
+   "file": "medicine-guide/assets/body-woman-front-t3.webp",
+   "bytes": 92244,
+   "sha256": "8234b7efe2a267e8d77c518237cf16fafa978f5371c0a2947b7e0334eba051a0"
+  },
+  {
+   "file": "medicine-guide/assets/pic-acne.webp",
+   "bytes": 19104,
+   "sha256": "59f87799b399cafc3b3ffea70f63aec3fc657a3bdc5ee77aac2d052261cca519"
+  },
+  {
+   "file": "medicine-guide/assets/pic-adhd.webp",
+   "bytes": 21016,
+   "sha256": "b40c539113f29d2f7e84c92f68cc2cbef9b558b73500d5a481e25fe8e1217e34"
+  },
+  {
+   "file": "medicine-guide/assets/pic-allergy.webp",
+   "bytes": 21668,
+   "sha256": "63b4e96f70583be59e28ea28fe6a3cb673f31949768282fee2d46e1ffd6402ed"
+  },
+  {
+   "file": "medicine-guide/assets/pic-alopecia_areata.webp",
+   "bytes": 16664,
+   "sha256": "c55ca9f8c4fc1a50962a67c403c09ef42e19eed0df1a537e85240a22b4b0c562"
+  },
+  {
+   "file": "medicine-guide/assets/pic-anxiety.webp",
+   "bytes": 19848,
+   "sha256": "e1134cd23b20c1f51fe024062e2615c85de2270fe964db1e0a6edca2f2462b29"
+  },
+  {
+   "file": "medicine-guide/assets/pic-appetite.webp",
+   "bytes": 19570,
+   "sha256": "3d075188f33f3357f13e46f035474041e1607e87f705becf1dfef46200e43734"
+  },
+  {
+   "file": "medicine-guide/assets/pic-asd.webp",
+   "bytes": 21050,
+   "sha256": "5c4f149adef8182556c4aa7503abf284906fa4895a682df9445ed9836ea1b124"
+  },
+  {
+   "file": "medicine-guide/assets/pic-athletesfoot.webp",
+   "bytes": 17490,
+   "sha256": "6e29535f6e5c212f3847f7c24b01552a851c8d5ceb2c3602dcf62dded3441127"
+  },
+  {
+   "file": "medicine-guide/assets/pic-badbreath.webp",
+   "bytes": 16886,
+   "sha256": "bc116a6ebe74827164f55a7a0599acb38541d0f15da855eba4eaa435e7fedb70"
+  },
+  {
+   "file": "medicine-guide/assets/pic-bloating.webp",
+   "bytes": 17898,
+   "sha256": "e9d439239afa10ebba5591bf70268d4a6707156e626ad18a1c3ff4b1c5cb4e71"
+  },
+  {
+   "file": "medicine-guide/assets/pic-bruxism.webp",
+   "bytes": 15384,
+   "sha256": "ae078b3c52fd430d32abb1737bd1be210d0b65c0550626d4b3833a7767f8bc0e"
+  },
+  {
+   "file": "medicine-guide/assets/pic-chilblains.webp",
+   "bytes": 19202,
+   "sha256": "136edf1231c853dc7f3cf7b501de5fe3015e6e538a87349ce12134496929baf9"
+  },
+  {
+   "file": "medicine-guide/assets/pic-cold.webp",
+   "bytes": 21252,
+   "sha256": "dff9f9acf9efc1a83946c3949078daeb8b680d012cfd009bf825cdbf7d04add1"
+  },
+  {
+   "file": "medicine-guide/assets/pic-coldsores.webp",
+   "bytes": 16066,
+   "sha256": "55346226877da3b70775f009acf28a744f7c01a49002d57a11767d80a7230bba"
+  },
+  {
+   "file": "medicine-guide/assets/pic-commoncold.webp",
+   "bytes": 19268,
+   "sha256": "8e88e2bec76915e05e94734ecec6e45a69b77c432196749b352985198bed0256"
+  },
+  {
+   "file": "medicine-guide/assets/pic-congestion.webp",
+   "bytes": 18490,
+   "sha256": "36365e423440a3f318f0b0911664868792e0de9a3530429d77fa2c228ac7ed95"
+  },
+  {
+   "file": "medicine-guide/assets/pic-constipation.webp",
+   "bytes": 19156,
+   "sha256": "8f89d9e1671f5e6e1521c4542f6e4f37d6fc9ba83e9cc45fee80db670e1b812a"
+  },
+  {
+   "file": "medicine-guide/assets/pic-corns.webp",
+   "bytes": 17540,
+   "sha256": "575b111bec4a2012954c98cf0b4fd8f708f28c3e268aa180a46b8d13389139f2"
+  },
+  {
+   "file": "medicine-guide/assets/pic-cutsscrapes.webp",
+   "bytes": 16642,
+   "sha256": "ae82138b737ffc73a28ba3c829e37cb35dd7cc520982a340d6adcea1e59fcfaf"
+  },
+  {
+   "file": "medicine-guide/assets/pic-cystitis.webp",
+   "bytes": 15870,
+   "sha256": "ca800bc0580724cae9966dbde739817efdf3cdef1a69364a35b0023e8557d327"
+  },
+  {
+   "file": "medicine-guide/assets/pic-dandruff.webp",
+   "bytes": 17498,
+   "sha256": "c7a6ad3f848c330a7a0d26abf68be7ae894312eef0ea18d1210239ef536a4a96"
+  },
+  {
+   "file": "medicine-guide/assets/pic-daysleep.webp",
+   "bytes": 19880,
+   "sha256": "7097d59f07db8502a000f17166528f69a0559f52913e34fff44109b07d316121"
+  },
+  {
+   "file": "medicine-guide/assets/pic-dehydration.webp",
+   "bytes": 21140,
+   "sha256": "9903dd8bf7f86c4840047e8ecc52333efb43c2bfbb28e7dca3bdc533aef2c696"
+  },
+  {
+   "file": "medicine-guide/assets/pic-depression.webp",
+   "bytes": 18858,
+   "sha256": "d43a154f7bde649c0592ce740c0f5b63a9939a08695e5e0391260434cea1a08e"
+  },
+  {
+   "file": "medicine-guide/assets/pic-diarrhea.webp",
+   "bytes": 16862,
+   "sha256": "78ea530304e357a6603705b6944c13867166a6a6cf579b585cd7dce88427898b"
+  },
+  {
+   "file": "medicine-guide/assets/pic-dizziness.webp",
+   "bytes": 18358,
+   "sha256": "d48459ce5bde59ba4e424db04cf03c5bcdca8ee61fb0459ddcc974a81f87f568"
+  },
+  {
+   "file": "medicine-guide/assets/pic-drycough.webp",
+   "bytes": 17746,
+   "sha256": "77a82f58c8b23bd3831225d4313f44ff32f10fcc824d86a2d340c0c206a7ae33"
+  },
+  {
+   "file": "medicine-guide/assets/pic-dryeye.webp",
+   "bytes": 18406,
+   "sha256": "1d0268f2819a2b2fe79f7ed50a089678442a38729ad89b81f41fdd8cf965c074"
+  },
+  {
+   "file": "medicine-guide/assets/pic-drymouth.webp",
+   "bytes": 20468,
+   "sha256": "d3b094ae571fe162a8626dfae256d9ea712c69349ef7a2cf2b2e6c87080708d3"
+  },
+  {
+   "file": "medicine-guide/assets/pic-dryskin.webp",
+   "bytes": 17192,
+   "sha256": "4129d193987dbb43fb1ee8db8e7b2fb5d61aa928900c790a53eb31ccd85cf16c"
+  },
+  {
+   "file": "medicine-guide/assets/pic-earache.webp",
+   "bytes": 21830,
+   "sha256": "e89525bb36b9af7a2c2ad130f0b9b07ca2a811fbac44faced6b3ab2b4c6d2bc6"
+  },
+  {
+   "file": "medicine-guide/assets/pic-earwax.webp",
+   "bytes": 19176,
+   "sha256": "c4fcfe614502bace461366a326440261304ea2aaba2b410a0f3fafc1ac53491c"
+  },
+  {
+   "file": "medicine-guide/assets/pic-eating.webp",
+   "bytes": 20286,
+   "sha256": "97c5ea74917f3e6cb2b76a19d803b3028858cea545faa9cddebb4c9cbbbbff8e"
+  },
+  {
+   "file": "medicine-guide/assets/pic-edema.webp",
+   "bytes": 18306,
+   "sha256": "ef7462bb7bfb5a506363b2473bcf67f11dc315e62d96318019cfcd890e6a01af"
+  },
+  {
+   "file": "medicine-guide/assets/pic-enuresis.webp",
+   "bytes": 17300,
+   "sha256": "a417acecd8b368519c092e1848e5ec5febf655c6971d6e573da2990ab03c449c"
+  },
+  {
+   "file": "medicine-guide/assets/pic-eyestrain.webp",
+   "bytes": 18544,
+   "sha256": "9f3a1593554514532c925aac49dd09058a05613b09350eb35acbde45f49a7d1b"
+  },
+  {
+   "file": "medicine-guide/assets/pic-fatigue.webp",
+   "bytes": 16700,
+   "sha256": "38ea996fd3e91b0b9de419b417c0d29ffee85ddba77de9e7160d24631434af08"
+  },
+  {
+   "file": "medicine-guide/assets/pic-fever.webp",
+   "bytes": 19716,
+   "sha256": "e2082a50e48eb5f869f6b0b766fb4ce45d5543405910e3155efde5042d3dfce4"
+  },
+  {
+   "file": "medicine-guide/assets/pic-foodpoisoning.webp",
+   "bytes": 20222,
+   "sha256": "64d07cb27767959de39cf7eab6c8f509388e4fe28adc9c78e1edf43c78237ad7"
+  },
+  {
+   "file": "medicine-guide/assets/pic-forgetful.webp",
+   "bytes": 20780,
+   "sha256": "0474718720a1ab2eeaa1e23cdae74944e0f715fb60811e4f47d0364dfb703cd7"
+  },
+  {
+   "file": "medicine-guide/assets/pic-fungus.webp",
+   "bytes": 17594,
+   "sha256": "0d871aaa75744380c9e01ea582db92bdc8771d9156d2165b2e79129a6bd0b930"
+  },
+  {
+   "file": "medicine-guide/assets/pic-grayhair.webp",
+   "bytes": 17880,
+   "sha256": "631dd841438d8348e867bdc233407d04a50c68d0ad115164ab2ec264ceb1740b"
+  },
+  {
+   "file": "medicine-guide/assets/pic-grief.webp",
+   "bytes": 16754,
+   "sha256": "9caee518042d6aca71ddec7e18ab392732e66a82675fb7577bb94678de356036"
+  },
+  {
+   "file": "medicine-guide/assets/pic-gumproblems.webp",
+   "bytes": 17740,
+   "sha256": "5c652dad728c167fcb643d968767253bbaeb5a597b0ddae75109e2f1bc62041b"
+  },
+  {
+   "file": "medicine-guide/assets/pic-hairloss.webp",
+   "bytes": 20002,
+   "sha256": "4da5622f907ff1dfe9bcef04199febe7a00061ff07fcbcff937bcef93358b26e"
+  },
+  {
+   "file": "medicine-guide/assets/pic-hangover.webp",
+   "bytes": 17620,
+   "sha256": "a71d1bcbfb09a2d0bed1175eb9be1e870fa14aa954f4f27d8faa486c1197e93e"
+  },
+  {
+   "file": "medicine-guide/assets/pic-headache.webp",
+   "bytes": 18572,
+   "sha256": "3f3986185b48df9fd1cccaafc79cf27ca08d62e1538bc255c1779813a480836d"
+  },
+  {
+   "file": "medicine-guide/assets/pic-hearingloss.webp",
+   "bytes": 15462,
+   "sha256": "1835b26f2bad9f60fbb415dc43abe1d6da07ce69037642bd7a795d1411eaaa51"
+  },
+  {
+   "file": "medicine-guide/assets/pic-heartburn.webp",
+   "bytes": 20146,
+   "sha256": "8eb512cf68cf596cb800368ce8ea4df88af9c935574ef4c6f16a680bcbe9a633"
+  },
+  {
+   "file": "medicine-guide/assets/pic-heatrash.webp",
+   "bytes": 17508,
+   "sha256": "53392f81f1ccbfb67574f5c178a224243b8cf61f4f5cfa29232226cedc1b91b6"
+  },
+  {
+   "file": "medicine-guide/assets/pic-heatstroke.webp",
+   "bytes": 23360,
+   "sha256": "1011669258a7e80f1f83e38e4ec19360d81505a38ae889918f7b4a2b5fa85426"
+  },
+  {
+   "file": "medicine-guide/assets/pic-hemorrhoids.webp",
+   "bytes": 19732,
+   "sha256": "478741ded79f869d5f4466271673601bf5f08cfd657fa16dfa6f37e6bdd3cd63"
+  },
+  {
+   "file": "medicine-guide/assets/pic-hiccups.webp",
+   "bytes": 18880,
+   "sha256": "e1cc9e9d7895f3f95056296284c280009e1a313d5ad5393890383c2b99821daf"
+  },
+  {
+   "file": "medicine-guide/assets/pic-hoarseness.webp",
+   "bytes": 19468,
+   "sha256": "1780fe59530afd65851d511e590c76ac3905fc66843a51454b5af2e7ea86944c"
+  },
+  {
+   "file": "medicine-guide/assets/pic-indigestion.webp",
+   "bytes": 19936,
+   "sha256": "799bc9beda5c869d088c0343081f6bb01b0aa0cf22367a18c95734af5f7286ba"
+  },
+  {
+   "file": "medicine-guide/assets/pic-ingrownnail.webp",
+   "bytes": 16614,
+   "sha256": "7a2bc20f4dbda5f9e92b209650b92b36ce565ba45f2aee442575d7d859c01206"
+  },
+  {
+   "file": "medicine-guide/assets/pic-insectbites.webp",
+   "bytes": 15452,
+   "sha256": "62dcce13fdedd7b108db68db896f83659c4d9ebf06c1106e7aacb960744fadda"
+  },
+  {
+   "file": "medicine-guide/assets/pic-insomnia.webp",
+   "bytes": 15890,
+   "sha256": "9050d991573e13446c7196f300e72748fdf3b5dc56e1257eddbad412ed23f781"
+  },
+  {
+   "file": "medicine-guide/assets/pic-irritability.webp",
+   "bytes": 19624,
+   "sha256": "a623d9efc2b6afe26efef3d42bc35d2110209c1dcf1bcc725e8655dc0133dab2"
+  },
+  {
+   "file": "medicine-guide/assets/pic-itch.webp",
+   "bytes": 16916,
+   "sha256": "e213dba656873379f26ab303ed32f374ef87cffd3352a0dca68df173db367b17"
+  },
+  {
+   "file": "medicine-guide/assets/pic-jointpain.webp",
+   "bytes": 18198,
+   "sha256": "9cadf1243e13482c0f44b9b1f8b4deea5a162065f3053471eb9ba2e33b882fbf"
+  },
+  {
+   "file": "medicine-guide/assets/pic-ld.webp",
+   "bytes": 23344,
+   "sha256": "ae34a137021a305310b58ce64cef6e8c3f8ba1f9eae810dd582d9be146616968"
+  },
+  {
+   "file": "medicine-guide/assets/pic-legcramps.webp",
+   "bytes": 20900,
+   "sha256": "1eabee71a2631b730cab6c680a8fcff2bfc662aa46b5be68460c3fdcd5fcccee"
+  },
+  {
+   "file": "medicine-guide/assets/pic-lice.webp",
+   "bytes": 18620,
+   "sha256": "4084c5c98ebfa72d483f4e330aba20e9e33b6e6d159d3355a60f1e4c0c05eb23"
+  },
+  {
+   "file": "medicine-guide/assets/pic-lipcracks.webp",
+   "bytes": 17874,
+   "sha256": "ef194a34f19cf190a1896b7a113329e01d3ea4279cfdccef75456091c904a966"
+  },
+  {
+   "file": "medicine-guide/assets/pic-longcovid.webp",
+   "bytes": 21246,
+   "sha256": "2b9063225d54b0a5f62f6639ab2a4b8c23b8f7051fe21cdb92f06aec2cfedbca"
+  },
+  {
+   "file": "medicine-guide/assets/pic-melasma.webp",
+   "bytes": 19066,
+   "sha256": "6bef7a4e2eed9a388c7f6ab58dd72be860db8e3eb22569066d6f4b3ae73fb174"
+  },
+  {
+   "file": "medicine-guide/assets/pic-menopause.webp",
+   "bytes": 18962,
+   "sha256": "f616f369f4527664752b2e6fe14e25dc6294a5cd14406eec1de6d6673cc53ea0"
+  },
+  {
+   "file": "medicine-guide/assets/pic-migraine.webp",
+   "bytes": 16938,
+   "sha256": "920091b404ff7ec9e16184948ad680d71628ecba52b2066e9a9f4edc2057a4b3"
+  },
+  {
+   "file": "medicine-guide/assets/pic-minorburn.webp",
+   "bytes": 15928,
+   "sha256": "dd70c95ae512746b42972d1e79bc0e7819f9746bb5b88f7f724083a277dfcbae"
+  },
+  {
+   "file": "medicine-guide/assets/pic-motionsick.webp",
+   "bytes": 18048,
+   "sha256": "4c633b3a3854d7620a73199973df1daa19fe996e29d52c1157726c7577351eea"
+  },
+  {
+   "file": "medicine-guide/assets/pic-mouthulcer.webp",
+   "bytes": 18724,
+   "sha256": "47c1fa9ff3ae575ca420831f03c497e87d4ae9f0776d69e527677a91c5667282"
+  },
+  {
+   "file": "medicine-guide/assets/pic-musclepain.webp",
+   "bytes": 19096,
+   "sha256": "a87c34de260c575475d383aea4eb87414b1cb58afc3ec03a887b49038cce84a4"
+  },
+  {
+   "file": "medicine-guide/assets/pic-nausea.webp",
+   "bytes": 18050,
+   "sha256": "256cd58f5f8ac20487b01669d2aa652d97ab20095cae689660bf74c54ad6235b"
+  },
+  {
+   "file": "medicine-guide/assets/pic-nightsweats.webp",
+   "bytes": 15886,
+   "sha256": "13b7ab4b17b3206e7c5a07e2e495d66f76c685a33adc0029e6aef3472773faf9"
+  },
+  {
+   "file": "medicine-guide/assets/pic-obesity.webp",
+   "bytes": 23516,
+   "sha256": "9a82e62dd3842a66906d10199e211254e4dc27dd667a8713948fefb3e35e1477"
+  },
+  {
+   "file": "medicine-guide/assets/pic-ocd.webp",
+   "bytes": 18956,
+   "sha256": "1b7c573aae20c37b65ee12aeaea24a9c6db5e6b61e62b2dd7a2ef8d69a5ef937"
+  },
+  {
+   "file": "medicine-guide/assets/pic-periodpain.webp",
+   "bytes": 20432,
+   "sha256": "52654882ee341ad22605a5cec40f1016544e885840e64b69b6dd014ff9f6ea27"
+  },
+  {
+   "file": "medicine-guide/assets/pic-pms.webp",
+   "bytes": 20000,
+   "sha256": "ecb292c5f285b84ffac0ff727b929f217e98cf39deff87b2f8c0d3b7b218fffc"
+  },
+  {
+   "file": "medicine-guide/assets/pic-presbyopia.webp",
+   "bytes": 19646,
+   "sha256": "e8a9c795c8ab5da65ea01349d631a1446ab12ec757e1c5fe96fe6c12f4bb72b4"
+  },
+  {
+   "file": "medicine-guide/assets/pic-ptsd.webp",
+   "bytes": 17868,
+   "sha256": "bdf93a873a7c153d6ed68b513eecd7f7ad418e33f6a1056e13261f9220e2e056"
+  },
+  {
+   "file": "medicine-guide/assets/pic-quitsmoking.webp",
+   "bytes": 20366,
+   "sha256": "6ccc286a132478049ae0bb443e476a45caa6f32750ced72bc7e323c15ed2d34c"
+  },
+  {
+   "file": "medicine-guide/assets/pic-redeye.webp",
+   "bytes": 19452,
+   "sha256": "944bbf8edb9a22cefa5d4e447a4b59f096843d46470b7a46475ccf54992f8140"
+  },
+  {
+   "file": "medicine-guide/assets/pic-roughskin.webp",
+   "bytes": 18986,
+   "sha256": "4e053d7cafd97988d7dd48ad993f658acf654f94b3f1acc23009a8a109990923"
+  },
+  {
+   "file": "medicine-guide/assets/pic-runnynose.webp",
+   "bytes": 19578,
+   "sha256": "36b9cd71478d2930d3229d346a588d750b1715411dc251813348639ce184df12"
+  },
+  {
+   "file": "medicine-guide/assets/pic-sleepy.webp",
+   "bytes": 17660,
+   "sha256": "132a044806d81e8064933dcfad1e2d972503d36168ab226bbbc67c381f97dde8"
+  },
+  {
+   "file": "medicine-guide/assets/pic-snoring.webp",
+   "bytes": 17006,
+   "sha256": "054866fc6438ec46f27b334872227ee2307eca2c35164e00c3cee92cf84570df"
+  },
+  {
+   "file": "medicine-guide/assets/pic-sorethroat.webp",
+   "bytes": 18404,
+   "sha256": "585a6979cff8775a7d49e7d5a9bc0a4300ba7c17651df75fe8f0cb6e9f9ee42f"
+  },
+  {
+   "file": "medicine-guide/assets/pic-sprain.webp",
+   "bytes": 16762,
+   "sha256": "0ab14720b32e395000369f43de178ec4a58b8617fdd938296f03496604f88081"
+  },
+  {
+   "file": "medicine-guide/assets/pic-stomachache.webp",
+   "bytes": 19476,
+   "sha256": "38a11266808d27d492397b36bb311af4d99bfeb66a1599040ac644d91b9cad80"
+  },
+  {
+   "file": "medicine-guide/assets/pic-stress.webp",
+   "bytes": 18262,
+   "sha256": "28079e63b70dcee1daeeeef4c0d213b1dc0f75e641c1dbf67ae12d7fa4b041e7"
+  },
+  {
+   "file": "medicine-guide/assets/pic-stutter.webp",
+   "bytes": 19056,
+   "sha256": "1021eeaa30fa0595cfb6e667013e516c7f0e5d869263de07145c2143224aae42"
+  },
+  {
+   "file": "medicine-guide/assets/pic-stye.webp",
+   "bytes": 19998,
+   "sha256": "d63f3014526e518e32159e01d842fa32b209b8aaa046f8a8ad1ed89c66eb8c18"
+  },
+  {
+   "file": "medicine-guide/assets/pic-sunburn.webp",
+   "bytes": 16968,
+   "sha256": "22c3e3d445e915530b68928a8f4dd13bde6a35b0c6c259c1182c50b976ffa9de"
+  },
+  {
+   "file": "medicine-guide/assets/pic-sweatodor.webp",
+   "bytes": 19748,
+   "sha256": "ece17beeed37bab354bbd6c7e5fad688ad49d4a757446296771fdf408c2dc12e"
+  },
+  {
+   "file": "medicine-guide/assets/pic-tastesmell.webp",
+   "bytes": 20364,
+   "sha256": "ffb645fa0174c704427fcc379958ea5c801392d0521c2037020e1054510fd504"
+  },
+  {
+   "file": "medicine-guide/assets/pic-tendonitis.webp",
+   "bytes": 16616,
+   "sha256": "53fd1e05c707ea0ce72b25774e17ba69d4548924c584b18df6456265d4d60039"
+  },
+  {
+   "file": "medicine-guide/assets/pic-tics.webp",
+   "bytes": 14172,
+   "sha256": "e8f5af9facad15c971baa53788626e7e3ceb0cc305941cf651e9c270fde233e5"
+  },
+  {
+   "file": "medicine-guide/assets/pic-tinnitus.webp",
+   "bytes": 16792,
+   "sha256": "34f14467d935f3d0a81af7bace6b1e3ac2ae492f1efcde2f2ea4c41e01528bf5"
+  },
+  {
+   "file": "medicine-guide/assets/pic-toothache.webp",
+   "bytes": 19480,
+   "sha256": "d6f73549e3bb95f7c4539e44d73057ee290c64e913ccc0a466e86e065af14327"
+  },
+  {
+   "file": "medicine-guide/assets/pic-travelfatigue.webp",
+   "bytes": 19570,
+   "sha256": "7402096cfb64c7dfef75a2de9b28299d12883f6a25201d70f764ba37eb924a37"
+  },
+  {
+   "file": "medicine-guide/assets/pic-urinary.webp",
+   "bytes": 15392,
+   "sha256": "678fc47ccf389176023dd54fd81e08717ca6829f41ef1f4a7f6c927148f92ae9"
+  },
+  {
+   "file": "medicine-guide/assets/pic-vaccinepain.webp",
+   "bytes": 19756,
+   "sha256": "39b7600dedf5fa4da758d3aca4aa3656b9e1b3d65982e80e4bba12811520be8a"
+  },
+  {
+   "file": "medicine-guide/assets/pic-vaginalcandida.webp",
+   "bytes": 18344,
+   "sha256": "318d635517f3f0707ceb9a38856308c557845bae66afc9f93700755b5da6eb71"
+  },
+  {
+   "file": "medicine-guide/assets/pic-warts.webp",
+   "bytes": 18682,
+   "sha256": "164790a096ea969557db0ceac983852285b3f2695fb7fbecd8c45fdb26392ba3"
+  },
+  {
+   "file": "medicine-guide/assets/pic-wetcough.webp",
+   "bytes": 18718,
+   "sha256": "a16cd1f6dbd64c0be2a98fac8d84dfa1aac69ffd4ad999d0adf5e9c4cd62ec58"
+  },
+  {
+   "file": "medicine-guide/assets/pic-winterblues.webp",
+   "bytes": 19700,
+   "sha256": "00860a0040ceceac0cf29bd197e3de7af5a6e3651caa1ebf195f7760bd2a5dd1"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-abdomen-child-t3.webp",
+   "bytes": 57446,
+   "sha256": "4e9dec1ff929230b796025fae1a300a89d4e9bced05881c77a70972d6edccf8d"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-abdomen-t3.webp",
+   "bytes": 80482,
+   "sha256": "4784bfc8dca0b25b703bec5b7c33d3e16b4a4ef9930266f6bad79f5067eda536"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-abdomen-woman-t3.webp",
+   "bytes": 158118,
+   "sha256": "d7817c229063ec326e99317c9672b645769ae409dc2f2e06006cec6af9f18f35"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-face-child-t3.webp",
+   "bytes": 88390,
+   "sha256": "e4808f4fe57ce52f5e9bd1215b361f4d15db6316d801c01f3a5265e504e19323"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-face-t3.webp",
+   "bytes": 81918,
+   "sha256": "488b9d6adc45131421e297f0865ce75ebb9142054d986e1b7d6d0cce072dda2b"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-face-woman-t3.webp",
+   "bytes": 127584,
+   "sha256": "ce89c4cff526392f57830e168b121a5ee288a0524ed80872a76f9e4a2e48a84e"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-foot-child-t3.webp",
+   "bytes": 28420,
+   "sha256": "a69da1d956a30db1b9ee756b8bd6b2eac0d44430de01475382715822a9ba7616"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-foot-t3.webp",
+   "bytes": 27362,
+   "sha256": "c5a9b70f1fbbb62de415f4c2a3d456b1a972d111eca81cc0b63ca69273d7fe51"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-foot-woman-t3.webp",
+   "bytes": 23624,
+   "sha256": "3ba1bf4ee6f8cd04ec76f4e91214820e8dfdd72d376f0fe2a5c3af4aac21a209"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-hand-child-t3.webp",
+   "bytes": 51640,
+   "sha256": "f331a492f5f0ffa1d6483bf10871dbe9cce7a9540720de462b516747f12f1248"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-hand-t3.webp",
+   "bytes": 42836,
+   "sha256": "d872c9a2ee893931ba3dc260e2db12b331b0ab7f260bb9d35dc3e46f51c5f33d"
+  },
+  {
+   "file": "medicine-guide/assets/zoom-hand-woman-t3.webp",
+   "bytes": 48564,
+   "sha256": "ed08e77e7ddeda6eea6ca61db76b6b5a51f8315084ddda786c22c9341de179ee"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/atlas-data.js",
+   "bytes": 129448,
+   "sha256": "7c50ec8c4cd46e83a3560539ea2b74605585fc4ef18be3a015afaa972c066ec9"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/atlas-extra-names.js",
+   "bytes": 4977,
+   "sha256": "fb010ff2078b2678204591060f7c498be0bf60dae368e30d3a918a8d3d75013e"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/01-bone.webp",
+   "bytes": 300,
+   "sha256": "652c611b094d4ea15d850ad2088a016e5856adb17c98173823567b7b7de16645"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/02-bone.webp",
+   "bytes": 588,
+   "sha256": "b78eab16d0f2c10e340d0f799ef5e16a01a9bb807f37ebe78bf3b5e052a905f7"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/02-organ.webp",
+   "bytes": 364,
+   "sha256": "016ad34f544154a9e894b55e18091dc7a09a7e7a37b77d2dbbf2ef41db04d742"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/03-bone.webp",
+   "bytes": 670,
+   "sha256": "a4651038d1039f3ea50d515cf818926f6af83963500c0cf88aa3fbeacc2b782a"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/03-organ.webp",
+   "bytes": 378,
+   "sha256": "c7c904214203ecd01e221bf16dd5af8d3266b6db9a3548773060d46c2a5451aa"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/04-bone.webp",
+   "bytes": 748,
+   "sha256": "1ceeeefb004f8dc8bdcef2ffa51e6c254b8956528634f414e29089e68889e4d8"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/04-organ.webp",
+   "bytes": 414,
+   "sha256": "85cfdf2191c12c7eb391091941e91c30a0fa09bd551329c9d62bd0d49b8ac568"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/05-bone.webp",
+   "bytes": 846,
+   "sha256": "942db81be305e99a97e541fd87c7ef151f81c937c0f4914c75143f79064d6357"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/05-organ.webp",
+   "bytes": 404,
+   "sha256": "263aea50e74b2c0bc28d0c5c5deed2f7f5db589f5187685404a6f861c8b9bc6c"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/06-bone.webp",
+   "bytes": 882,
+   "sha256": "83e31a2e3ae0292930f2c29ba153ad994142739df65695b61d4015c171e4e730"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/06-organ.webp",
+   "bytes": 334,
+   "sha256": "a3b14d728ffaff46c9a2ae2798bbd357322db609d1554bdbe00e5797a64caf3e"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/07-bone.webp",
+   "bytes": 692,
+   "sha256": "ef5786e5241a2b0b484430e0111eba5161307db678e11ff0c001d04d54107152"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/07-nerve.webp",
+   "bytes": 76,
+   "sha256": "328e1a892742ddf22da7810fd3b04f74717fb3c43a5ec18328496baed9b2bf6a"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/07-organ.webp",
+   "bytes": 180,
+   "sha256": "a12f674d97416a7c0193c5afcdd8bf761697c3d95c83f1a2b81dbf248398e192"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/08-bone.webp",
+   "bytes": 494,
+   "sha256": "0146ae2058c2da846bb0cc95e5cade4fd62020422774271ec60dcb9774eca608"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/08-nerve.webp",
+   "bytes": 158,
+   "sha256": "a15875abf10c83fb32d60bb528532ff68a5a307932c9dd813d1f8e672f895e74"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/09-bone.webp",
+   "bytes": 306,
+   "sha256": "80f756e54b464051627e452349ccc2ce419a96356e8a2dceedf87eb3ce593038"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/09-nerve.webp",
+   "bytes": 148,
+   "sha256": "9acc5d3a945fa589293010a0f62202717bce98cf0b53c5313daf0a1726e7ded8"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/10-bone.webp",
+   "bytes": 290,
+   "sha256": "326d0854078b2b458fd10d38cc94d8ede778f2396bb1fd05840afb2dd4c24745"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/10-nerve.webp",
+   "bytes": 150,
+   "sha256": "5ef4d72b178858ceb56ccc64360da067afc46af4a301efe2acac00224f5fcd8b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/10-vessel.webp",
+   "bytes": 130,
+   "sha256": "4b1364a3dd12af595027b06e8387863a1d94c1759207ed775fa0f9fcd8d81c43"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/11-bone.webp",
+   "bytes": 566,
+   "sha256": "a918b633cfa385ddfc49c640c31ee5071511d8720f9e05ff4f96794fc23ec839"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/11-muscle.webp",
+   "bytes": 226,
+   "sha256": "e2f48551180ee9cb58be4a55c4157393ac57b679864a03656cabcfa35ca5f6f1"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/11-nerve.webp",
+   "bytes": 148,
+   "sha256": "8851899af86838c051179e9b2ba0aa8259a08abac39fecd0aea80a23469c2685"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/11-organ.webp",
+   "bytes": 126,
+   "sha256": "d817ae31bdda8582f5367f8bac95099a4414297783d854a8957bbcbfdcebade1"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/11-vessel.webp",
+   "bytes": 146,
+   "sha256": "56ea1a20c099ac52816123fe95a4690555de51605fee713c5f9f96aa70867938"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/12-bone.webp",
+   "bytes": 1024,
+   "sha256": "b9e49241d94c8448ba1f674a05ba9061946739480942d6adbc9dc85fc563120c"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/12-muscle.webp",
+   "bytes": 260,
+   "sha256": "5e47eea2c1677dc36a7f7f4bc5f9ba26ffff251106749b18c098e1e3faad1139"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/12-nerve.webp",
+   "bytes": 164,
+   "sha256": "f1fb699ac41f4e27a81280cc8df8d4f002bbdd191039561e04cdff551b21b2ca"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/12-organ.webp",
+   "bytes": 252,
+   "sha256": "5ad93f971030af8f1e150abc92a86146bc7769d18c4cf3531276260326639a30"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/12-vessel.webp",
+   "bytes": 146,
+   "sha256": "83dfec1d4f1eea281e27c92c9950c9477b84ae78d11f97a217f71dfd29b942e4"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/13-bone.webp",
+   "bytes": 1032,
+   "sha256": "0de798a163e0046c52daaf603d848f6b2d74224e9cdc1bdc16d9086a47e63984"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/13-muscle.webp",
+   "bytes": 272,
+   "sha256": "4b9f754665d16209bed22d805adc60ac3400fc21eba0c01c244f8538ad2d9f8b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/13-nerve.webp",
+   "bytes": 148,
+   "sha256": "90a7f657d9505ac184de7bd9d5da6fbaeac13a8b329a4c303cfe6ab7bae35713"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/13-organ.webp",
+   "bytes": 436,
+   "sha256": "27e6f91e3a9303339ffd89a74788a8eaaa572c5185cde640ce8dd3ec71438c1b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/13-vessel.webp",
+   "bytes": 340,
+   "sha256": "6c01f872e2e17d2c666a2a070d7ecc499622920aa7825e2b9d11a908581c42f5"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/14-bone.webp",
+   "bytes": 1106,
+   "sha256": "72b003ce1de0a65d37d55aad077ec22ed7349527668a797935eeecec4407027b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/14-muscle.webp",
+   "bytes": 268,
+   "sha256": "9c0ba902653ed05784049e8a6886753047d7e355fc7456f68158c774f9b1b109"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/14-nerve.webp",
+   "bytes": 152,
+   "sha256": "b699fe53a9fc7b4d9bddb9ee29c74592d99885d10b1a811239e6e54d4bf17019"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/14-organ.webp",
+   "bytes": 566,
+   "sha256": "6d8f5c318d7bb1f4e0d77e9be7fb669cac696be89b6c13710ff5f2232e675d57"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/14-vessel.webp",
+   "bytes": 364,
+   "sha256": "45cf152cfe928820675ed8d7121219cb178ae830c05726a1719ef925f61df79b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/15-bone.webp",
+   "bytes": 1080,
+   "sha256": "dab8329500c3446203c08d33aefc3c77efc9507fc1d90d12267ba055cd0f055c"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/15-muscle.webp",
+   "bytes": 268,
+   "sha256": "6c458b0adb5edbde6ced6919650ba0ca77c260a0c1e0adb14ca6ab1686742e7a"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/15-nerve.webp",
+   "bytes": 144,
+   "sha256": "316770c1b3bbc15f7aceab1e397ac5f723e582bee9169b640899aa3c8b9c862e"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/15-organ.webp",
+   "bytes": 906,
+   "sha256": "3ce315dcdf1e4e56069b85faaafe0a96ea7582656f2c9000f3a46bbf9adb5eb4"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/15-vessel.webp",
+   "bytes": 286,
+   "sha256": "121d1c343d34e057560a8615a27e38e0bd13c5a9d6d507e26b5d681a47564cd6"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/16-bone.webp",
+   "bytes": 964,
+   "sha256": "c0d38dd403e48fe278189b1c337dd097c83bacd95bfa4c3df50d76babeda8600"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/16-muscle.webp",
+   "bytes": 262,
+   "sha256": "3dafd31d4060992548991ce524b09110e1dada9b3f2c09eb9a90bf90678cbe09"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/16-nerve.webp",
+   "bytes": 158,
+   "sha256": "79e095ce91c35bab6dc9435a0aa1f6bd4fa2647fe7cc394e7dde20ffec728a06"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/16-organ.webp",
+   "bytes": 944,
+   "sha256": "2454d53ed5c910c5c056df31ad74cad31eb1f3b8024189d8a86b93e6d77093f2"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/16-vessel.webp",
+   "bytes": 384,
+   "sha256": "ecd8eb432fc60d96523271612ec9b7563a1b4a88f9dd02872ab9ff9e2ce6863f"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/17-bone.webp",
+   "bytes": 804,
+   "sha256": "0003652a4d7f34e096650794291432b8d9cfc5cb7969ef4b25c77fda97d4d920"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/17-muscle.webp",
+   "bytes": 260,
+   "sha256": "1ced55e7c30aa7c7c87e775e7a0c8c0a704bdcc3c512774ce057a75601a526f7"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/17-nerve.webp",
+   "bytes": 150,
+   "sha256": "6265b68a3e9ad6e1ec3541261c48903880680099db5862a7b4a342fa2107458b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/17-organ.webp",
+   "bytes": 1030,
+   "sha256": "3d1ec5fc518126a71f95acf1938f12cf96028aabf329929966740c9fbcde7242"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/17-vessel.webp",
+   "bytes": 268,
+   "sha256": "942a9305434854a9424a6d2b03ef1b94bb527c16559035444c6189da15301b35"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/18-bone.webp",
+   "bytes": 886,
+   "sha256": "979b2b83dd45bd4860f90a65be8eeeb9840dc91dcefbe563bc1a24d39eb3a963"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/18-muscle.webp",
+   "bytes": 292,
+   "sha256": "bb7c9818450ef83d2f8322fb69397e8247cd7dc416454274c30c1f2f04ee9061"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/18-nerve.webp",
+   "bytes": 154,
+   "sha256": "22663d2f5530335b933753c85318addc0bc3b1219118b67dfddd294c7cfbf8a5"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/18-organ.webp",
+   "bytes": 1050,
+   "sha256": "a528431b35ff7e127efc0dc02ccbe389905d645487d978f764dc4d51292f9675"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/18-vessel.webp",
+   "bytes": 214,
+   "sha256": "63e8331e355e96fab2c86bc9b54af1b31f4c9dfbf43da2df0d4496d1de11fc38"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/19-bone.webp",
+   "bytes": 908,
+   "sha256": "cae90cc678b0f800d9f15338beed5364f8adb2dffe7c90393efe511b9a07d38a"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/19-muscle.webp",
+   "bytes": 304,
+   "sha256": "e03ec2ffc7ef7c3432bfd43201baa669d84ec02661d835f96854fd5a7738ce34"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/19-nerve.webp",
+   "bytes": 158,
+   "sha256": "ff62eda266c2f4ce36386288b7ad4b67c0cc4f440aa8c5fc18825166b24b832a"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/19-organ.webp",
+   "bytes": 1008,
+   "sha256": "3e115594f686ae6e5607b3387d3f47605ef41653e0fbf38dd7f2e5ba614b4db0"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/19-vessel.webp",
+   "bytes": 188,
+   "sha256": "9f94745f7a912e613512cc0f29145dbcef69bab9638df42ae4e3f6f20a8d9cad"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/20-bone.webp",
+   "bytes": 748,
+   "sha256": "37a4447ed934d932410eb3ae8ee994756ab1d02dc81eba0f06e4136c8dfbddb2"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/20-muscle.webp",
+   "bytes": 298,
+   "sha256": "31c9faba0766b9b100b2c830d5a1c364bd03feab33f7fe6d7177a2c75940e249"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/20-nerve.webp",
+   "bytes": 154,
+   "sha256": "dd42551c24a7bb80a890be8d11d3ad326422c7476b3faccd375ff53cdc6ac065"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/20-organ.webp",
+   "bytes": 1116,
+   "sha256": "523af3b52603aa23e96748b0bb47df564976673395873741e33c6173b744b149"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/20-vessel.webp",
+   "bytes": 336,
+   "sha256": "8c89ddc051f321b01ccecd7d8c12673e6bc11d0200be11a2293505802bf70177"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/21-bone.webp",
+   "bytes": 686,
+   "sha256": "65a151114e1ea31a9233348d4e8703ab9914ffa62573fe24b375b163646f1004"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/21-muscle.webp",
+   "bytes": 336,
+   "sha256": "aa4c58230b8a43c11acb899c755064cbced42e4f70f1f4c54f8f504cd0ac37d5"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/21-nerve.webp",
+   "bytes": 164,
+   "sha256": "a089827eb4059c40b48aad9837bb92d371e6dfc9bcb11a8340303529f4c43720"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/21-organ.webp",
+   "bytes": 1204,
+   "sha256": "cc1c07901a13c4266b8bfb7e38b90ecc13a285451dbb464cf878059221e5d853"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/21-vessel.webp",
+   "bytes": 274,
+   "sha256": "1f419145206e7d20fcd0b8bd65482c7ad61fe2cac815dcf7979c77283e45a52a"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/22-bone.webp",
+   "bytes": 662,
+   "sha256": "d44f3f9ac6bee01a0ab75355d6df62c359cc67e627b502da59a3c9de824f59e2"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/22-muscle.webp",
+   "bytes": 394,
+   "sha256": "9a4a36ac0f5ec5aed1260a23b62cd60befcb8b889e8aca9b8b56c2c16d30fb30"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/22-nerve.webp",
+   "bytes": 162,
+   "sha256": "9e0f91b5ff6caffab84ed4df71d064d161736c0ee2d4ebf42797d2552c7c4e73"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/22-organ.webp",
+   "bytes": 1002,
+   "sha256": "440d6199d5bacfd358f28be7981ba643959dc785e530af5db9ea86f0048d3180"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/22-vessel.webp",
+   "bytes": 182,
+   "sha256": "4a94d57bd259cd38efd834a5f3d442666c0c82a20fba58a30aa0649d6ad01518"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/23-bone.webp",
+   "bytes": 370,
+   "sha256": "22a55dca44e0253b469f2f4e7e9c52c5b5fd73a46cd089dd244be3a3de86e02f"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/23-muscle.webp",
+   "bytes": 440,
+   "sha256": "48017a45cf84885f2764cfa295b12632a50421ed65548a31e4f093a19c6309d5"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/23-nerve.webp",
+   "bytes": 160,
+   "sha256": "103449b0a7cc97c9006f4c30045011305ee7bf8087f352ca9fa6592aa9bb9044"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/23-organ.webp",
+   "bytes": 980,
+   "sha256": "c1651fbfc4dcc941d6adaa41d81f099c097648bab1c9137622a0d35f1c40dee1"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/23-vessel.webp",
+   "bytes": 178,
+   "sha256": "a7db041e5cf5d125afbbdc2e81f662b5777f7a0247ed3999df6b3bf3ac684c01"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/24-bone.webp",
+   "bytes": 348,
+   "sha256": "ee30d1ce5e96884f5d4ab12d5eb53106242898716e5bfcde4345a0db74de2eff"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/24-muscle.webp",
+   "bytes": 458,
+   "sha256": "642a66dc150df5210f4e275e400b44460d8ca1585010047222b30baf745b8684"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/24-nerve.webp",
+   "bytes": 154,
+   "sha256": "0de694e37041518ac16ed525758b11e17042ab3468480f8e42f268b04727f4e1"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/24-organ.webp",
+   "bytes": 732,
+   "sha256": "6f21d4d8565fb4189fd9f8cce7bb02fa6baa1bde295f20c0fba58b0738d86db7"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/24-vessel.webp",
+   "bytes": 188,
+   "sha256": "b6463910e6f4bf6bc6a1f6a338a14b80728735ebdd38adf5a3808ef3e33ee4b1"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/25-bone.webp",
+   "bytes": 344,
+   "sha256": "80cbfbf940d5b1d853c25683fa21d35c66e3cfdea0b037ca589ee131b2356813"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/25-muscle.webp",
+   "bytes": 492,
+   "sha256": "9d58e576489a895ed71e02467f9d81c03fec605116dd9b1193cfd98bb0ad8d2f"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/25-nerve.webp",
+   "bytes": 136,
+   "sha256": "3b2f72f98a68df3ac12a9a622d5b220bc708990b78002666aab9e687bb174ec9"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/25-organ.webp",
+   "bytes": 652,
+   "sha256": "9369fa40208417207f29fa511f51aeeb457f3ba64f9485618b25bb5d4080408f"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/25-vessel.webp",
+   "bytes": 194,
+   "sha256": "3f436d46e4bce85de55b46bbd0199d2fb3c8ad164af711272ca84f236ec7dddb"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/26-bone.webp",
+   "bytes": 876,
+   "sha256": "9fcd2cdf23d6aea67b34436beefbabf78f1f5e200e40d7f0997deb6ad0cf33ce"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/26-muscle.webp",
+   "bytes": 828,
+   "sha256": "22c28669a413bbb143a9d1727c3e6c818972bc593e3bedcdc8c700f14e6ca0b2"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/26-nerve.webp",
+   "bytes": 156,
+   "sha256": "1a2920d90a52e769edf0fb1e7e45a3a7ecdbf7a46822dae761938d5c1750081b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/26-organ.webp",
+   "bytes": 810,
+   "sha256": "6836efd51859ca94bbbb63ca1b1dc93a343b2bbdec3e21fb180c51cd7c2d966d"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/26-vessel.webp",
+   "bytes": 246,
+   "sha256": "b975801b73739da41d45ea786136eb93e666c01ff95d67656d9c53c70a6b866e"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/27-bone.webp",
+   "bytes": 956,
+   "sha256": "5a6864621689f8210739c012dc22a4c08b9bc4df71a5e5cd2ab33b75300b0148"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/27-muscle.webp",
+   "bytes": 1214,
+   "sha256": "6b1ef0b3a37e36cdb457d629bc5abf8d9508586a236176b58584bfb2ee92ea06"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/27-nerve.webp",
+   "bytes": 138,
+   "sha256": "05e933fbbdc261a19f7c4270e53c8298bdf58e4f41add132c1a207cc9782befd"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/27-organ.webp",
+   "bytes": 506,
+   "sha256": "dd3a5d63ab218e5a84d37e0d68dd5f34468a1c745c6eb8843c8c5d0b9dc030ae"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/27-vessel.webp",
+   "bytes": 196,
+   "sha256": "369d0411d2989d9611c114629e311b021449295ff691b1b3ac166b1da956c2dd"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/28-bone.webp",
+   "bytes": 500,
+   "sha256": "858410d3e0121cc8204f3057fb98098f09cae79a405d437631dd4c2ff6ced931"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/28-muscle.webp",
+   "bytes": 1276,
+   "sha256": "eaadf9ddc8c659eeb1490903ad8bce14b0e05032c1394dd7d4da65adccf515ef"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/28-organ.webp",
+   "bytes": 578,
+   "sha256": "9f7582d6ad3b666deafcf5ff4296de7800e753b7f7ad7a7efe8c90e2ab77429b"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/masks/28-vessel.webp",
+   "bytes": 204,
+   "sha256": "bed80b488a57f64dbd98732c4d16601513aace7a6d41fae7106c350d8923a4e8"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/01.webp",
+   "bytes": 8570,
+   "sha256": "edf423fa83fe1e942087dc9174261f99a30aa2e56d51fed112e5c0974ae93fa1"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/02.webp",
+   "bytes": 15496,
+   "sha256": "df36773473a40c8ad19598bbd38a3e1268e11ec08017ceecad0bf04725685333"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/03.webp",
+   "bytes": 19574,
+   "sha256": "6ccec49468042b8512b1a67da2fec6038c2dc472dafd64d4a9852f25b96f5c66"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/04.webp",
+   "bytes": 20260,
+   "sha256": "1aae8b646cebcf749cb949726ad2f09b37cdff958110ba2ca186e1a51f1fd880"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/05.webp",
+   "bytes": 20540,
+   "sha256": "276edfc1d10395d380abb80b5f890b570324c4d9137ab44e5d1cd3560863e5fe"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/06.webp",
+   "bytes": 21728,
+   "sha256": "b69b0abc9c4b0388c062fb14d054be78bcd615b5e1669df6036ed2a95d80cbd5"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/07.webp",
+   "bytes": 20796,
+   "sha256": "9f90ba2112efb672577231d31f48ae4b1a56f40cf70813e0db1966d38f40bdd7"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/08.webp",
+   "bytes": 19212,
+   "sha256": "7fcd6503611c13a1fd97d63fdce806ca334eb7df76acff1a85c4dfb36098817e"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/09.webp",
+   "bytes": 15480,
+   "sha256": "509d8bf701dbe8067cceee7de6d0cadef15a25296545d7b8c602d543f5b48038"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/10.webp",
+   "bytes": 22874,
+   "sha256": "15f6d9ae03e848ef87941fc4ed5dcf4786eb9bcd2119c6b65b70efc0a92c79fa"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/11.webp",
+   "bytes": 33448,
+   "sha256": "1b61bd8354eeb7da07e2becdc68b420316b1d09b1bdf60fab7c98ae384fdb3c6"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/12.webp",
+   "bytes": 46644,
+   "sha256": "5838d3e63a2d8e3ec96ec741b8df75208e10b38dad5f7ed713758099fa4d09b2"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/13.webp",
+   "bytes": 50964,
+   "sha256": "d03e85c24970736e4b472f396a139bcf21cf674456f184a27efc094af140f021"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/14.webp",
+   "bytes": 54802,
+   "sha256": "e8a57d042f2f8d5caac28affabf30834246ffae8ca1e1c4d795868240f2a4358"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/15.webp",
+   "bytes": 58386,
+   "sha256": "ce8295588a965e31a08ec7f31a1c8e854d6946093926890e9c66df41cc9283dd"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/16.webp",
+   "bytes": 59326,
+   "sha256": "c8a4c69a5e1e6cece2fed60f2cf317b8aa8be4fe838204c85b7cf0cc1c98f654"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/17.webp",
+   "bytes": 59242,
+   "sha256": "8e8a767f0ef732d4dc43cd6c3175ceb7b9989d840606977727bf3cfd744be968"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/18.webp",
+   "bytes": 65734,
+   "sha256": "db2cd028aa8f402fd5f7929ac367514fa84b36689929ef6d98c4794f9d8de862"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/19.webp",
+   "bytes": 70170,
+   "sha256": "028e6df6ae636965bc5a99f7fcc70b7cf52a244f382a82a3520b219719895d33"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/20.webp",
+   "bytes": 70076,
+   "sha256": "c29b5b961669f5bf06b58402903d2e46cd82fda55db365db9c8c75a72926bf0d"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/21.webp",
+   "bytes": 67618,
+   "sha256": "00b8b1c465789d440d8f31ab3d7949306807da23c39449ca28b031ed29e3f481"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/22.webp",
+   "bytes": 69294,
+   "sha256": "25cfdf0135d18a25af474993a0caf253471926508e8770b43afc7063c9606cc1"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/23.webp",
+   "bytes": 70980,
+   "sha256": "e3d6674e57c396011c83703ba036f1e1202622a85d871a3eb68b3f210bca1f31"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/24.webp",
+   "bytes": 68728,
+   "sha256": "f35113bfc57387cba07ea74caacb12a92f2f77539f7a4146cc82181dd5dc2779"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/25.webp",
+   "bytes": 61302,
+   "sha256": "e8f3d91df85339f01493171612cff32442606658b4e80dce03954844d409f7fb"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/26.webp",
+   "bytes": 60992,
+   "sha256": "a6e9bc924b9f54eccecef0161fe11a73e97ad420beedf5eee26302784cb88643"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/27.webp",
+   "bytes": 59268,
+   "sha256": "ea9db2f0483947638fd6ac4d9e04a9d146ada7e13dd3dfe03ce8c462137860c6"
+  },
+  {
+   "file": "medicine-guide/atlas-assets/slices/28.webp",
+   "bytes": 57960,
+   "sha256": "6ac9eb14003361c5a6393e063bd52172c5ffdc2f9010d35b78b6b8b128a78661"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-bone-p0.js",
+   "bytes": 2676362,
+   "sha256": "a18321317aec099a7f78bd2bb8c57e6ede3bf28c360b041c220d5a3fece756a1"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-muscle-p0.js",
+   "bytes": 2900097,
+   "sha256": "cf8bec92d7bbca50335a09dbf9fee1480c69259550b0f86215336d3397a4ed71"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-muscle-p1.js",
+   "bytes": 2900082,
+   "sha256": "bf0c268475ba87f299da8ea5eb7ac66b69dddf912c74a3b1caca91a8cea51558"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-muscle-p2.js",
+   "bytes": 2789292,
+   "sha256": "9a0ad495e5d8be32d6d1a4300afbe4f2c186256921ea355e8d239bd3647901d4"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-nerve-p0.js",
+   "bytes": 1004274,
+   "sha256": "0c36cc06d78227b284aee53af243b161a9b98b83009364aabcba987b0212ac68"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-organ-p0.js",
+   "bytes": 2900095,
+   "sha256": "9d7bb8570d367d5938a3121b889a65c1ff9fa56c4791e02fd942dd8e79dcdf3a"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-organ-p1.js",
+   "bytes": 2900090,
+   "sha256": "b3eaaa5be4ddbe5c0bbca56b0f8084c70ff4affbb5d9a8f099dde6812b765108"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-organ-p2.js",
+   "bytes": 16007,
+   "sha256": "716844fb1bc12c75c65ed80684fb58b9824cdf94c464e1d8199143668b9be3cb"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-skin-p0.js",
+   "bytes": 623212,
+   "sha256": "cf561759d3ad8bf6a8c06e9c74569edf740696ca1ada615bebe5cee857e79a17"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-vessel-p0.js",
+   "bytes": 2900097,
+   "sha256": "ca3d78c4927ffe3fef50d06a51bc9bb74e9e627d52d582c0e448b0a941b19bec"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-vessel-p1.js",
+   "bytes": 2900082,
+   "sha256": "e1b63d604f571a20ca3ed83be3c345e566365be32d23621da1416550318d2977"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-data-vessel-p2.js",
+   "bytes": 2144704,
+   "sha256": "05f110dde8601eba8b23d59508dfb337f4ff95abe64010859237f2ef090f7c0a"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-atlas-meta.js",
+   "bytes": 666507,
+   "sha256": "35c9e0923b8cc92b9c3ca5111e7b15e8553dda219e95342f3d4c2d2828f9d23c"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-data-bone.js",
+   "bytes": 2356930,
+   "sha256": "883ae202b0304f0e34976fe8be404bfefedd8f14aa17b92387dd77a2d8087504"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-data-muscle.js",
+   "bytes": 799824,
+   "sha256": "e373a8a503c88bcede31604a97c56edd11975176223a850e7903528960dc0978"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-data-nerve.js",
+   "bytes": 80214,
+   "sha256": "6ff5e6b81eec28207e2763a35fb12a8e76c50d7f6eae6d0b5303792fc0b86d74"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-data-organ.js",
+   "bytes": 2014112,
+   "sha256": "0d1bf86f70b5da2f4a8746b9331f2f13e9970547f4b0b950cf0730f76c94c94f"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-data-shell.js",
+   "bytes": 122690,
+   "sha256": "1b40c80b2b8d5f5f1cb1afe0cf1604e344dd9c77d9abc8cfb7764d16e0a3ddc6"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-data-vessel.js",
+   "bytes": 567102,
+   "sha256": "90cdebbb0ee68ae9d8daa4f25f4e9c8e62f5871a292070c069fe7cbc89a8bed4"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-meta.js",
+   "bytes": 43930,
+   "sha256": "2c0db686871e5fec0fcbe88d95af85827ab34e9fe1d8b4867fe6d879c385922b"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-panel-data.js",
+   "bytes": 248449,
+   "sha256": "381b70447606b7e6304e5c5c4db12ff0e0a3d753a734fb9f40bdca3d8376df8f"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-search-child.js",
+   "bytes": 2623406,
+   "sha256": "4ea744461d6eb6211a323119a428c6862c5f0ac18313e2c6506781ad868da323"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-search-female.js",
+   "bytes": 1928998,
+   "sha256": "3515268d4cb989019ae55dca0907e417d7f928453ce8027fd14baff70145c73e"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-search-male.js",
+   "bytes": 2623461,
+   "sha256": "cbdd212aab2a9365533a75da523a68ad6c0fd143e39a23687ea074e97f0675ca"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p0.js",
+   "bytes": 1762423,
+   "sha256": "52497e74e1f2a999f23f618cf3406d5cd3bbeab7daff692174dc7b41bdc6a563"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p1.js",
+   "bytes": 1711287,
+   "sha256": "9f9f6bce76a0313035022af400f68ce64f091630536d1e19726bfbb44743fe8a"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p2.js",
+   "bytes": 1842969,
+   "sha256": "625e151ce7708cb6b8c5b737989d726f82af8fa2813d71e5f1145d122bcf334d"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p3.js",
+   "bytes": 1751674,
+   "sha256": "c9e40d983cb4563c4682128ab0600caf3fb806c94ec0d3b8873b43eb00ec8bbf"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p4.js",
+   "bytes": 767275,
+   "sha256": "8eb4766d343d535ad1e7a490338352069686ca8c94579827ab2fa3f635878d81"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p5.js",
+   "bytes": 4026322,
+   "sha256": "c3c3e31187f2718db621ac282bc3d6d7bebc6e8061bb05c787d340c982c95c85"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p6.js",
+   "bytes": 1935938,
+   "sha256": "7aa5965b8cda838113fb4df96243dc2d3eaf9fc1a4904efde20d32c91a39ac89"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p7.js",
+   "bytes": 1794361,
+   "sha256": "23db83012aa6ee2a30492e3a5dde12963c9f362063c33f6a41f75a7254f6b5eb"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-hi-p8.js",
+   "bytes": 1673361,
+   "sha256": "a84d6a765004a4eb6cab14dd31403f32ef449e76ed5b51db1ce3ca01e404b4ae"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-lo-p0.js",
+   "bytes": 1677769,
+   "sha256": "9cf35bc97f7c06b8a0d16613335b717345af4daacae33b2b47711cf90fd64426"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-lo-p1.js",
+   "bytes": 1388120,
+   "sha256": "1b8bd9d71b0f5762fd7defdcf91c4b828b9a4b26b223550d3e38faf734d2cdb5"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-lo-p2.js",
+   "bytes": 1906690,
+   "sha256": "d3d6d3cf6b9e09b95516c0be0e09da874d95699d6f4e16f9e9219fae1ee7e3e7"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-bone-lo-p3.js",
+   "bytes": 492905,
+   "sha256": "c8c7b0e93ba63c5f4fa03c9f363c755a9272fb3fedb80fd46b141a8126f529a9"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-joint-hi-p0.js",
+   "bytes": 1771338,
+   "sha256": "2ad321aedf8c5574d6e9281c6d2650882e8c7efb36ea946395c38d838d143be9"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-joint-lo-p0.js",
+   "bytes": 765618,
+   "sha256": "e78a6f783cc73eae8f4bbbb63af113b9ed797b558e5f314f81b64f40bcd01768"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-lymph-hi-p0.js",
+   "bytes": 830754,
+   "sha256": "fe78d2c283c2a6ffdbb0d88ad8b799088ddbe99a7448c1b4a4135242d2130b39"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-lymph-lo-p0.js",
+   "bytes": 346943,
+   "sha256": "19787c7e8a0eb8b6d031c16f2a600aa80d2b35441568488189aa20da2b8d2011"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p0.js",
+   "bytes": 1636106,
+   "sha256": "013c84e52eb6ae0ee9c3b0dc5d9c49569d64a300bff3ed3c2a464afc5c57badb"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p1.js",
+   "bytes": 1197604,
+   "sha256": "45c01276e09f79d6c9b55f92b82830bb571c9a4b65b8c3e0c9b35ad300dd7854"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p10.js",
+   "bytes": 1261555,
+   "sha256": "33a1ee5530c564d28e1bb4e4009b890280622d0becae9494ba45f06b3dab6d91"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p2.js",
+   "bytes": 1381715,
+   "sha256": "ddaacbef91d6f1f63d97025eeadc3ee5d8ea9d37d15c76da87e8231880fc6f12"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p3.js",
+   "bytes": 1497820,
+   "sha256": "ebcae0b645e7312518c2e215f11ee4512410b52088775473563ba2528524720d"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p4.js",
+   "bytes": 1573819,
+   "sha256": "f65cf9472f3ab69536c8b758718ecbbd9d47bba857cbad7bc42d81234fc31b9b"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p5.js",
+   "bytes": 1542148,
+   "sha256": "28f3d62d5b050dee4f713e85987a59dc745db3c3f6c530a7404c136c4da5bced"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p6.js",
+   "bytes": 1580028,
+   "sha256": "a50322f7bd2bff1924f31c234d13ea8b8b4c31526fbf340acc6606717e3b24b9"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p7.js",
+   "bytes": 1722563,
+   "sha256": "8d0478889fe583ce6a7ff571f155944a8e97c599aa1097fc3bc4b133d67c6d46"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p8.js",
+   "bytes": 1720411,
+   "sha256": "fe168a6b333f037bf8ec25cf12c6cbe556d09efc713c3be40f82d15e8c8c083f"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-hi-p9.js",
+   "bytes": 1812499,
+   "sha256": "2ff96567b378eca528fbd8f05d2e43305512f939e3d1ecae8ad42bb88cd4cf1f"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-lo-p0.js",
+   "bytes": 1212986,
+   "sha256": "cbfb016c3df1d673851238c7c3a9afc23bb915612203b416ca86f59e163d7c0b"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-lo-p1.js",
+   "bytes": 1228330,
+   "sha256": "8daf3149056409119bf410db25c2b12bbcddfd9cf41ae87f54131a97c79ba6f4"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-lo-p2.js",
+   "bytes": 1497860,
+   "sha256": "3473677d72ca4067e968ae337aa4808c0f91be8cce78f4f7a57e4502d0515f22"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-lo-p3.js",
+   "bytes": 1473268,
+   "sha256": "ac471895cd7b6fd5f9aabb330d5bd845dcfec77b69661360671eab463232bd6c"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-lo-p4.js",
+   "bytes": 1536772,
+   "sha256": "99d2ebeaeea8ba590ea7142c4b9451478ab7c99208799c42f0c36ca873728bd9"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-muscle-lo-p5.js",
+   "bytes": 1715595,
+   "sha256": "7fb4c8f813ab2413036196bb4234a91c62ec5c8c59f3ccb50400b78777d320f0"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-hi-p0.js",
+   "bytes": 1839155,
+   "sha256": "fe8dcae0d288f385d39a890ec4e14a0f7e69e0d793cc3576481be67c758b60b1"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-hi-p1.js",
+   "bytes": 1866948,
+   "sha256": "4f7dde08620769154f1757d569b4c8c369c52a6c6f5d0c3980f07a78c70e4300"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-hi-p2.js",
+   "bytes": 1904492,
+   "sha256": "8c62045272fd000eaea7c36c2b4642ec59806a96e4ea7310dc57274da4b6c2ff"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-hi-p3.js",
+   "bytes": 1860186,
+   "sha256": "26119732abe52e199e0a283d9d8ed3a5a16b398c682bf7a16f403e76aae16367"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-hi-p4.js",
+   "bytes": 1850706,
+   "sha256": "83c77b2f910500a36e51e8fbfc955785f9f050e3b3b44c9f91e343ef951eb368"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-lo-p0.js",
+   "bytes": 1840708,
+   "sha256": "a58b3700105e38ad5b40cc31b783788d3fa54bf03daf02ad5af7db1a69ffa41c"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-lo-p1.js",
+   "bytes": 1915091,
+   "sha256": "ef327c20147b7433a4a1d6d460876859530e48920c1a8cf9d3ee2f910eec08d9"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-nerve-lo-p2.js",
+   "bytes": 1555233,
+   "sha256": "b97c436736c88bc540543207db6f2aa12c18a31d6322182b7ef4985e24814064"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p0.js",
+   "bytes": 1687648,
+   "sha256": "7b6884397f049d09990d3dde978ceeae81cecc97762a11decd831dcd1b75c490"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p1.js",
+   "bytes": 1657664,
+   "sha256": "e95930ca7d33eef832b2684a25797662b0ad127cccc5b39e10b3677696df1eee"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p10.js",
+   "bytes": 1870356,
+   "sha256": "6a29dba1510881b0e417939eedc2fccf7a03c8dd81159818c7f46763c2d110b0"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p11.js",
+   "bytes": 1889939,
+   "sha256": "facfb62ff25ea03739c26aca4aee2ed3bb8aafeebf20a64354d51eaac52152db"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p12.js",
+   "bytes": 264393,
+   "sha256": "ef8ba5bc3158657c534b217c54faffea4f7009b9e6f1d3cdf8ae20336e63a217"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p2.js",
+   "bytes": 1644068,
+   "sha256": "91e6f3745897cadb47a8b7440335413816de64f63bf12753383eb5c24ce15a94"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p3.js",
+   "bytes": 1776642,
+   "sha256": "4c941aa1f24d0a4219b4bf075ae3ab0aaa085a97f896e83c712f8287b7d2a40e"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p4.js",
+   "bytes": 1479467,
+   "sha256": "0aaa866e9884437306664275ecf1b909674c56cea446acddc0c562ee70aa0555"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p5.js",
+   "bytes": 1527411,
+   "sha256": "310640e969690ea6da30d28fc5aed179a18620595185c4a7b16b53bce403d03a"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p6.js",
+   "bytes": 1311274,
+   "sha256": "79edd8a73e65c3fedc10c2003c7277b6c03e81c9586f2f0178c825a4649415d8"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p7.js",
+   "bytes": 1276515,
+   "sha256": "f5629ee6b29bbabc8efbbe914537b160c8e1f89ca5745759e3b19c90a0b45904"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p8.js",
+   "bytes": 1255066,
+   "sha256": "55ed6021c51e8d11b70eab4e0404d51870fc75025fc0bd85c1332ae8a8fa8c1a"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-hi-p9.js",
+   "bytes": 1920189,
+   "sha256": "868d9f8465214b9a727199d13445a73517fe663704af290ee7cec1def388c121"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-lo-p0.js",
+   "bytes": 1558880,
+   "sha256": "b5e6f0dbd8abe62ee163854de9dd6784bd7185a57e1ef416088b933d8da338ba"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-lo-p1.js",
+   "bytes": 1515451,
+   "sha256": "49db82148e7e5e26bfa1735b5cc326d50f2d7795993d5992d5aef6d39ed8b14c"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-lo-p2.js",
+   "bytes": 1512179,
+   "sha256": "009a48a4b6e4c6d46879c0ad29f286de85cd0edc9208ee533c79e62f7c1f6595"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-lo-p3.js",
+   "bytes": 1627763,
+   "sha256": "11694f99cc61741e76c34775a208ab876f17cc19b76eab87e07fb037fbc3e67c"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-organ-lo-p4.js",
+   "bytes": 1624370,
+   "sha256": "757924a18e13b91d43d9df6e3e02b93c8683e8047ac967e0c68a93baeb6b324c"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-skin-hi-p0.js",
+   "bytes": 1519305,
+   "sha256": "225d0f7cd1d777eaaf3aee45161d29f90068de4d627541100c77c0e91a9cc078"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-skin-lo-p0.js",
+   "bytes": 552513,
+   "sha256": "72e980696e6626436ffec3271ee21ecbba62a6e8eb4e2932bafe9edeccb2d455"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p0.js",
+   "bytes": 1705971,
+   "sha256": "4838e01694a2d61ec4ae8936caf0bf01019aeae0701ebc2ee5a2128f5d751d51"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p1.js",
+   "bytes": 1845931,
+   "sha256": "7698f5160cb0356231cda8edc18ac588eb8a3102d535dd6afaf5817ef5e56dcf"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p10.js",
+   "bytes": 1883115,
+   "sha256": "87fc89a8c1b22fadc11dffad72b20762466fcebb8540b16d23bbe42b2a627c07"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p11.js",
+   "bytes": 1886866,
+   "sha256": "d881fa63f59d07b814f0045f412e68cad8e0bcd619a32c357e7b1b47cdc85fb4"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p12.js",
+   "bytes": 1020499,
+   "sha256": "a27a8c2d46757b74c17fdb2112686c3d75d06cf930943e54ecf3978c5855ede7"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p2.js",
+   "bytes": 1900650,
+   "sha256": "aa4abc3986ffbe7754c6690b8f940f43e6e771ae5095f2330c8ca5e6a7bfea0d"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p3.js",
+   "bytes": 1895794,
+   "sha256": "ea223dc73023c92f2006729f650eccb63872a2cb4725c91dc41bef8b93971efe"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p4.js",
+   "bytes": 1902956,
+   "sha256": "4873c52be74b9eb47bc61b5578c6116e2dc628fb51f6234577b9acc84277b2ac"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p5.js",
+   "bytes": 1757740,
+   "sha256": "38300cb35f9b374504214923c3c2b51b120e41a764145953c4864f641e0c3e2a"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p6.js",
+   "bytes": 1814339,
+   "sha256": "c907a7e26d98e7e0131d3a7babff0eae1a812c04b04befd8620deeb1475a7923"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p7.js",
+   "bytes": 1796860,
+   "sha256": "54c51527ae1886303d6f2d9475608dc3d03a92a524d97099a97491ec6ddbaed7"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p8.js",
+   "bytes": 1832732,
+   "sha256": "aa55dd20827b1b61df2c91f86e22fa889c6fc0b7986bde310b7dc7f36cdfdb9f"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-hi-p9.js",
+   "bytes": 1880874,
+   "sha256": "1b99a5a8ddeea2a54c6fa07ea15c8a590c851a542286e60f19844e1be980930f"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-lo-p0.js",
+   "bytes": 1774090,
+   "sha256": "25728a4049851893a75d86ebef082d3beaeef8139d8159f8a820e08db4835288"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-lo-p1.js",
+   "bytes": 1886442,
+   "sha256": "827062d4cb41eb7ba1c3f2d8682c2a4ebccb0c43a4c973f1a1a7baa915cbbcd9"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-lo-p2.js",
+   "bytes": 1768964,
+   "sha256": "07973e52c8bb090cb25a1e2dae5eda71e41eed4095ab7895251fd997021444d6"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-lo-p3.js",
+   "bytes": 1854251,
+   "sha256": "bdfc33b494987c3c461da876b0b68f2631af3644c64fbd8375edfc210be97793"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-lo-p4.js",
+   "bytes": 1880090,
+   "sha256": "48730612efb478ec236053bf0b00d64d738b9b343e9fc58241c7fd9a2f6a5389"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-uni-data-vessel-lo-p5.js",
+   "bytes": 216313,
+   "sha256": "ae360b107d0616e069fb249c0591f103cc659be8825f1843747b8ae863d794ac"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-unified-defs.js",
+   "bytes": 673923,
+   "sha256": "17a7e1f508b0e98589c4d1ff56ad7d44ac5e71cec303c7192bf21214c4a41262"
+  },
+  {
+   "file": "medicine-guide/body3d-assets/body3d-unified-meta.js",
+   "bytes": 1040394,
+   "sha256": "f9e3ee6884044ce356835c34117393483cd58309506e36ebb61bfa2d7d26b920"
   }
  ],
  "recordMeta": {
   "totalRecords": 481,
   "byLevel": {
-   "label": 152,
-   "unverified": 334
+   "label": 147,
+   "unverified": 328,
+   "verified": 6
   }
  },
  "popStructured": {
