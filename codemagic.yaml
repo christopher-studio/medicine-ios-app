@@ -54,6 +54,14 @@ workflows:
     name: iOS unsigned build
     instance_type: mac_mini_m2
     max_build_duration: 60
+    environment:
+      # Xcode pinned 2026-12-28 (Ryuichi's decision): the toolchain must
+      # never drift silently — the unpinned default moved to 27.2 on
+      # 2026-11-29 and produced an iOS 27 SDK build without anyone
+      # noticing (the UIScene crash build). Bump deliberately when
+      # Apple mandates a new SDK floor; see the detection calendar in
+      # ~/workspace/wwdc26-app-learning-2026-12-28/RECORD.md.
+      xcode: "27.2"
     triggering:
       events:
         - push
@@ -105,6 +113,8 @@ workflows:
       # in Codemagic (Key ID 56SW45CYAC, Team 8QRTMXPL8G).
       app_store_connect: codemagic
     environment:
+      # Xcode pinned 2026-12-28 — see the ios-unsigned workflow note.
+      xcode: "27.2"
       # Signing files are fetched at build time from the Apple
       # Developer portal / Codemagic's uploaded code-signing
       # identities: the distribution certificate ANVULH56M8 (private
