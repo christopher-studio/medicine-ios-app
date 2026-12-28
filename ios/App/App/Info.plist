@@ -15,10 +15,25 @@
 		</dict>
 		<key>CFBundleAlternateIcons</key>
 		<dict>
+			<key>AppIconMetal</key>
+			<dict>
+				<key>CFBundleIconName</key>
+				<string>AppIconMetal</string>
+			</dict>
 			<key>AppIconWatercolor</key>
 			<dict>
 				<key>CFBundleIconName</key>
 				<string>AppIconWatercolor</string>
+			</dict>
+			<key>AppIconB</key>
+			<dict>
+				<key>CFBundleIconName</key>
+				<string>AppIconB</string>
+			</dict>
+			<key>AppIconC</key>
+			<dict>
+				<key>CFBundleIconName</key>
+				<string>AppIconC</string>
 			</dict>
 		</dict>
 	</dict>
@@ -42,8 +57,6 @@
 	<true/>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
-	<key>UIMainStoryboardFile</key>
-	<string>Main</string>
 	<key>UIRequiredDeviceCapabilities</key>
 	<array>
 		<string>armv7</string>
@@ -63,5 +76,22 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
 </dict>
 </plist>
