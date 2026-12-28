@@ -1,0 +1,212 @@
+{
+ "dataVersion": "1.0.0",
+ "generatedAt": "2026-12-27T06:16:12.322Z",
+ "siteRepo": "christopher-studio/christopher-studio.github.io",
+ "siteSha": "265c86ede4dfe71a16e6017cce5cd2e8df0e9518",
+ "siteSnapshot": "live-download from https://christopher-studio.github.io on 2026-12-26 (MST); every file size-verified against the live origin. 5 files had drifted from the 2026-12-26 plan list (body3d.js, core-data.js, core-lazy.js, index.html, xstr.js) and the live sizes were adopted.",
+ "datasets": [
+  {
+   "file": "medicine-guide/adoption.js",
+   "bytes": 6350,
+   "sha256": "469d4bab64d7175ab76fb14cf20d0bc1db48eafc8ddfac04112038b093bdb8a9"
+  },
+  {
+   "file": "medicine-guide/body3d-atlas.js",
+   "bytes": 58866,
+   "sha256": "956ae125a55b9ea13994954bde08ff1e71ac191bdcf871fbbbc31dbd0eddb915"
+  },
+  {
+   "file": "medicine-guide/body3d-search-data.js",
+   "bytes": 46555,
+   "sha256": "13abce59970b7325d6b0eca166af816dd9da5d8ef6e0f62cc13c2b326a05b04f"
+  },
+  {
+   "file": "medicine-guide/body3d-search.js",
+   "bytes": 29505,
+   "sha256": "f142ef463551311a609de755be236cf7fed3f47d9861ba13aa3dfab1a791cbd2"
+  },
+  {
+   "file": "medicine-guide/body3d.js",
+   "bytes": 75002,
+   "sha256": "e053f7629b967872ae477cd6d7e21d4161a827a81b11c6cbd5c53e85d8c7c285"
+  },
+  {
+   "file": "medicine-guide/core-data.js",
+   "bytes": 1493959,
+   "sha256": "60829ff09d5fa25083c992129aaa5157ac887e8c48f11c6d1cc3e50e53302282"
+  },
+  {
+   "file": "medicine-guide/core-lazy.js",
+   "bytes": 2016285,
+   "sha256": "6944a3af48b7dea48649fac3c3c288c56c7612da399396b4899d5ccf03987c4f"
+  },
+  {
+   "file": "medicine-guide/daily-spotlight.js",
+   "bytes": 4093,
+   "sha256": "2251dc40f0b3c4c62ec94227bbc081ac817570aa155a2e94951b9d5eb5294a59"
+  },
+  {
+   "file": "medicine-guide/data-foundation.js",
+   "bytes": 7525,
+   "sha256": "11b7e47afe0f812b11a0c8a72948c1c88a08034dfc8324f1c3deb42fed0c0d56"
+  },
+  {
+   "file": "medicine-guide/detail3d.js",
+   "bytes": 45852,
+   "sha256": "ef17f9d7a2e8094cef260b006f78cddbdb59ea70344bb35ab82234e763d3f157"
+  },
+  {
+   "file": "medicine-guide/discovery-stories.json",
+   "bytes": 80478,
+   "sha256": "d9ed265f30e9723cde05a08ae3264ea38cafc612d6c938f65722cc555de52715"
+  },
+  {
+   "file": "medicine-guide/dosage-forms.json",
+   "bytes": 68884,
+   "sha256": "ed2003908d1f71e722fe0750d602ecd373d007e5f3fef07293433af70948264d"
+  },
+  {
+   "file": "medicine-guide/elements-addon.js",
+   "bytes": 14526,
+   "sha256": "48b9f682e96dc9543b00ca0d5b00923327b44b1d9ad526c0b0f8b837bd795199"
+  },
+  {
+   "file": "medicine-guide/famous-src.js",
+   "bytes": 983198,
+   "sha256": "dab321ed7098cbeb4e6e55b778c33d26043cfb67b835eb87357441de87cf3ebc"
+  },
+  {
+   "file": "medicine-guide/flipside-data.js",
+   "bytes": 1117313,
+   "sha256": "54214f71048b275ff90ceecf1050626342230f57199d468ffc092e19176ead97"
+  },
+  {
+   "file": "medicine-guide/flipside.js",
+   "bytes": 4841,
+   "sha256": "a2812eb75f0f4c18dfb8bae33be6ebf25bc6089f2b0c52854ff65b267d9cf42e"
+  },
+  {
+   "file": "medicine-guide/gap-data.js",
+   "bytes": 11630,
+   "sha256": "b994c740ded4ceb425b916b4fb64c404ff84589ed6c7b1d587504248348564a2"
+  },
+  {
+   "file": "medicine-guide/gapview.js",
+   "bytes": 24485,
+   "sha256": "be495c21fa23fa0720e6382e3aa2a3d8f49806d5a823ba00983c2538655b4192"
+  },
+  {
+   "file": "medicine-guide/generic-price-jp.json",
+   "bytes": 82073,
+   "sha256": "7061af963a89b05991328045ebf939b87e48e1d0666fa949bf8d044c8e62c747"
+  },
+  {
+   "file": "medicine-guide/guide.js",
+   "bytes": 825524,
+   "sha256": "fea40296c1c1fd2c47c12c92025ca59a7bbdbd353e23161262aa51edc7ae3ef3"
+  },
+  {
+   "file": "medicine-guide/icon-picker.js",
+   "bytes": 32965,
+   "sha256": "b7126ca42dc40eb17f7ecff3e75c5dc840891db874078869774199d8f430fbcd"
+  },
+  {
+   "file": "medicine-guide/ing.js",
+   "bytes": 2596020,
+   "sha256": "369f7eb2e51a76a916863ce35954b54b2e8ff47170b97147c7cb0b39ae069887"
+  },
+  {
+   "file": "medicine-guide/lasa-alerts.json",
+   "bytes": 2023,
+   "sha256": "6ed862b4ddc978e24bf042bc197ec1e357b5000e26ef44289765ff1d51dabb98"
+  },
+  {
+   "file": "medicine-guide/lawlens.js",
+   "bytes": 134402,
+   "sha256": "8f66c60fafb2d91d8c895c5b41200a144e0623966e21054dabb8ffa28d4be539"
+  },
+  {
+   "file": "medicine-guide/lens.js",
+   "bytes": 1638947,
+   "sha256": "7b05ad082f5b73bf2392a8403520a4fcba3d0d86d4a2bd2fd773a8250dfb23fa"
+  },
+  {
+   "file": "medicine-guide/map3d-data.js",
+   "bytes": 1409866,
+   "sha256": "bc57809b3bc25cc0d4460810f7f7b0af0404f7e8fbbdc492669ca20cf54b0ac0"
+  },
+  {
+   "file": "medicine-guide/map3d-ids.js",
+   "bytes": 4410,
+   "sha256": "88b6d141f1f0226997682a14a401ac6c9a445bc572410191e8164374e6268209"
+  },
+  {
+   "file": "medicine-guide/map3d.js",
+   "bytes": 132728,
+   "sha256": "a19c5734a3da769ea598f1fba6c6c4aea51d60286278d6e8ddbe42c8861bc37e"
+  },
+  {
+   "file": "medicine-guide/mechcards.js",
+   "bytes": 34637,
+   "sha256": "0f1c7024531742ed439cbf3944312cbc2da4ad3be537700259b2cd9fb907b53c"
+  },
+  {
+   "file": "medicine-guide/medicine-dual.js",
+   "bytes": 6734,
+   "sha256": "7d6df92210877558225703dbe72003607494a2ded15907cb2bf4890361643690"
+  },
+  {
+   "file": "medicine-guide/pkgimg.js",
+   "bytes": 1002109,
+   "sha256": "5adf553f823844370081796690ab061069c1c6b7dd1fe9bf6595394858062dbd"
+  },
+  {
+   "file": "medicine-guide/qbank-i18n.js",
+   "bytes": 286487,
+   "sha256": "fe6e26e7605b944a1a27b7d19a1bdfe7ff18b06ba1c3a1316680695667037232"
+  },
+  {
+   "file": "medicine-guide/supp.js",
+   "bytes": 644451,
+   "sha256": "31bfe074fbd1f1ad80775b48875fae9eccf972e7a089e9e4610110e5d8d0a52f"
+  },
+  {
+   "file": "medicine-guide/suppimg.js",
+   "bytes": 72831,
+   "sha256": "cccba2d008e1c6ade622872831805e1b76b637e9ebef1c20f55ccb47b7e82cf3"
+  },
+  {
+   "file": "medicine-guide/three-r128.min.js",
+   "bytes": 603562,
+   "sha256": "f58939e170d5fcb6586a177133d15ae66a4c75337c9ace945b19a7708602ec37"
+  },
+  {
+   "file": "medicine-guide/version.json",
+   "bytes": 29,
+   "sha256": "a93ad0a3fa1a248879eb623dd796728e45d5ed1b0e180381ce266b55e52e7948"
+  },
+  {
+   "file": "medicine-guide/xstr.js",
+   "bytes": 3937487,
+   "sha256": "ab1e11f39bb0075d041838aba993afc997cfe38ce8d7986f9fb68534a75a2311"
+  },
+  {
+   "file": "medicine-guide/xtr.js",
+   "bytes": 3708396,
+   "sha256": "5c1f73436e4f0893dc04766447964cc9c1ac0df820319047619878ca5c683048"
+  }
+ ],
+ "recordMeta": {
+  "totalRecords": 481,
+  "byLevel": {
+   "label": 152,
+   "unverified": 334
+  }
+ },
+ "popStructured": {
+  "records": 104,
+  "langFields": 1040,
+  "full": 673,
+  "partial": 367
+ }
+}
