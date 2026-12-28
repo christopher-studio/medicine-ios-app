@@ -1,0 +1,1280 @@
+'use strict';
+/* 人体の内側 — 統合3Dビューア (unified body viewer)
+ * ONE body, ONE viewer: BodyParts3D full-body atlas (2,234 structures),
+ * the real-CT structures (TotalSegmentator, 91) registered INTO the same
+ * body, and Z-Anatomy additions (lymph / joints / fine vessels & nerves,
+ * 1,405) — 3,730 selectable structures in a single scene.
+ * Rendering: merged meshes per system (per LOD tier, chunked). Each
+ * vertex carries a structure id (aSid), a pick id (aSidPick, rewritten
+ * when a structure is hidden by CT suppression / solo) and two explode
+ * offsets (aOff = system-layer radial, aOffB = body-region vertical).
+ * LOD: lo tier loads first; hi tier loads per system when the camera
+ * moves in close (or a structure of that system is selected). */
+window.Body3DViewer = (function () {
+  var LANGS = ['ja', 'en', 'ko', 'es', 'fr', 'zh', 'zht', 'pt', 'de', 'it'];
+  var L10 = function (ja, en, ko, es, fr, zh, zht, pt, de, it) {
+    return { ja: ja, en: en, ko: ko, es: es, fr: fr, zh: zh, zht: zht, pt: pt, de: de, it: it };
+  };
+  var UI = {
+    title: L10('人体の内側', 'Inside the Body', '인체의 내부', 'El interior del cuerpo', 'L’intérieur du corps', '人体内部', '人體內部', 'O interior do corpo', 'Das Innere des Körpers', 'L’interno del corpo'),
+    docTitle: L10('人体の内側 3D | お薬ガイド', 'Inside the Body 3D | Medicine Guide', '인체의 내부 3D | 의약품 가이드', 'El interior del cuerpo 3D | Guía de medicamentos', 'L’intérieur du corps 3D | Guide des médicaments', '人体内部 3D | 药品指南', '人體內部 3D | 藥品指南', 'O interior do corpo 3D | Guia de medicamentos', 'Das Innere des Körpers 3D | Medikamentenratgeber', 'L’interno del corpo 3D | Guida ai farmaci'),
+    lead: L10(
+      '全身を1つの体として見られる統合3Dビューアです。全身アトラス（BodyParts3D）の2,234構造の中に、実CT（TotalSegmentator）の91構造を位置合わせして同居させ、さらにZ-Anatomyのリンパ・関節・細い血管と神経1,405構造を加えた、合計3,730の構造を1つの画面で選べます。近づくと自動で高精細モデルに切り替わります。',
+      'One unified 3D viewer of the whole body as a single body. Inside the 2,234 structures of the full-body atlas (BodyParts3D), the 91 structures of a real CT scan (TotalSegmentator) are registered into the same body, plus 1,405 Z-Anatomy structures — lymph, joints, fine vessels and nerves: 3,730 selectable structures in one scene. Zooming in switches to the high-detail model automatically.',
+      '전신을 하나의 몸으로 볼 수 있는 통합 3D 뷰어입니다. 전신 아틀라스(BodyParts3D) 2,234개 구조 안에 실제 CT(TotalSegmentator) 91개 구조를 위치 맞춤해 함께 담고, Z-Anatomy의 림프·관절·가는 혈관과 신경 1,405개를 더한 총 3,730개 구조를 한 화면에서 선택할 수 있습니다.',
+      'Un visor 3D unificado de todo el cuerpo como un solo cuerpo: 2.234 estructuras del atlas corporal (BodyParts3D), las 91 estructuras de una TC real (TotalSegmentator) registradas en el mismo cuerpo y 1.405 estructuras de Z-Anatomy (linfa, articulaciones, vasos y nervios finos): 3.730 estructuras seleccionables en una sola escena.',
+      'Un visualiseur 3D unifié du corps entier comme un seul corps : 2 234 structures de l’atlas corporel (BodyParts3D), les 91 structures d’un scanner réel (TotalSegmentator) recalées dans le même corps, et 1 405 structures Z-Anatomy (lymphe, articulations, vaisseaux et nerfs fins) — 3 730 structures sélectionnables dans une seule scène.',
+      '把全身作为一个身体来查看的整合3D浏览器。在全身图谱（BodyParts3D）的2,234个结构中，配准嵌入了真实CT（TotalSegmentator）的91个结构，再加上Z-Anatomy的淋巴、关节、细小血管与神经1,405个结构，共3,730个结构可在一个画面中选择。',
+      '把全身作為一個身體來查看的整合3D瀏覽器。在全身圖譜（BodyParts3D）的2,234個結構中，配準嵌入了真實CT（TotalSegmentator）的91個結構，再加上Z-Anatomy的淋巴、關節、細小血管與神經1,405個結構，共3,730個結構可在一個畫面中選擇。',
+      'Um visualizador 3D unificado de todo o corpo como um só corpo: 2.234 estruturas do atlas corporal (BodyParts3D), as 91 estruturas de uma TC real (TotalSegmentator) registadas no mesmo corpo e 1.405 estruturas da Z-Anatomy (linfa, articulações, vasos e nervos finos) — 3.730 estruturas selecionáveis numa única cena.',
+      'Ein vereinter 3D-Betrachter des ganzen Körpers als ein Körper: 2.234 Strukturen des Körperatlas (BodyParts3D), die 91 Strukturen eines echten CT (TotalSegmentator), in denselben Körper registriert, plus 1.405 Z-Anatomy-Strukturen (Lymphe, Gelenke, feine Gefäße und Nerven) — 3.730 auswählbare Strukturen in einer Szene.',
+      'Un visualizzatore 3D unificato di tutto il corpo come un unico corpo: 2.234 strutture dell’atlante corporeo (BodyParts3D), le 91 strutture di una TC reale (TotalSegmentator) registrate nello stesso corpo e 1.405 strutture Z-Anatomy (linfa, articolazioni, vasi e nervi sottili): 3.730 strutture selezionabili in un’unica scena.'),
+    back: L10('← お薬ガイドに戻る', '← Back to the Medicine Guide', '← 의약품 가이드로 돌아가기', '← Volver a la Guía de medicamentos', '← Retour au Guide des médicaments', '← 返回药品指南', '← 返回藥品指南', '← Voltar ao Guia de medicamentos', '← Zurück zum Medikamentenratgeber', '← Torna alla Guida ai farmaci'),
+    langLbl: L10('言語', 'Language', '언어', 'Idioma', 'Langue', '语言', '語言', 'Idioma', 'Sprache', 'Lingua'),
+    viewSlices: L10('断層', 'Slices', '단층', 'Cortes', 'Coupes', '断层', '斷層', 'Cortes', 'Schnitte', 'Sezioni'),
+    view3d: L10('3D', '3D', '3D', '3D', '3D', '3D', '3D', '3D', '3D', '3D'),
+    systems: L10('系統', 'Systems', '계통', 'Sistemas', 'Systèmes', '系统', '系統', 'Sistemas', 'Systeme', 'Sistemi'),
+    fullscreen: L10('全画面', 'Fullscreen', '전체 화면', 'Pantalla completa', 'Plein écran', '全屏', '全螢幕', 'Tela cheia', 'Vollbild', 'Schermo intero'),
+    close: L10('閉じる', 'Close', '닫기', 'Cerrar', 'Fermer', '关闭', '關閉', 'Fechar', 'Schließen', 'Chiudi'),
+    reset: L10('視点をリセット', 'Reset view', '시점 초기화', 'Restablecer vista', 'Réinitialiser la vue', '重置视角', '重置視角', 'Redefinir vista', 'Ansicht zurücksetzen', 'Reimposta vista'),
+    dockBtn: L10('操作', 'Controls', '조작', 'Controles', 'Commandes', '操作', '操作', 'Controlos', 'Steuerung', 'Comandi'),
+    hint: L10('ドラッグで回転 ・ ピンチ／ホイールで拡大 ・ タップで選択 ・ ダブルタップで視点リセット', 'Drag to rotate · pinch or scroll to zoom · tap to select · double-tap resets the view', '드래그로 회전 · 핀치/휠로 확대 · 탭으로 선택 · 두 번 탭하면 시점 초기화', 'Arrastra para girar · pellizca o usa la rueda · toca para seleccionar · doble toque restablece', 'Glisser pour pivoter · pincer ou molette · toucher pour sélectionner · double toucher réinitialise', '拖动旋转 · 双指/滚轮缩放 · 点按选择 · 双击重置视角', '拖曳旋轉 · 雙指/滾輪縮放 · 點按選擇 · 雙擊重置視角', 'Arrastar para girar · pinça ou roda · tocar para selecionar · toque duplo redefine', 'Ziehen zum Drehen · Kneifen oder Mausrad · Tippen zum Auswählen · Doppeltippen setzt zurück', 'Trascina per ruotare · pizzica o usa la rotella · tocca per selezionare · doppio tocco reimposta'),
+    loading: L10('3Dデータを読み込み中…', 'Loading 3D data…', '3D 데이터를 불러오는 중…', 'Cargando datos 3D…', 'Chargement des données 3D…', '正在加载3D数据…', '正在載入3D資料…', 'Carregando dados 3D…', '3D-Daten werden geladen…', 'Caricamento dei dati 3D…'),
+    errLoad: L10('3Dデータの読み込みに失敗しました。通信環境を確認して、ページを再読み込みしてください。', 'Failed to load the 3D data. Please check your connection and reload the page.', '3D 데이터를 불러오지 못했습니다. 연결을 확인하고 페이지를 새로고침해 주세요.', 'No se pudieron cargar los datos 3D. Comprueba tu conexión y recarga la página.', 'Échec du chargement des données 3D. Vérifiez votre connexion et rechargez la page.', '3D数据加载失败。请检查网络连接并重新加载页面。', '3D資料載入失敗。請檢查網路連線並重新載入頁面。', 'Falha ao carregar os dados 3D. Verifique a sua ligação e recarregue a página.', 'Die 3D-Daten konnten nicht geladen werden. Bitte Verbindung prüfen und die Seite neu laden.', 'Impossibile caricare i dati 3D. Controlla la connessione e ricarica la pagina.'),
+    pickPrompt: L10('構造をタップすると名前を表示します。下の検索からも選べます。系統チップで表示を切り替え、分解スライダーで構造を広げられます。実CTチップを切ると、CTに重なるアトラス側の構造が戻ります。', 'Tap a structure to see its name, or search below. System chips toggle layers; the explode slider spreads structures apart. Turning the Real CT chip off brings back the atlas structures that overlap the CT ones.', '구조를 탭하면 이름이 표시됩니다. 아래 검색에서도 선택할 수 있습니다. 계통 칩으로 층을 켜고 끄고, 분해 슬라이더로 구조를 펼칠 수 있습니다. 실제 CT 칩을 끄면 CT와 겹치는 아틀라스 구조가 돌아옵니다.', 'Toca una estructura para ver su nombre, o busca abajo. Los chips de sistema activan capas y el control de explosión separa las estructuras. Al desactivar el chip de TC real vuelven las estructuras del atlas que se solapan con la TC.', 'Touchez une structure pour voir son nom, ou cherchez ci-dessous. Les puces de système activent les couches ; le curseur d’éclatement écarte les structures. Désactiver la puce Scanner réel fait revenir les structures de l’atlas qui chevauchent le scanner.', '点按结构可查看名称，也可在下方搜索。系统芯片切换图层，分解滑块把结构展开。关闭"真实CT"芯片后，与CT重叠的图谱结构会恢复显示。', '點按結構可查看名稱，也可在下方搜尋。系統芯片切換圖層，分解滑塊把結構展開。關閉「真實CT」芯片後，與CT重疊的圖譜結構會恢復顯示。', 'Toque numa estrutura para ver o nome, ou pesquise abaixo. Os chips de sistema ativam camadas e o controle de explosão afasta as estruturas. Desligar o chip TC real traz de volta as estruturas do atlas sobrepostas à TC.', 'Tippen Sie auf eine Struktur, um ihren Namen zu sehen, oder suchen Sie unten. Systemchips schalten Ebenen; der Explosionsregler spreizt Strukturen. Den Chip „Echtes CT“ auszuschalten bringt die Atlas-Strukturen zurück, die das CT überlagern.', 'Tocca una struttura per vederne il nome, o cerca qui sotto. I chip di sistema attivano gli strati e il cursore di esplosione allarga le strutture. Disattivando il chip TC reale tornano le strutture dell’atlante sovrapposte alla TC.'),
+    searchLbl: L10('構造を検索', 'Search structures', '구조 검색', 'Buscar estructuras', 'Rechercher une structure', '搜索结构', '搜尋結構', 'Pesquisar estruturas', 'Strukturen suchen', 'Cerca strutture'),
+    searchPh: L10('名前（日本語・英語）や ID で検索', 'Search by name (Japanese / English) or ID', '이름(일본어·영어)이나 ID로 검색', 'Buscar por nombre o ID', 'Rechercher par nom ou ID', '按名称（日语·英语）或 ID 搜索', '按名稱（日語·英語）或 ID 搜尋', 'Pesquisar por nome ou ID', 'Nach Name oder ID suchen', 'Cerca per nome o ID'),
+    noResults: L10('見つかりませんでした', 'No structures found', '찾을 수 없습니다', 'Sin resultados', 'Aucun résultat', '未找到', '未找到', 'Sem resultados', 'Keine Treffer', 'Nessun risultato'),
+    explode: L10('分解', 'Explode', '분해', 'Explotar', 'Éclater', '分解', '分解', 'Explodir', 'Explodieren', 'Esplodi'),
+    modeAll: L10('全体', 'All', '전체', 'Todo', 'Tout', '整体', '整體', 'Tudo', 'Gesamt', 'Tutto'),
+    modeRegion: L10('部位別', 'By region', '부위별', 'Por región', 'Par région', '按部位', '按部位', 'Por região', 'Nach Region', 'Per regione'),
+    modeSystem: L10('系統別', 'By system', '계통별', 'Por sistema', 'Par système', '按系统', '按系統', 'Por sistema', 'Nach System', 'Per sistema'),
+    onlySys: L10('選択中の系統だけ分解', 'Explode only the selected system', '선택한 계통만 분해', 'Explotar solo el sistema seleccionado', 'Éclater uniquement le système sélectionné', '只分解所选系统', '只分解所選系統', 'Explodir só o sistema selecionado', 'Nur das gewählte System explodieren', 'Esplodi solo il sistema selezionato'),
+    opacity: L10('透明度', 'Opacity', '투명도', 'Opacidad', 'Opacité', '透明度', '透明度', 'Opacidade', 'Deckkraft', 'Opacità'),
+    ctChip: L10('実CT', 'Real CT', '실제 CT', 'TC real', 'Scanner réel', '真实CT', '真實CT', 'TC real', 'Echtes CT', 'TC reale'),
+    solo: L10('これだけ表示', 'Show only this', '이것만 보기', 'Mostrar solo esto', 'Afficher uniquement ceci', '仅显示此项', '僅顯示此項', 'Mostrar só isto', 'Nur dieses anzeigen', 'Mostra solo questo'),
+    ghost: L10('周りを薄く', 'Fade the rest', '주변을 옅게', 'Atenuar el resto', 'Rendre le reste translucide', '其余变淡', '其餘變淡', 'Esbater o resto', 'Den Rest ausblenden', 'Rendi il resto tenue'),
+    clearSel: L10('選択を解除', 'Clear selection', '선택 해제', 'Quitar selección', 'Effacer la sélection', '取消选择', '取消選擇', 'Limpar seleção', 'Auswahl aufheben', 'Annulla selezione'),
+    more: L10('詳しく見る', 'More details', '자세히 보기', 'Más detalles', 'Plus de détails', '详细', '詳細', 'Mais detalhes', 'Mehr Details', 'Più dettagli'),
+    less: L10('たたむ', 'Show less', '접기', 'Mostrar menos', 'Réduire', '收起', '收起', 'Mostrar menos', 'Weniger anzeigen', 'Mostra meno'),
+    secMech: L10('はたらきの仕組み', 'How it works', '작동 원리', 'Cómo funciona', 'Comment ça fonctionne', '工作原理', '工作原理', 'Como funciona', 'So funktioniert es', 'Come funziona'),
+    secSlice: L10('断層での見え方', 'In the slice atlas', '단층에서의 모습', 'En el atlas de cortes', 'Dans l’atlas des coupes', '在断层图谱中', '在斷層圖譜中', 'No atlas de cortes', 'Im Schnittatlas', 'Nell’atlante delle sezioni'),
+    secAround: L10('周りの部位', 'Neighbouring structures', '주변 부위', 'Estructuras vecinas', 'Structures voisines', '周围部位', '周圍部位', 'Estruturas vizinhas', 'Benachbarte Strukturen', 'Strutture vicine'),
+    secView: L10('視点', 'Perspective', '시점', 'Perspectiva', 'Perspective', '视角', '視角', 'Perspetiva', 'Perspektive', 'Prospettiva'),
+    secCond: L10('関連する不調', 'Related conditions', '관련 증상', 'Problemas relacionados', 'Troubles associés', '相关不适', '相關不適', 'Problemas relacionados', 'Verwandte Beschwerden', 'Disturbi correlati'),
+    secDef: L10('定義（Z-Anatomy・英語）', 'Definition (Z-Anatomy)', '정의 (Z-Anatomy)', 'Definición (Z-Anatomy)', 'Définition (Z-Anatomy)', '定义（Z-Anatomy）', '定義（Z-Anatomy）', 'Definição (Z-Anatomy)', 'Definition (Z-Anatomy)', 'Definizione (Z-Anatomy)'),
+    lblSize: L10('大きさ', 'Size', '크기', 'Tamaño', 'Taille', '大小', '大小', 'Tamanho', 'Größe', 'Dimensione'),
+    lblWeight: L10('重さ', 'Weight', '무게', 'Peso', 'Poids', '重量', '重量', 'Peso', 'Gewicht', 'Peso'),
+    lblPlace: L10('場所', 'Location', '위치', 'Ubicación', 'Emplacement', '位置', '位置', 'Localização', 'Lage', 'Posizione'),
+    viewCounter: L10('対応する構造を見る', 'View the counterpart', '대응 구조 보기', 'Ver la contrapartida', 'Voir l’équivalent', '查看对应结构', '查看對應結構', 'Ver a contrapartida', 'Gegenstück ansehen', 'Vedi la controparte'),
+    viewSlicesBtn: L10('断層で見る', 'View in slices', '단층으로 보기', 'Ver en cortes', 'Voir en coupes', '在断层中查看', '在斷層中查看', 'Ver em cortes', 'In Schnitten ansehen', 'Vedi nelle sezioni'),
+    descSys: L10('{s}に属する構造です。', 'A structure of the {s}.', '{s}에 속하는 구조입니다.', 'Una estructura del {s}.', 'Une structure du {s}.', '属于{s}的结构。', '屬於{s}的結構。', 'Uma estrutura do {s}.', 'Eine Struktur des {s}.', 'Una struttura del {s}.'),
+    partOf: L10('{p}の一部です。', 'Part of the {p}.', '{p}의 일부입니다.', 'Forma parte de: {p}.', 'Fait partie de : {p}.', '是{p}的一部分。', '是{p}的一部分。', 'Faz parte de: {p}.', 'Teil von: {p}.', 'Fa parte di: {p}.'),
+    placeLayers: L10('断層の層 {a}〜{b}', 'Slice layers {a}–{b}', '단층 {a}~{b}층', 'Capas {a}–{b}', 'Couches {a} à {b}', '断层第{a}～{b}层', '斷層第{a}～{b}層', 'Camadas {a}–{b}', 'Schnitte {a}–{b}', 'Strati {a}–{b}'),
+    sliceLineAtlas: L10('実CTの断層アトラスでは、頭頂から深さ {d1}〜{d2} cm（層 {a}〜{b}／全28層）に現れます。', 'In the real-CT slice atlas it appears at a depth of {d1}–{d2} cm from the top of the head (layers {a}–{b} of 28).', '실제 CT 단층 아틀라스에서는 정수리에서 깊이 {d1}~{d2}cm({a}~{b}층/총 28층)에 나타납니다.', 'En el atlas de cortes de la TC real aparece a una profundidad de {d1}–{d2} cm desde la parte superior de la cabeza (capas {a}–{b} de 28).', 'Dans l’atlas des coupes du scanner réel, il apparaît à une profondeur de {d1} à {d2} cm depuis le sommet de la tête (couches {a} à {b} sur 28).', '在真实CT断层图谱中，它出现在距头顶深度{d1}～{d2}厘米处（第{a}～{b}层／共28层）。', '在真實CT斷層圖譜中，它出現在距頭頂深度{d1}～{d2}厘米處（第{a}～{b}層／共28層）。', 'No atlas de cortes da TC real aparece a uma profundidade de {d1}–{d2} cm do topo da cabeça (camadas {a}–{b} de 28).', 'Im Schnittatlas des echten CT erscheint es in einer Tiefe von {d1}–{d2} cm ab dem Scheitel (Schichten {a}–{b} von 28).', 'Nell’atlante delle sezioni della TC reale compare a una profondità di {d1}–{d2} cm dalla sommità della testa (strati {a}–{b} su 28).'),
+    srcPre: L10('出典：', 'Source: ', '출처: ', 'Fuente: ', 'Source : ', '来源：', '來源：', 'Fonte: ', 'Quelle: ', 'Fonte: '),
+    countLine: L10('選択できる構造 {n} 件', '{n} selectable structures', '선택 가능한 구조 {n}개', '{n} estructuras seleccionables', '{n} structures sélectionnables', '可选择的结构 {n} 个', '可選擇的結構 {n} 個', '{n} estruturas selecionáveis', '{n} auswählbare Strukturen', '{n} strutture selezionabili'),
+    rangeNote: L10(
+      '収録範囲：全身（成人男性の参照体）。全身アトラスと実CTは別の人の体から作られているため、実CTの構造は解剖学的なランドマークで全身アトラスへ位置合わせして同居させています（臓器の位置のずれは数cm以内）。実CTがONのとき、CTと重なるアトラス側の構造はCT側を優先して隠れます（実CTチップを切ると戻ります）。Z-Anatomyの構造名は英語（Terminologia Anatomica）です。近づくと高精細モデル（hi）に、離れると軽量モデル（lo）に自動で切り替わります。',
+      'Coverage: the whole body (adult male reference bodies). The atlas and the real CT come from different people, so the CT structures are registered into the atlas body by anatomical landmarks (organ positions agree within a few centimetres). While Real CT is on, atlas structures that overlap the CT ones are hidden in favour of the CT (turn the Real CT chip off to bring them back). Z-Anatomy names are in English (Terminologia Anatomica). The viewer switches automatically between a high-detail (hi) model up close and a light (lo) model from afar.',
+      '수록 범위: 전신(성인 남성 참조체). 아틀라스와 실제 CT는 서로 다른 사람의 몸에서 만들어졌으므로, CT 구조는 해부학적 랜드마크로 아틀라스 몸에 위치 맞춤했습니다(장기 위치 차이는 수 cm 이내). 실제 CT가 켜져 있으면 CT와 겹치는 아틀라스 구조는 CT를 우선해 숨겨집니다. Z-Anatomy 구조명은 영어입니다.',
+      'Cobertura: todo el cuerpo (cuerpos de referencia masculinos adultos). El atlas y la TC real proceden de personas distintas, por lo que las estructuras de la TC se registraron en el cuerpo del atlas por puntos anatómicos (posición de órganos con diferencia de pocos centímetros). Con la TC real activada, las estructuras del atlas que se solapan se ocultan a favor de la TC. Los nombres de Z-Anatomy están en inglés.',
+      'Couverture : le corps entier (corps de référence masculins adultes). L’atlas et le scanner réel proviennent de personnes différentes : les structures du scanner sont recalées dans le corps de l’atlas par repères anatomiques (position des organes à quelques centimètres près). Scanner réel activé, les structures de l’atlas qui le chevauchent sont masquées à son profit. Les noms Z-Anatomy sont en anglais.',
+      '收录范围：全身（成年男性参照体）。图谱与真实CT来自不同的人，因此CT结构以解剖学标志配准到图谱身体中（器官位置误差在数厘米以内）。真实CT开启时，与CT重叠的图谱结构会被隐藏（关闭真实CT芯片即可恢复）。Z-Anatomy结构名为英文。',
+      '收錄範圍：全身（成年男性參照體）。圖譜與真實CT來自不同的人，因此CT結構以解剖學標誌配準到圖譜身體中（器官位置誤差在數厘米以內）。真實CT開啟時，與CT重疊的圖譜結構會被隱藏（關閉真實CT芯片即可恢復）。Z-Anatomy結構名為英文。',
+      'Cobertura: todo o corpo (corpos de referência masculinos adultos). O atlas e a TC real vêm de pessoas diferentes, por isso as estruturas da TC foram registadas no corpo do atlas por marcos anatómicos (posição dos órgãos com poucos centímetros de diferença). Com a TC real ligada, as estruturas do atlas sobrepostas ficam ocultas a favor da TC. Os nomes da Z-Anatomy estão em inglês.',
+      'Abdeckung: der ganze Körper (erwachsene männliche Referenzkörper). Atlas und echtes CT stammen von verschiedenen Personen; die CT-Strukturen wurden daher über anatomische Landmarken in den Atlas-Körper registriert (Organpositionen auf wenige Zentimeter genau). Bei eingeschaltetem echtem CT werden überlappende Atlas-Strukturen zugunsten des CT ausgeblendet. Z-Anatomy-Namen sind auf Englisch.',
+      'Copertura: tutto il corpo (corpi di riferimento maschili adulti). Atlante e TC reale provengono da persone diverse, quindi le strutture della TC sono registrate nel corpo dell’atlante tramite punti di riferimento anatomici (posizione degli organi entro pochi centimetri). Con la TC reale attiva, le strutture dell’atlante sovrapposte sono nascoste a favore della TC. I nomi Z-Anatomy sono in inglese.'),
+    srcNames: { bp3d: 'BodyParts3D 4.0 (DBCLS)', zanatomy: 'Z-Anatomy', totalseg: 'TotalSegmentator (real CT)' }
+  };
+
+  function storedLang() {
+    var v = null;
+    try { v = localStorage.getItem('studio-lang'); } catch (e) {}
+    return LANGS.indexOf(v) >= 0 ? v : 'ja';
+  }
+  var LANG = storedLang();
+  function pick(o) { if (!o) return ''; return o[LANG] || o.en || o.ja || ''; }
+  function structName(e) {
+    if (!e) return '';
+    if (e.names) return pick(e.names);
+    if (LANG === 'ja') return e.ja || e.en || '';
+    return e.en || e.ja || '';
+  }
+  function structSubName(e) {
+    if (!e) return '';
+    var main = structName(e);
+    var other = e.names ? (LANG === 'ja' ? e.names.en : e.names.ja) : (LANG === 'ja' ? e.en : e.ja);
+    return (other && other !== main) ? other : '';
+  }
+  function parentName(e) {
+    if (!e || !e.parent) return '';
+    if (LANG === 'ja') return e.parentJa || e.parent || '';
+    return e.parent || '';
+  }
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function b64ToBytes(b64) {
+    var bin = atob(b64), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function octDecode(x, z) {
+    var y = 1 - Math.abs(x) - Math.abs(z);
+    if (y < 0) {
+      var ox = x;
+      x = (1 - Math.abs(z)) * (ox < 0 ? -1 : 1);
+      z = (1 - Math.abs(ox)) * (z < 0 ? -1 : 1);
+    }
+    var l = Math.sqrt(x * x + y * y + z * z) || 1;
+    return [x / l, y / l, z / l];
+  }
+  function hexRgb(hex) {
+    var n = parseInt(hex.slice(1), 16);
+    return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
+  }
+  function structColor(base, sid) {
+    var c = base;
+    var h = (sid * 2654435761) % 997;
+    var f = 0.88 + (h % 25) / 100;
+    var warm = ((h >> 4) % 9 - 4) * 0.012;
+    return [
+      Math.min(1, Math.max(0, c[0] * f + warm)),
+      Math.min(1, Math.max(0, c[1] * f)),
+      Math.min(1, Math.max(0, c[2] * f - warm))
+    ];
+  }
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var sc = document.createElement('script');
+      sc.src = src; sc.onload = resolve; sc.onerror = reject;
+      document.head.appendChild(sc);
+    });
+  }
+  function makeEnvTexture() {
+    var c = document.createElement('canvas'); c.width = 1024; c.height = 512;
+    var x = c.getContext('2d');
+    var g = x.createLinearGradient(0, 0, 0, 512);
+    g.addColorStop(0, '#2c383e'); g.addColorStop(0.45, '#11181c');
+    g.addColorStop(0.62, '#0a0e10'); g.addColorStop(1, '#04060a');
+    x.fillStyle = g; x.fillRect(0, 0, 1024, 512);
+    try { x.filter = 'blur(14px)'; } catch (e) {}
+    x.fillStyle = 'rgba(255,243,222,0.98)';
+    x.fillRect(120, 40, 330, 150);
+    x.fillStyle = 'rgba(255,243,222,0.35)';
+    x.fillRect(96, 22, 380, 186);
+    x.fillStyle = 'rgba(196,216,255,0.85)';
+    x.fillRect(790, 60, 64, 260);
+    x.fillStyle = 'rgba(196,216,255,0.30)';
+    x.fillRect(778, 44, 88, 292);
+    x.fillStyle = 'rgba(230,236,238,0.35)';
+    x.fillRect(430, 300, 220, 60);
+    x.fillStyle = 'rgba(120,100,84,0.25)';
+    x.fillRect(0, 430, 1024, 82);
+    try { x.filter = 'none'; } catch (e) {}
+    var tex = new THREE.Texture(c);
+    tex.mapping = THREE.EquirectangularReflectionMapping;
+    tex.needsUpdate = true;
+    return tex;
+  }
+
+  var ASSET = 'body3d-assets/';
+  var SYS_ROUGH = { skin: 0.55, bone: 0.5, muscle: 0.42, organ: 0.38, vessel: 0.35, nerve: 0.45, lymph: 0.4, joint: 0.5 };
+  var SYS_CC = { skin: 0.25, bone: 0.15, muscle: 0.5, organ: 0.55, vessel: 0.5, nerve: 0.3, lymph: 0.4, joint: 0.2 };
+
+  function boot() {
+    var app = document.getElementById('app');
+    if (!window.THREE) {
+      app.innerHTML = '<p class="b3-err">' + pick(UI.errLoad) + '</p>';
+      return;
+    }
+
+    /* ---------- DOM ---------- */
+    app.innerHTML =
+      '<div class="b3-switch" role="navigation">' +
+      '<a href="atlas.html">' + pick(UI.viewSlices) + '</a>' +
+      '<a href="body3d.html" class="on" aria-current="page">' + pick(UI.view3d) + '</a></div>' +
+      '<div id="b3stage" class="b3-stage">' +
+      '<div id="b3load" class="b3-load">' + pick(UI.loading) + '</div>' +
+      '<div class="b3-tools">' +
+      '<button type="button" id="b3dockbtn" class="b3-tool b3-fsonly">' + pick(UI.dockBtn) + '</button>' +
+      '<button type="button" id="b3reset" class="b3-tool">' + pick(UI.reset) + '</button>' +
+      '<button type="button" id="b3fs" class="b3-tool">' + pick(UI.fullscreen) + '</button>' +
+      '<button type="button" id="b3fsclose" class="b3-tool b3-fsonly">' + pick(UI.close) + '</button>' +
+      '</div>' +
+      '<div id="b3hint" class="b3-hint">' + pick(UI.hint) + '</div>' +
+      '</div>' +
+      '<div id="b3dock">' +
+      '<div class="b3-sysrow"><span class="b3-syslbl" id="b3syslbl">' + pick(UI.systems) + '</span><span id="b3chips"></span>' +
+      '<span class="b3-count" id="b3count"></span></div>' +
+      '<div class="b3-ctlrow">' +
+      '<label class="b3-ctl"><span>' + pick(UI.explode) + '</span>' +
+      '<input type="range" id="b3explode" min="0" max="100" value="0"></label>' +
+      '<span class="b3-modes" id="b3modes" role="group">' +
+      '<button type="button" class="b3-mode on" data-m="all">' + pick(UI.modeAll) + '</button>' +
+      '<button type="button" class="b3-mode" data-m="region">' + pick(UI.modeRegion) + '</button>' +
+      '<button type="button" class="b3-mode" data-m="system">' + pick(UI.modeSystem) + '</button>' +
+      '</span>' +
+      '<button type="button" class="b3-chip b3-onlysys" id="b3onlysys" aria-pressed="false">' + pick(UI.onlySys) + '</button>' +
+      '<label class="b3-ctl"><span id="b3opalbl">' + pick(UI.opacity) + '</span>' +
+      '<input type="range" id="b3opa" min="5" max="100" value="100"></label>' +
+      '</div>' +
+      '</div>' +
+      '<div id="b3picked" class="b3-picked"></div>' +
+      '<div id="b3searchwrap">' +
+      '<div class="b3-selrow"><label class="b3-sellbl" for="b3q">' + pick(UI.searchLbl) + '</label>' +
+      '<input id="b3q" class="b3-sel" type="search" placeholder="' + pick(UI.searchPh) + '" autocomplete="off"></div>' +
+      '<div id="b3results" class="b3-results"></div>' +
+      '</div>';
+    var stageEl = document.getElementById('b3stage');
+    var loadEl = document.getElementById('b3load');
+    var dockEl = document.getElementById('b3dock');
+    var chipsEl = document.getElementById('b3chips');
+    var countEl = document.getElementById('b3count');
+    var pickedEl = document.getElementById('b3picked');
+    var searchWrap = document.getElementById('b3searchwrap');
+    var qEl = document.getElementById('b3q');
+    var resEl = document.getElementById('b3results');
+    var explodeEl = document.getElementById('b3explode');
+    var opaEl = document.getElementById('b3opa');
+    var opaLbl = document.getElementById('b3opalbl');
+    var onlySysEl = document.getElementById('b3onlysys');
+
+    /* ---------- three setup ---------- */
+    var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    stageEl.insertBefore(renderer.domElement, stageEl.firstChild);
+    var canvas = renderer.domElement;
+    canvas.className = 'b3-canvas';
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(38, 1, 2, 12000);
+    var envTex = makeEnvTexture();
+    scene.add(new THREE.HemisphereLight(0xdfeaf2, 0x1a1210, 0.55));
+    var key = new THREE.DirectionalLight(0xfff1da, 0.95);
+    key.position.set(-600, 900, 1100); scene.add(key);
+    var rim = new THREE.DirectionalLight(0xa9c6ff, 0.5);
+    rim.position.set(700, 300, -1000); scene.add(rim);
+    var fill = new THREE.DirectionalLight(0xffffff, 0.22);
+    fill.position.set(150, -600, 600); scene.add(fill);
+
+    /* shared explode uniforms. EXPLODE_MAX scales the baked per-structure
+       offsets (aOff/aOffB are full-strength at slider=1 in the pack data);
+       2.0 doubles the maximum spread (owner request 2026-12-26). */
+    var EXPLODE_MAX = 2.0;
+    var U = {
+      uExplode: { value: 0 },
+      uMixA: { value: 1 },
+      uMixB: { value: 1 }
+    };
+    var idMat = new THREE.ShaderMaterial({
+      uniforms: { uExplode: U.uExplode, uMixA: U.uMixA, uMixB: U.uMixB },
+      vertexShader: [
+        'attribute float aSidPick;',
+        'attribute vec3 aOff;',
+        'attribute vec3 aOffB;',
+        'uniform float uExplode;',
+        'uniform float uMixA;',
+        'uniform float uMixB;',
+        'varying float vSid;',
+        'void main() {',
+        '  vSid = aSidPick;',
+        '  vec3 p = position + (aOff * uMixA + aOffB * uMixB) * uExplode;',
+        '  gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0);',
+        '}'
+      ].join('\n'),
+      fragmentShader: [
+        'varying float vSid;',
+        'void main() {',
+        '  float id = vSid + 1.0;',
+        '  float r = mod(id, 256.0);',
+        '  float g = mod(floor(id / 256.0), 256.0);',
+        '  float b = floor(id / 65536.0);',
+        '  gl_FragColor = vec4(r / 255.0, g / 255.0, b / 255.0, 1.0);',
+        '}'
+      ].join('\n'),
+      side: THREE.DoubleSide
+    });
+    var pickRT = null, pickBuf = new Uint8Array(4);
+
+    /* ---------- state ---------- */
+    var meta = null, sysById = {}, sysStructs = {};
+    var meshes = {};        // sys -> { lo: [Mesh], hi: [Mesh]|null, cur, loadingHi }
+    var sysVisible = {}, sysOpacity = {};
+    var bySid = [];
+    var selected = null, soloKey = null, ghost = false;
+    var ctOn = true;
+    var explode = 0, explodeMode = 'all', onlySys = false;
+    var framedExtent = 0;
+    var bodyBB = null, home = null, cam = null;
+    var defsLoaded = false, defsLoading = false;
+
+    function sysRough(s) { return SYS_ROUGH[s] || 0.45; }
+    function sysCc(s) { return SYS_CC[s] || 0.4; }
+    function baseColorOf(e) {
+      if (e.src === 'totalseg' && e.color) return hexRgb(e.color);
+      return hexRgb(sysById[e.sys].color);
+    }
+    function isSuppressed(uid) {
+      var e = meta.structures[uid];
+      return !!(e && e.sup && ctOn && uid !== selected && uid !== soloKey);
+    }
+    function isCtHidden(uid) {
+      var e = meta.structures[uid];
+      return !!(e && e.src === 'totalseg' && !ctOn);
+    }
+
+    /* ---------- geometry ---------- */
+    function buildGeometry(sysid, packed) {
+      var pb = b64ToBytes(packed.p);
+      var pq = new Uint16Array(pb.buffer, pb.byteOffset, pb.byteLength / 2);
+      var pos = new Float32Array(packed.nv * 3);
+      var o = packed.o, s = packed.s;
+      for (var i = 0; i < packed.nv; i++) {
+        pos[i * 3] = o[0] + pq[i * 3] * s;
+        pos[i * 3 + 1] = o[1] + pq[i * 3 + 1] * s;
+        pos[i * 3 + 2] = o[2] + pq[i * 3 + 2] * s;
+      }
+      var nb = b64ToBytes(packed.n);
+      var nrm = new Float32Array(packed.nv * 3);
+      for (var j = 0; j < packed.nv; j++) {
+        var d = octDecode(nb[j * 2] / 127 - 1, nb[j * 2 + 1] / 127 - 1);
+        nrm[j * 3] = d[0]; nrm[j * 3 + 1] = d[1]; nrm[j * 3 + 2] = d[2];
+      }
+      var sb = b64ToBytes(packed.sid);
+      var sidU = new Uint16Array(sb.buffer, sb.byteOffset, sb.byteLength / 2);
+      var sidF = new Float32Array(packed.nv);
+      for (var k = 0; k < packed.nv; k++) sidF[k] = sidU[k];
+      function offArr(b64) {
+        var ob = b64ToBytes(b64);
+        var oi = new Int8Array(ob.buffer, ob.byteOffset, ob.byteLength);
+        var out = new Float32Array(packed.nv * 3);
+        for (var m = 0; m < packed.nv * 3; m++) out[m] = oi[m] * 4.0;
+        return out;
+      }
+      var ib = b64ToBytes(packed.i);
+      var idx = packed.i32
+        ? new Uint32Array(ib.buffer, ib.byteOffset, ib.byteLength / 4)
+        : new Uint16Array(ib.buffer, ib.byteOffset, ib.byteLength / 2);
+      var col = new Float32Array(packed.nv * 4);
+      var g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+      g.setAttribute('normal', new THREE.BufferAttribute(nrm, 3));
+      g.setAttribute('color', new THREE.BufferAttribute(col, 4));
+      g.setAttribute('aSid', new THREE.BufferAttribute(sidF, 1));
+      g.setAttribute('aSidPick', new THREE.BufferAttribute(new Float32Array(sidF), 1));
+      g.setAttribute('aOff', new THREE.BufferAttribute(offArr(packed.off), 3));
+      g.setAttribute('aOffB', new THREE.BufferAttribute(offArr(packed.offB), 3));
+      g.setIndex(new THREE.BufferAttribute(idx, 1));
+      g.userData.baseColors = new Float32Array(packed.nv * 4);
+      g.userData.sidBase = sidF;
+      return g;
+    }
+    function paintBaseColors(sysid, lod, chunkIdx, geo) {
+      var base = geo.userData.baseColors;
+      (sysStructs[sysid] || []).forEach(function (uid) {
+        var e = meta.structures[uid];
+        var r = e.r && e.r[lod];
+        if (!r || r[0] !== chunkIdx) return;
+        var c = structColor(baseColorOf(e), e.sid);
+        for (var v = r[1]; v < r[1] + r[2]; v++) {
+          base[v * 4] = c[0]; base[v * 4 + 1] = c[1]; base[v * 4 + 2] = c[2]; base[v * 4 + 3] = 1;
+        }
+      });
+    }
+    function materialFor(sysid) {
+      var mat = new THREE.MeshPhysicalMaterial({
+        vertexColors: true, roughness: sysRough(sysid), metalness: 0.0,
+        clearcoat: sysCc(sysid), clearcoatRoughness: 0.38,
+        envMap: envTex, envMapIntensity: 0.6,
+        side: sysid === 'skin' ? THREE.DoubleSide : THREE.FrontSide
+      });
+      mat.userData.uGate = { value: 1 };
+      mat.onBeforeCompile = function (sh) {
+        sh.uniforms.uExplode = U.uExplode;
+        sh.uniforms.uMixA = U.uMixA;
+        sh.uniforms.uMixB = U.uMixB;
+        sh.uniforms.uGate = mat.userData.uGate;
+        sh.vertexShader = 'attribute vec3 aOff;\nattribute vec3 aOffB;\nuniform float uExplode;\nuniform float uMixA;\nuniform float uMixB;\nuniform float uGate;\n' +
+          sh.vertexShader.replace('#include <begin_vertex>',
+            '#include <begin_vertex>\ntransformed += (aOff * uMixA + aOffB * uMixB) * (uExplode * uGate);');
+        mat.userData.shader = sh;
+      };
+      return mat;
+    }
+    function addChunkMesh(sysid, lod, chunkIdx, packed) {
+      var geo = buildGeometry(sysid, packed);
+      paintBaseColors(sysid, lod, chunkIdx, geo);
+      var mesh = new THREE.Mesh(geo, materialFor(sysid));
+      mesh.userData.sys = sysid;
+      if (sysid === 'skin') mesh.renderOrder = 10;
+      scene.add(mesh);
+      meshes[sysid][lod].push(mesh);
+      paintSystem(sysid);
+      return mesh;
+    }
+    function loadLod(sysid, lod, done) {
+      var nparts = (meta.parts[sysid] && meta.parts[sysid][lod]) || 0;
+      if (!nparts) { if (done) done(false); return; }
+      var chain = Promise.resolve();
+      var ok = true;
+      for (var pi = 0; pi < nparts; pi++) {
+        (function (p) {
+          chain = chain.then(function () {
+            return loadScript(ASSET + 'body3d-uni-data-' + sysid + '-' + lod + '-p' + p + '.js')
+              .then(function () {
+                var data = window.BODY3D_UNI_GEO && window.BODY3D_UNI_GEO[sysid + '|' + lod];
+                if (data) addChunkMesh(sysid, lod, p, data);
+                else ok = false;
+              });
+          });
+        })(pi);
+      }
+      chain.then(function () { if (done) done(ok); })
+        .catch(function () { if (done) done(false); });
+    }
+
+    /* ---------- painting (colour + pick ids) ---------- */
+    function paintSystem(sysid) {
+      var st = meshes[sysid];
+      if (!st || !st[st.cur] || !st[st.cur].length) return;
+      var lod = st.cur;
+      var anyAlpha = sysOpacity[sysid] < 1 || !!soloKey || ghost || !ctOn;
+      st[lod].forEach(function (mesh) {
+        var geo = mesh.geometry;
+        var col = geo.getAttribute('color');
+        var pk = geo.getAttribute('aSidPick');
+        col.array.set(geo.userData.baseColors);
+        pk.array.set(geo.userData.sidBase);
+        mesh.material.transparent = anyAlpha;
+        mesh.material.depthWrite = !anyAlpha;
+        mesh.material.needsUpdate = true;
+      });
+      (sysStructs[sysid] || []).forEach(function (uid) {
+        var e = meta.structures[uid];
+        var r = e.r && e.r[lod];
+        if (!r) return;
+        var mesh = st[lod][r[0]];
+        if (!mesh) return;
+        var col = mesh.geometry.getAttribute('color');
+        var pk = mesh.geometry.getAttribute('aSidPick');
+        var a0 = sysOpacity[sysid];
+        var hide = false, fade = false;
+        if (isCtHidden(uid) || isSuppressed(uid)) hide = true;
+        else if (soloKey && uid !== soloKey) hide = true;
+        else if (ghost && selected && uid !== selected) fade = true;
+        var v;
+        if (hide) {
+          for (v = r[1]; v < r[1] + r[2]; v++) {
+            col.array[v * 4 + 3] = 0;
+            pk.array[v] = -1;
+          }
+        } else if (fade) {
+          var bc = structColor(baseColorOf(e), e.sid);
+          for (v = r[1]; v < r[1] + r[2]; v++) {
+            col.array[v * 4] = bc[0] * 0.16;
+            col.array[v * 4 + 1] = bc[1] * 0.16;
+            col.array[v * 4 + 2] = bc[2] * 0.16;
+            col.array[v * 4 + 3] = Math.min(a0, 0.35);
+          }
+        } else if (uid === selected) {
+          var hc = structColor(baseColorOf(e), e.sid);
+          for (v = r[1]; v < r[1] + r[2]; v++) {
+            col.array[v * 4] = Math.min(1, hc[0] * 0.45 + 1.0 * 0.55 + 0.25);
+            col.array[v * 4 + 1] = Math.min(1, hc[1] * 0.45 + 0.82 * 0.55 + 0.18);
+            col.array[v * 4 + 2] = Math.min(1, hc[2] * 0.45 + 0.25 * 0.55 + 0.05);
+            col.array[v * 4 + 3] = 1;
+          }
+        } else if (a0 < 1) {
+          for (v = r[1]; v < r[1] + r[2]; v++) col.array[v * 4 + 3] = a0;
+        }
+        col.needsUpdate = true;
+        pk.needsUpdate = true;
+      });
+      st[lod].forEach(function (mesh) { mesh.visible = sysVisible[sysid]; });
+      updateGate(sysid);
+    }
+    function paintAll() {
+      Object.keys(meshes).forEach(paintSystem);
+      requestRender();
+    }
+    function updateGate(sysid) {
+      var st = meshes[sysid];
+      if (!st) return;
+      var gate = 1;
+      if (onlySys) {
+        var selSys = selected && meta.structures[selected] ? meta.structures[selected].sys : null;
+        gate = (!selSys || selSys === sysid) ? 1 : 0;
+      }
+      [st.lo, st.hi].forEach(function (list) {
+        if (!list) return;
+        list.forEach(function (m) { m.material.userData.uGate.value = gate; });
+      });
+    }
+    function applyExplodeMix() {
+      if (explodeMode === 'all') { U.uMixA.value = 1; U.uMixB.value = 1; }
+      else if (explodeMode === 'region') { U.uMixA.value = 0.3; U.uMixB.value = 1; }
+      else { U.uMixA.value = 1; U.uMixB.value = 0.25; }
+      Object.keys(meshes).forEach(updateGate);
+    }
+
+    /* ---------- LOD ---------- */
+    var lodTimer = 0;
+    function maybeLod() {
+      if (!cam || !meta) return;
+      var now = performance.now();
+      if (now - lodTimer < 350) return;
+      lodTimer = now;
+      var wantHi = cam.radius < 780;
+      var wantLo = cam.radius > 1080;
+      Object.keys(meshes).forEach(function (sysid) {
+        var st = meshes[sysid];
+        if (!sysVisible[sysid] && sysid !== 'skin') return;
+        if (wantHi && st.cur === 'lo' && !st.loadingHi) {
+          if (st.hi) { swapLod(sysid, 'hi'); return; }
+          st.loadingHi = true;
+          st.hi = [];
+          loadLod(sysid, 'hi', function (ok) {
+            st.loadingHi = false;
+            if (ok && st.hi && st.hi.length) {
+              st.hi.forEach(function (m) { m.visible = false; });
+              if (cam.radius < 900) swapLod(sysid, 'hi');
+            } else {
+              st.hi = null;
+            }
+          });
+        } else if (wantLo && st.cur === 'hi') {
+          swapLod(sysid, 'lo');
+        }
+      });
+    }
+    function swapLod(sysid, lod) {
+      var st = meshes[sysid];
+      if (!st || st.cur === lod || !st[lod]) return;
+      var old = st.cur;
+      st[old].forEach(function (m) { scene.remove(m); });
+      if (old === 'hi') {
+        st.hi.forEach(function (m) { m.geometry.dispose(); m.material.dispose(); });
+        st.hi = null;
+      }
+      st.cur = lod;
+      st[lod].forEach(function (m) {
+        if (!m.parent) scene.add(m);
+        m.visible = sysVisible[sysid];
+      });
+      paintSystem(sysid);
+      requestRender();
+    }
+
+    /* ---------- camera ---------- */
+    var camAnim = null;
+    function minRadius() {
+      if (framedExtent > 0) return Math.max(46, Math.min(430, framedExtent * 0.55));
+      return 430;
+    }
+    function clampRadius(r) {
+      /* max zoom-out raised 4200 -> 5200 (2026-12-26) so the fully
+         exploded body (EXPLODE_MAX 2.0) still fits in frame. */
+      return Math.max(minRadius(), Math.min(5200, r));
+    }
+    function applyCam() {
+      if (!cam) return;
+      cam.radius = clampRadius(cam.radius);
+      var sp = Math.sin(cam.phi), x = cam.radius * sp * Math.sin(cam.theta);
+      var y = cam.radius * Math.cos(cam.phi), z = cam.radius * sp * Math.cos(cam.theta);
+      camera.position.set(cam.target.x + x, cam.target.y + y, cam.target.z + z);
+      camera.lookAt(cam.target);
+      var near = Math.max(2, Math.min(80, cam.radius * 0.03));
+      if (Math.abs(near - camera.near) > 2) {
+        camera.near = near;
+        camera.updateProjectionMatrix();
+      }
+    }
+    function resize() {
+      var w = stageEl.clientWidth, h = stageEl.clientHeight;
+      if (!w || !h) return;
+      renderer.setSize(w, h);
+      camera.aspect = w / h; camera.updateProjectionMatrix();
+      requestRender();
+    }
+    function animateCam(target, radius, theta, phi) {
+      lastInteract = performance.now();
+      camAnim = {
+        t0: performance.now(), dur: 620,
+        from: { target: cam.target.clone(), radius: cam.radius, theta: cam.theta, phi: cam.phi },
+        to: { target: target, radius: clampRadius(radius), theta: theta, phi: phi }
+      };
+      startLoop();
+    }
+    function frameStructure(uid) {
+      var e = meta.structures[uid];
+      var c = e.c, bb = e.bb;
+      var extent = Math.max(bb[1][0] - bb[0][0], bb[1][1] - bb[0][1], bb[1][2] - bb[0][2], 12);
+      framedExtent = extent;
+      animateCam(new THREE.Vector3(c[0], c[1], c[2]),
+        Math.max(extent * 2.6, 60), cam.theta, cam.phi);
+    }
+
+    /* ---------- selection & panel ---------- */
+    var PANEL = window.BODY3D_PANEL || { deep: {}, ct: {}, atlas: {}, slice: {} };
+    var panelOpen = false;
+    function conceptOf(uid) {
+      if (!uid) return null;
+      if (uid.indexOf('ct:') === 0) return PANEL.ct[uid.slice(3)] || null;
+      return PANEL.atlas[uid] || null;
+    }
+    function counterpartOf(uid) {
+      var ck = conceptOf(uid);
+      if (!ck) return null;
+      if (uid.indexOf('ct:') === 0) {
+        var found = null;
+        Object.keys(PANEL.atlas).forEach(function (f) {
+          if (!found && PANEL.atlas[f] === ck && meta.structures[f]) found = f;
+        });
+        return found;
+      }
+      var ctid = null;
+      Object.keys(PANEL.ct).forEach(function (id) {
+        if (!ctid && PANEL.ct[id] === ck) ctid = id;
+      });
+      return ctid && meta.structures['ct:' + ctid] ? 'ct:' + ctid : null;
+    }
+    function select(uid, frame) {
+      selected = uid;
+      panelOpen = false;
+      if (!uid) { soloKey = null; ghost = false; framedExtent = 0; }
+      if (uid && frame) ghost = true;
+      if (uid) {
+        var e = meta.structures[uid];
+        if (e && !sysVisible[e.sys]) {
+          sysVisible[e.sys] = true;
+          buildChips();
+        }
+        if (e && e.src === 'totalseg' && !ctOn) {
+          ctOn = true;
+          buildChips();
+        }
+      }
+      paintAll();
+      renderPicked();
+      if (uid && frame) frameStructure(uid);
+      if (uid) lodTimer = 0;
+    }
+    function fmtCm(v) { return String(Math.round(v * 10) / 10); }
+    function sizeStr(bb) {
+      if (!bb) return '';
+      return fmtCm((bb[1][0] - bb[0][0]) / 10) + ' × ' + fmtCm((bb[1][1] - bb[0][1]) / 10) +
+        ' × ' + fmtCm((bb[1][2] - bb[0][2]) / 10) + ' cm';
+    }
+    function aroundStructs(uid) {
+      var e = meta.structures[uid];
+      var out = [];
+      var ck = conceptOf(uid);
+      if (ck) {
+        Object.keys(PANEL.atlas).forEach(function (f) {
+          if (f !== uid && PANEL.atlas[f] === ck && meta.structures[f] && out.indexOf(f) < 0) out.push(f);
+        });
+        Object.keys(PANEL.ct).forEach(function (id) {
+          var u2 = 'ct:' + id;
+          if (u2 !== uid && PANEL.ct[id] === ck && meta.structures[u2] && out.indexOf(u2) < 0) out.push(u2);
+        });
+      }
+      if (e.parentFma) {
+        Object.keys(meta.structures).forEach(function (f) {
+          var s2 = meta.structures[f];
+          if (f !== uid && s2.parentFma === e.parentFma && out.indexOf(f) < 0) out.push(f);
+        });
+        Object.keys(meta.structures).forEach(function (f) {
+          if (meta.structures[f].fma === e.parentFma && out.indexOf(f) < 0) out.unshift(f);
+        });
+      }
+      if (out.length < 4 && e.c) {
+        var scored = [];
+        Object.keys(meta.structures).forEach(function (f) {
+          if (f === uid || out.indexOf(f) >= 0) return;
+          var s2 = meta.structures[f];
+          if (!s2.c) return;
+          var dx = s2.c[0] - e.c[0], dy = s2.c[1] - e.c[1], dz = s2.c[2] - e.c[2];
+          var d = Math.sqrt(dx * dx + dy * dy + dz * dz);
+          if (d < 160) scored.push([d, f]);
+        });
+        scored.sort(function (a, b) { return a[0] - b[0]; });
+        scored.slice(0, 6 - out.length).forEach(function (x) { out.push(x[1]); });
+      }
+      return out.slice(0, 6);
+    }
+    function ensureDefs(cb) {
+      if (window.BODY3D_UNI_DEFS) { defsLoaded = true; if (cb) cb(); return; }
+      if (defsLoading) { if (cb) cb(); return; }
+      defsLoading = true;
+      loadScript(ASSET + 'body3d-unified-defs.js').then(function () {
+        defsLoaded = true; defsLoading = false; if (cb) cb();
+      }).catch(function () { defsLoading = false; if (cb) cb(); });
+    }
+    function renderPicked() {
+      if (!selected || !meta.structures[selected]) {
+        pickedEl.innerHTML = '<p class="b3-prompt">' + pick(UI.pickPrompt) + '</p>';
+        return;
+      }
+      var uid = selected;
+      var e = meta.structures[uid];
+      var sys = sysById[e.sys];
+      var sub = structSubName(e);
+      var ck = conceptOf(uid);
+      var deep = ck ? PANEL.deep[ck] : null;
+      var desc = '';
+      if (e.parent) desc = pick(UI.partOf).replace('{p}', parentName(e));
+      else desc = pick(UI.descSys).replace('{s}', pick(sys.names));
+      var one = deep ? pick(deep.one) : desc;
+      var srcName = UI.srcNames[e.src] || e.src || '';
+      var stats = '';
+      var sz = sizeStr(e.bb);
+      if (sz) stats += '<span><b>' + pick(UI.lblSize) + '</b> ' + sz + '</span>';
+      if (deep && deep.weight) stats += '<span><b>' + pick(UI.lblWeight) + '</b> ' + deep.weight + '</span>';
+      var place = parentName(e) || pick(sys.names);
+      if (place) stats += '<span><b>' + pick(UI.lblPlace) + '</b> ' + escapeHtml(place) + '</span>';
+      if (e.src === 'totalseg' && e.layers && e.layers.length) {
+        stats += '<span><b>' + pick(UI.secSlice) + '</b> ' +
+          pick(UI.placeLayers).replace('{a}', Math.min.apply(null, e.layers) + 1)
+            .replace('{b}', Math.max.apply(null, e.layers) + 1) + '</span>';
+      }
+      var counter = counterpartOf(uid);
+      var sl = ck ? PANEL.slice[ck] : null;
+      var around = aroundStructs(uid);
+      var zaDef = (e.src === 'zanatomy' && window.BODY3D_UNI_DEFS && window.BODY3D_UNI_DEFS[uid]) || '';
+      var deepHtml = '';
+      if (deep) {
+        deepHtml =
+          '<div class="b3-psec">' + pick(UI.secMech) + '</div><p>' + pick(deep.mech) + '</p>' +
+          (sl ? '<div class="b3-psec">' + pick(UI.secSlice) + '</div><p>' + pick(UI.sliceLineAtlas)
+            .replace('{d1}', sl.depthMin.toFixed(1)).replace('{d2}', sl.depthMax.toFixed(1))
+            .replace('{a}', sl.layerMin).replace('{b}', sl.layerMax) + '</p>' : '') +
+          (around.length ? '<div class="b3-psec">' + pick(UI.secAround) + '</div><div class="b3-pchips">' +
+            around.map(function (f) {
+              return '<button type="button" class="b3-pchip" data-k="' + escapeHtml(f) + '">' + escapeHtml(structName(meta.structures[f])) + '</button>';
+            }).join('') + '</div>' : '') +
+          '<div class="b3-psec">' + pick(UI.secView) + '</div><p>' + pick(deep.view) + '</p>' +
+          ((deep.cond && deep.cond.length) ? '<div class="b3-psec">' + pick(UI.secCond) + '</div><div class="b3-pcond">' +
+            deep.cond.map(function (cd) {
+              return '<a href="index.html?region=' + deep.region + '">' + pick(cd) + '</a>';
+            }).join('') + '</div>' : '');
+      } else if (around.length) {
+        deepHtml = '<div class="b3-psec">' + pick(UI.secAround) + '</div><div class="b3-pchips">' +
+          around.map(function (f) {
+            return '<button type="button" class="b3-pchip" data-k="' + escapeHtml(f) + '">' + escapeHtml(structName(meta.structures[f])) + '</button>';
+          }).join('') + '</div>';
+      }
+      if (zaDef) {
+        deepHtml += '<div class="b3-psec">' + pick(UI.secDef) + '</div><p>' + escapeHtml(zaDef) + '</p>';
+      }
+      pickedEl.innerHTML =
+        '<button type="button" class="b3-pclose" id="b3clear">' + pick(UI.close) + '</button>' +
+        '<div class="b3-pname">' + escapeHtml(structName(e)) + '</div>' +
+        (sub ? '<div class="b3-psub">' + escapeHtml(sub) + '</div>' : '') +
+        (deep ? '<div class="b3-platin">' + escapeHtml(deep.latin) + '</div>' : '') +
+        '<div class="b3-psys"><span class="b3-dot" style="background:' + sys.color + '"></span>' +
+        escapeHtml(pick(sys.names)) + (e.fma ? ' ・ ' + escapeHtml(e.fma) : '') + ' ・ ' + escapeHtml(uid) + '</div>' +
+        '<p class="b3-pone">' + escapeHtml(one) + '</p>' +
+        (stats ? '<div class="b3-pstats">' + stats + '</div>' : '') +
+        '<p class="b3-psrc">' + pick(UI.srcPre) + escapeHtml(srcName) + '</p>' +
+        '<div class="b3-pbtns">' +
+        '<button type="button" class="b3-btn" id="b3solo">' + pick(UI.solo) + '</button>' +
+        '<button type="button" class="b3-btn" id="b3ghost">' + pick(UI.ghost) + '</button>' +
+        '<button type="button" class="b3-btn" id="b3clear2">' + pick(UI.clearSel) + '</button>' +
+        (counter ? '<button type="button" class="b3-btn" id="b3counter">' + pick(UI.viewCounter) + '</button>' : '') +
+        (sl ? '<a class="b3-btn" href="atlas.html?depth=' + ((sl.depthMin + sl.depthMax) / 2).toFixed(1) + '">' + pick(UI.viewSlicesBtn) + '</a>' : '') +
+        '</div>' +
+        (deepHtml ? '<div class="b3-pbtns" style="margin-top:8px"><button type="button" class="b3-btn" id="b3more">' +
+          (panelOpen ? pick(UI.less) : pick(UI.more)) + '</button></div>' +
+          '<div class="b3-pdeep" id="b3deep"' + (panelOpen ? '' : ' hidden') + '>' + deepHtml + '</div>' : '');
+      document.getElementById('b3clear').addEventListener('click', function () { select(null, false); });
+      document.getElementById('b3clear2').addEventListener('click', function () { select(null, false); });
+      document.getElementById('b3solo').addEventListener('click', function () {
+        soloKey = soloKey ? null : selected; paintAll();
+      });
+      document.getElementById('b3ghost').addEventListener('click', function () {
+        ghost = !ghost; paintAll();
+      });
+      if (counter) {
+        document.getElementById('b3counter').addEventListener('click', function () {
+          select(counter, true);
+        });
+      }
+      if (deepHtml) {
+        document.getElementById('b3more').addEventListener('click', function () {
+          panelOpen = !panelOpen; renderPicked();
+        });
+        pickedEl.querySelectorAll('.b3-pchip').forEach(function (b) {
+          b.addEventListener('click', function () { select(b.getAttribute('data-k'), true); });
+        });
+      }
+      if (e.src === 'zanatomy' && e.def && !zaDef) {
+        ensureDefs(function () { if (selected === uid) renderPicked(); });
+      }
+    }
+
+    /* ---------- chips / controls / search ---------- */
+    function buildChips() {
+      var h = '';
+      meta.systems.forEach(function (s2) {
+        h += '<button type="button" class="b3-chip" data-sys="' + s2.id + '" aria-pressed="' + sysVisible[s2.id] + '">' +
+          '<span class="b3-dot" style="background:' + s2.color + '"></span>' + escapeHtml(pick(s2.names)) +
+          ' <span class="b3-cnt">' + s2.count + '</span></button>';
+      });
+      h += '<button type="button" class="b3-chip b3-ctchip" id="b3ctchip" aria-pressed="' + ctOn + '">' +
+        '<span class="b3-dot" style="background:#0b7285"></span>' + pick(UI.ctChip) +
+        ' <span class="b3-cnt">91</span></button>';
+      chipsEl.innerHTML = h;
+      chipsEl.querySelectorAll('[data-sys]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var id = b.getAttribute('data-sys');
+          sysVisible[id] = !sysVisible[id];
+          b.setAttribute('aria-pressed', sysVisible[id]);
+          var st = meshes[id];
+          if (st && st[st.cur]) st[st.cur].forEach(function (m) { m.visible = sysVisible[id]; });
+          updateOpaLabel();
+          requestRender();
+        });
+      });
+      document.getElementById('b3ctchip').addEventListener('click', function () {
+        ctOn = !ctOn;
+        this.setAttribute('aria-pressed', ctOn);
+        paintAll();
+      });
+      updateOpaLabel();
+    }
+    function opaTargetSys() {
+      if (selected && meta.structures[selected]) return meta.structures[selected].sys;
+      return sysById.skin ? 'skin' : meta.systems[0].id;
+    }
+    function updateOpaLabel() {
+      if (!meta) return;
+      var t = opaTargetSys();
+      opaLbl.textContent = pick(UI.opacity) + '（' + pick(sysById[t].names) + '）';
+      opaEl.value = Math.round(sysOpacity[t] * 100);
+    }
+    opaEl.addEventListener('input', function () {
+      var t = opaTargetSys();
+      sysOpacity[t] = opaEl.value / 100;
+      paintSystem(t);
+      requestRender();
+    });
+    explodeEl.addEventListener('input', function () {
+      explode = explodeEl.value / 100;
+      U.uExplode.value = explode * EXPLODE_MAX;
+      lastInteract = performance.now();
+      requestRender();
+    });
+    document.getElementById('b3modes').querySelectorAll('[data-m]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        explodeMode = b.getAttribute('data-m');
+        document.getElementById('b3modes').querySelectorAll('[data-m]').forEach(function (x) {
+          x.classList.toggle('on', x === b);
+        });
+        applyExplodeMix();
+        requestRender();
+      });
+    });
+    onlySysEl.addEventListener('click', function () {
+      onlySys = !onlySys;
+      onlySysEl.setAttribute('aria-pressed', onlySys);
+      applyExplodeMix();
+      requestRender();
+    });
+    var searchTimer = null;
+    qEl.addEventListener('input', function () {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(runSearch, 160);
+    });
+    function runSearch() {
+      var q = qEl.value.trim().toLowerCase();
+      if (!q) { resEl.innerHTML = ''; return; }
+      var hits = [];
+      Object.keys(meta.structures).forEach(function (uid) {
+        var e = meta.structures[uid];
+        if (!sysVisible[e.sys]) return;
+        var hit = uid.toLowerCase() === q ||
+          (e.en && e.en.toLowerCase().indexOf(q) >= 0) ||
+          (e.ja && e.ja.indexOf(q) >= 0) ||
+          (e.fma && e.fma.toLowerCase() === q) ||
+          (e.names && Object.keys(e.names).some(function (lg) {
+            return e.names[lg] && e.names[lg].toLowerCase().indexOf(q) >= 0;
+          }));
+        if (hit) hits.push(uid);
+      });
+      hits.sort(function (a, b) { return structName(meta.structures[a]) < structName(meta.structures[b]) ? -1 : 1; });
+      if (!hits.length) {
+        resEl.innerHTML = '<p class="b3-prompt">' + pick(UI.noResults) + '</p>';
+        return;
+      }
+      var h = '';
+      hits.slice(0, 150).forEach(function (uid) {
+        var e = meta.structures[uid];
+        h += '<button type="button" class="b3-res" data-k="' + escapeHtml(uid) + '">' +
+          '<span class="b3-dot" style="background:' + sysById[e.sys].color + '"></span>' +
+          escapeHtml(structName(e)) + '</button>';
+      });
+      if (hits.length > 150) h += '<p class="b3-prompt">' + hits.length + '</p>';
+      resEl.innerHTML = h;
+      resEl.querySelectorAll('[data-k]').forEach(function (b) {
+        b.addEventListener('click', function () { select(b.getAttribute('data-k'), true); });
+      });
+    }
+
+    /* ---------- render loop ---------- */
+    var rafId = null, lastFrameT = 0, fpsCount = 0, fpsShown = 0;
+    var vel = { theta: 0, phi: 0 };
+    var inView = true, pageVisible = !document.hidden;
+    var AUTO_SPEED = 0.1745;
+    var lastInteract = performance.now(), lastLoopT = 0;
+    var pointers = new Map();
+    function loop(t) {
+      rafId = requestAnimationFrame(loop);
+      var dt = lastLoopT ? Math.min(t - lastLoopT, 100) : 16;
+      lastLoopT = t;
+      var moving = false;
+      if (!selected && !camAnim && pointers.size === 0 && t - lastInteract > 4000) {
+        cam.theta += AUTO_SPEED * dt / 1000;
+        moving = true;
+      }
+      if (camAnim) {
+        var p = Math.min((t - camAnim.t0) / camAnim.dur, 1);
+        var e2 = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+        cam.target.lerpVectors(camAnim.from.target, camAnim.to.target, e2);
+        cam.radius = camAnim.from.radius + (camAnim.to.radius - camAnim.from.radius) * e2;
+        cam.theta = camAnim.from.theta + (camAnim.to.theta - camAnim.from.theta) * e2;
+        cam.phi = camAnim.from.phi + (camAnim.to.phi - camAnim.from.phi) * e2;
+        if (p >= 1) camAnim = null; else moving = true;
+      }
+      if (Math.abs(vel.theta) > 0.00002 || Math.abs(vel.phi) > 0.00002) {
+        cam.theta += vel.theta; cam.phi += vel.phi;
+        cam.phi = Math.max(0.08, Math.min(Math.PI - 0.08, cam.phi));
+        vel.theta *= 0.93; vel.phi *= 0.93;
+        moving = true;
+      }
+      applyCam();
+      maybeLod();
+      renderer.render(scene, camera);
+      fpsCount++;
+      if (t - lastFrameT >= 1000) { fpsShown = fpsCount; fpsCount = 0; lastFrameT = t; }
+      if (!moving && !camAnim && !pointers.size && selected) stopLoop();
+    }
+    function startLoop() {
+      if (rafId == null && inView && pageVisible && cam) {
+        lastFrameT = performance.now();
+        lastLoopT = 0;
+        rafId = requestAnimationFrame(loop);
+      }
+    }
+    function stopLoop() {
+      if (rafId != null) { cancelAnimationFrame(rafId); rafId = null; }
+      applyCam();
+      if (cam) renderer.render(scene, camera);
+    }
+    function requestRender() { startLoop(); }
+    document.addEventListener('visibilitychange', function () {
+      pageVisible = !document.hidden;
+      if (pageVisible) startLoop(); else stopLoop();
+    });
+    if (window.IntersectionObserver) {
+      new IntersectionObserver(function (en) {
+        inView = en[0].isIntersecting;
+        if (inView) startLoop(); else stopLoop();
+      }, { threshold: 0.02 }).observe(stageEl);
+    }
+
+    /* ---------- controls ---------- */
+    var lastPinch = 0, downInfo = null;
+    function clampTarget() {
+      if (!bodyBB) return;
+      var m = 160;
+      cam.target.x = Math.max(bodyBB[0][0] - m, Math.min(bodyBB[1][0] + m, cam.target.x));
+      cam.target.y = Math.max(bodyBB[0][1] - m, Math.min(bodyBB[1][1] + m, cam.target.y));
+      cam.target.z = Math.max(bodyBB[0][2] - m, Math.min(bodyBB[1][2] + m, cam.target.z));
+    }
+    canvas.style.touchAction = 'none';
+    canvas.addEventListener('pointerdown', function (ev) {
+      lastInteract = performance.now();
+      canvas.setPointerCapture(ev.pointerId);
+      pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+      if (pointers.size === 1) {
+        downInfo = { x: ev.clientX, y: ev.clientY, t: performance.now(), button: ev.button };
+        vel.theta = 0; vel.phi = 0;
+      }
+      camAnim = null;
+      startLoop();
+    });
+    canvas.addEventListener('pointermove', function (ev) {
+      if (!pointers.has(ev.pointerId) || !cam) return;
+      lastInteract = performance.now();
+      var prev = pointers.get(ev.pointerId);
+      var dx = ev.clientX - prev.x, dy = ev.clientY - prev.y;
+      pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+      if (pointers.size === 1) {
+        if (ev.buttons === 2 || ev.shiftKey) {
+          panBy(dx, dy);
+        } else {
+          var k = 0.0052;
+          cam.theta -= dx * k; cam.phi -= dy * k;
+          cam.phi = Math.max(0.08, Math.min(Math.PI - 0.08, cam.phi));
+          vel.theta = -dx * k; vel.phi = -dy * k;
+        }
+      } else if (pointers.size === 2) {
+        var pts = Array.from(pointers.values());
+        var d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        if (lastPinch > 0) {
+          cam.radius = clampRadius(cam.radius * (lastPinch / d));
+          panBy(dx / 2, dy / 2);
+        }
+        lastPinch = d;
+        vel.theta = 0; vel.phi = 0;
+      }
+      requestRender();
+    });
+    function panBy(dx, dy) {
+      var s = cam.radius * 0.0016;
+      var right = new THREE.Vector3().setFromMatrixColumn(camera.matrix, 0);
+      var up = new THREE.Vector3().setFromMatrixColumn(camera.matrix, 1);
+      cam.target.addScaledVector(right, -dx * s).addScaledVector(up, dy * s);
+      clampTarget();
+    }
+    function endPointer(ev) {
+      var wasTap = false;
+      if (downInfo && pointers.size === 1) {
+        var moved = Math.hypot(ev.clientX - downInfo.x, ev.clientY - downInfo.y);
+        wasTap = moved < 7 && performance.now() - downInfo.t < 450 && downInfo.button === 0;
+      }
+      pointers.delete(ev.pointerId);
+      if (pointers.size < 2) lastPinch = 0;
+      if (pointers.size === 0) {
+        downInfo = null;
+        if (wasTap) pickAt(ev.clientX, ev.clientY);
+        startLoop();
+      }
+    }
+    canvas.addEventListener('pointerup', endPointer);
+    canvas.addEventListener('pointercancel', endPointer);
+    canvas.addEventListener('contextmenu', function (ev) { ev.preventDefault(); });
+    canvas.addEventListener('wheel', function (ev) {
+      if (!cam) return;
+      lastInteract = performance.now();
+      ev.preventDefault();
+      cam.radius = clampRadius(cam.radius * (ev.deltaY > 0 ? 1.12 : 0.89));
+      requestRender();
+    }, { passive: false });
+    canvas.addEventListener('dblclick', function () { resetView(); });
+
+    function pickAt(clientX, clientY) {
+      if (!cam) return;
+      var rect = canvas.getBoundingClientRect();
+      var w = renderer.domElement.width, h = renderer.domElement.height;
+      if (!pickRT || pickRT.width !== w || pickRT.height !== h) {
+        if (pickRT) pickRT.dispose();
+        pickRT = new THREE.WebGLRenderTarget(w, h);
+      }
+      var col = Math.floor((clientX - rect.left) / rect.width * w);
+      var rowTop = Math.floor((clientY - rect.top) / rect.height * h);
+      applyCam();
+      var gated = [];
+      if (onlySys && explode > 0) {
+        var selSys = selected && meta.structures[selected] ? meta.structures[selected].sys : null;
+        Object.keys(meshes).forEach(function (sysid) {
+          if (selSys && sysid !== selSys) {
+            var st = meshes[sysid];
+            (st[st.cur] || []).forEach(function (m) {
+              if (m.visible) { gated.push(m); m.visible = false; }
+            });
+          }
+        });
+      }
+      scene.overrideMaterial = idMat;
+      renderer.setRenderTarget(pickRT);
+      renderer.render(scene, camera);
+      renderer.readRenderTargetPixels(pickRT, col, h - 1 - rowTop, 1, 1, pickBuf);
+      renderer.setRenderTarget(null);
+      scene.overrideMaterial = null;
+      gated.forEach(function (m) { m.visible = true; });
+      requestRender();
+      var sid = pickBuf[0] + pickBuf[1] * 256 + pickBuf[2] * 65536 - 1;
+      if (sid >= 0 && bySid[sid]) select(bySid[sid], false);
+    }
+
+    /* ---------- reset / fullscreen ---------- */
+    function resetView() {
+      soloKey = null; ghost = false;
+      explode = 0; explodeEl.value = 0; U.uExplode.value = 0;
+      framedExtent = 0;
+      paintAll();
+      animateCam(home.target.clone(), home.radius, home.theta, home.phi);
+    }
+    document.getElementById('b3reset').addEventListener('click', resetView);
+    var fsLayer = document.getElementById('fsLayer');
+    var guard = null, inFs = false;
+    function openFs() {
+      if (inFs) return;
+      inFs = true;
+      fsLayer.classList.add('open');
+      fsLayer.appendChild(stageEl);
+      stageEl.classList.add('infs');
+      stageEl.appendChild(dockEl);
+      stageEl.appendChild(pickedEl);
+      stageEl.appendChild(searchWrap);
+      if (window.LayerFSGuard) guard = window.LayerFSGuard.lock(fsLayer, { onReset: resetView });
+      try { if (fsLayer.requestFullscreen) fsLayer.requestFullscreen().catch(function () {}); } catch (e) {}
+      setTimeout(resize, 60);
+    }
+    function closeFs() {
+      if (!inFs) return;
+      inFs = false;
+      if (guard) { guard.unlock(); guard = null; }
+      if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
+      fsLayer.classList.remove('open');
+      stageEl.classList.remove('infs');
+      stageEl.classList.remove('dockhide');
+      app.appendChild(stageEl);
+      app.appendChild(dockEl);
+      app.appendChild(pickedEl);
+      app.appendChild(searchWrap);
+      setTimeout(resize, 60);
+    }
+    document.getElementById('b3fs').addEventListener('click', openFs);
+    document.getElementById('b3fsclose').addEventListener('click', closeFs);
+    document.getElementById('b3dockbtn').addEventListener('click', function () {
+      stageEl.classList.toggle('dockhide');
+      setTimeout(resize, 30);
+    });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && inFs) closeFs(); });
+    document.addEventListener('fullscreenchange', function () {
+      if (!document.fullscreenElement && inFs) closeFs();
+      resize();
+    });
+    window.addEventListener('resize', resize);
+
+    /* ---------- language ---------- */
+    window.__uniSetLang = function (lg) {
+      LANG = lg;
+      document.querySelectorAll('#app .b3-switch a')[0].textContent = pick(UI.viewSlices);
+      document.querySelectorAll('#app .b3-switch a')[1].textContent = pick(UI.view3d);
+      document.getElementById('b3reset').textContent = pick(UI.reset);
+      document.getElementById('b3fs').textContent = pick(UI.fullscreen);
+      document.getElementById('b3fsclose').textContent = pick(UI.close);
+      document.getElementById('b3dockbtn').textContent = pick(UI.dockBtn);
+      document.getElementById('b3hint').textContent = pick(UI.hint);
+      document.getElementById('b3syslbl').textContent = pick(UI.systems);
+      qEl.placeholder = pick(UI.searchPh);
+      explodeEl.parentNode.querySelector('span').textContent = pick(UI.explode);
+      document.querySelectorAll('#b3modes [data-m]').forEach(function (b) {
+        var m = b.getAttribute('data-m');
+        b.textContent = pick(m === 'all' ? UI.modeAll : m === 'region' ? UI.modeRegion : UI.modeSystem);
+      });
+      onlySysEl.textContent = pick(UI.onlySys);
+      document.querySelector('.b3-sellbl').textContent = pick(UI.searchLbl);
+      if (meta) {
+        buildChips(); renderPicked();
+        countEl.textContent = pick(UI.countLine).replace('{n}', meta.total.toLocaleString());
+      }
+    };
+    window.__body3dSetLang = window.__uniSetLang;
+
+    /* ---------- boot sequence ---------- */
+    function start(wantStruct) {
+      loadEl.style.display = 'flex';
+      loadEl.textContent = pick(UI.loading);
+      loadScript(ASSET + 'body3d-unified-meta.js').then(function () {
+        meta = window.BODY3D_UNI_META;
+        if (!meta) throw new Error('no meta');
+        sysById = {};
+        meta.systems.forEach(function (s2) {
+          sysById[s2.id] = s2;
+          sysVisible[s2.id] = true;
+          sysOpacity[s2.id] = s2.id === 'skin' ? 0.3 : 1;
+          sysStructs[s2.id] = [];
+          meshes[s2.id] = { lo: [], hi: null, cur: 'lo', loadingHi: false };
+        });
+        bySid = [];
+        Object.keys(meta.structures).forEach(function (uid) {
+          var e = meta.structures[uid];
+          bySid[e.sid] = uid;
+          if (sysStructs[e.sys]) sysStructs[e.sys].push(uid);
+        });
+        bodyBB = meta.body.bb;
+        var cy = (bodyBB[0][1] + bodyBB[1][1]) / 2;
+        home = {
+          target: new THREE.Vector3((bodyBB[0][0] + bodyBB[1][0]) / 2, cy, (bodyBB[0][2] + bodyBB[1][2]) / 2),
+          radius: (bodyBB[1][1] - bodyBB[0][1]) * 1.72, theta: 0, phi: 1.42
+        };
+        cam = { target: home.target.clone(), radius: home.radius, theta: home.theta, phi: home.phi };
+        buildChips(); renderPicked();
+        countEl.textContent = pick(UI.countLine).replace('{n}', meta.total.toLocaleString());
+        var queue = meta.systems.map(function (s2) { return s2.id; });
+        queue.sort(function (a, b) { return (a === 'skin' ? 1 : 0) - (b === 'skin' ? 1 : 0); });
+        var idx = 0;
+        function next() {
+          if (idx >= queue.length) {
+            loadEl.style.display = 'none';
+            paintAll();
+            if (wantStruct) {
+              var uid = meta.structures[wantStruct] ? wantStruct
+                : (meta.structures['ct:' + wantStruct] ? 'ct:' + wantStruct : null);
+              if (uid) select(uid, true);
+            }
+            requestRender();
+            return;
+          }
+          var sysid = queue[idx++];
+          loadEl.textContent = pick(UI.loading) + ' ' + pick(sysById[sysid].names);
+          loadLod(sysid, 'lo', function () { resize(); next(); });
+        }
+        next();
+      }).catch(function () {
+        loadEl.textContent = pick(UI.errLoad);
+      });
+    }
+
+    var params = new URLSearchParams(location.search);
+    resize();
+    start(params.get('s'));
+
+    window.__uni = {
+      select: select,
+      setExplode: function (v) {
+        explode = v; explodeEl.value = Math.round(v * 100);
+        U.uExplode.value = v * EXPLODE_MAX; requestRender();
+      },
+      setMode: function (m) {
+        explodeMode = m; applyExplodeMix(); requestRender();
+      },
+      setCt: function (on) {
+        ctOn = !!on; buildChips(); paintAll();
+      },
+      resetView: resetView,
+      openFs: openFs, closeFs: closeFs,
+      fps: function () { return fpsShown; },
+      cam: function () {
+        return cam ? { radius: cam.radius, theta: cam.theta, phi: cam.phi,
+          target: [cam.target.x, cam.target.y, cam.target.z],
+          minRadius: minRadius(), near: camera.near } : null;
+      },
+      counts: function () {
+        var tris = 0;
+        Object.keys(meshes).forEach(function (s2) {
+          var st = meshes[s2];
+          (st[st.cur] || []).forEach(function (m) { tris += m.geometry.index.count / 3; });
+        });
+        return { structures: meta ? meta.total : 0, tris: tris,
+          calls: renderer.info.render.calls,
+          lods: Object.keys(meshes).map(function (s2) { return s2 + ':' + meshes[s2].cur; }).join(' ') };
+      },
+      state: function () {
+        return { selected: selected, soloKey: soloKey, ghost: ghost, explode: explode,
+          mode: explodeMode, onlySys: onlySys, ctOn: ctOn, inFs: inFs };
+      },
+      loaded: function () { return loadEl.style.display === 'none'; }
+    };
+  }
+  return { boot: boot, UI: UI, storedLang: storedLang };
+})();

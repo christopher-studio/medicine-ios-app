@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script src="/native-shell.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人体の内側 3D | お薬ガイド MEDICINE</title>
+<meta name="description" content="全身アトラスは統合3Dビューア（人体の内側）に統合されました。">
+<script>
+  // The full-body atlas now lives inside the unified viewer (one body:
+  // atlas + real CT + Z-Anatomy). Preserve the query string (?s=…) so
+  // deep links keep landing on the same structure.
+  location.replace('body3d.html' + location.search + location.hash);
+</script>
+</head>
+<body>
+<p><a href="body3d.html">人体の内側 3D（統合ビューア）へ移動します</a></p>
+<script src="data-foundation.js"></script>
+</body>
+</html>
