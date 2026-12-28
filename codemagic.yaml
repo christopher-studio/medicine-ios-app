@@ -34,7 +34,16 @@
 # Goal of this workflow: prove the iOS build passes end-to-end WITHOUT
 # code signing (the GitHub Actions macOS runners kept failing on
 # capacity). Web assets are committed under ios/App/App/public, so no
-# Capacitor sync step is needed before the Xcode build — but `npm ci`
+# Capacitor sync step is needed before the Xcode build. NOTE: that
+# sentence was an unverified assumption until build #4 (2026-12-27)
+# failed in "Build signed IPA for App Store" with `The file "public"
+# couldn't be opened because there is no such file`: public/ was in
+# .gitignore, the R4 transport set was built from tracked files, and
+# the folder had never reached GitHub (verified 2026-12-27 via the
+# git-trees API: 0 public entries). The 989 public files were uploaded
+# afterwards, the root .gitignore entry was removed, and every
+# workflow below now starts with a guard step that fails fast if
+# public/ or the shared scheme is missing from the checkout. `npm ci`
 # IS required: ios/App/Podfile require_relative's
 # node_modules/@capacitor/ios/scripts/pods_helpers and every Capacitor
 # pod is path-based into node_modules, which is gitignored and absent
@@ -53,6 +62,11 @@ workflows:
           include: true
           source: true
     scripts:
+      - name: Verify web assets and shared scheme are in the checkout
+        script: |
+          test -f ios/App/App/public/index.html || { echo "FATAL: ios/App/App/public is missing from the checkout. The Xcode project references it as a folder in Resources; without it xcodebuild fails deep in the build (build #4, 2026-12-27). Web assets must be uploaded to this repo — check .gitignore has no public entry."; exit 1; }
+          test -f ios/App/App.xcodeproj/xcshareddata/xcschemes/App.xcscheme || { echo "FATAL: shared scheme App.xcscheme is missing from the checkout; xcodebuild -scheme App cannot run without it."; exit 1; }
+          echo "public files in checkout: $(find ios/App/App/public -type f | wc -l)"
       - name: Install Node dependencies (Podfile reads node_modules)
         script: |
           npm ci
@@ -61,6 +75,7 @@ workflows:
           cd ios/App && pod install
       - name: Build unsigned (no code signing)
         script: |
+          set -o pipefail
           cd ios/App
           xcodebuild build \
             -workspace App.xcworkspace \
@@ -105,6 +120,11 @@ workflows:
         APP_STORE_APP_ID: "6852680026"
         APP_BUNDLE_ID: io.github.christopherstudio.medicine
     scripts:
+      - name: Verify web assets and shared scheme are in the checkout
+        script: |
+          test -f ios/App/App/public/index.html || { echo "FATAL: ios/App/App/public is missing from the checkout. The Xcode project references it as a folder in Resources; without it build-ipa fails with 'The file \"public\" couldn't be opened' (build #4, 2026-12-27). Web assets must be uploaded to this repo — check .gitignore has no public entry."; exit 1; }
+          test -f ios/App/App.xcodeproj/xcshareddata/xcschemes/App.xcscheme || { echo "FATAL: shared scheme App.xcscheme is missing from the checkout; build-ipa cannot run without it."; exit 1; }
+          echo "public files in checkout: $(find ios/App/App/public -type f | wc -l)"
       - name: Install Node dependencies (Podfile reads node_modules)
         script: |
           npm ci

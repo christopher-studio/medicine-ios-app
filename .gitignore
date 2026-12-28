@@ -1,5 +1,11 @@
 node_modules/
 www/
-ios/App/App/public/
+# ios/App/App/public/ is NOT ignored here on purpose: the Xcode project
+# references it as a folder in Resources, so it must be present in the
+# repo checkout. It was ignored until 2026-12-27, which is why the R4
+# transport set (built from tracked files) never contained it and
+# Codemagic build #4 failed with: The file "public" couldn't be opened
+# because there is no such file. (ios/.gitignore still lists it as a
+# Capacitor-stock entry; web-UI uploads are unaffected by gitignore.)
 *.log
 .DS_Store
