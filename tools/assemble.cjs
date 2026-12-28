@@ -19,12 +19,38 @@
  *      to the guide home.
  *   2. The standalone transform (tools/standalone-transform.cjs):
  *      cross-room links removed, portal returns rewired to the guide
- *      home, Google Fonts replaced with the bundled fonts.
+ *      home, Google Fonts replaced with the bundled fonts, and the
+ *      STUDIO account snippet (Firebase sync) cut — the app collects
+ *      no data; see the transform's header note 6. The "use as an
+ *      app" home-screen guide (LayerAppInstall) is also cut — inside
+ *      the native app it is meaningless; see header note 7. The
+ *      web-premise audit cuts (2026-12-28) also land here: the
+ *      PAGE-REPORT Google-Form snippet is cut (its hidden detail-id
+ *      consumers rewired to a data-med-id stamp), the memo Print
+ *      button is cut, the web icon-picker dead files are dropped,
+ *      PWA link tags are cut, the emergency-card hint is reworded
+ *      for the app in 10 languages, the emergency link loses its
+ *      target="_blank", and pull-to-refresh is reworded from
+ *      "update" to "reload" in 10 languages; see the transform's
+ *      header notes 8–14.
  *   3. The native shell (native/native-shell.js) injected into every
  *      HTML page, and the data-foundation display module
  *      (native/data-foundation.js) into the guide pages.
  *   4. The data foundation build (tools/data-foundation.cjs):
  *      data-version.json + record-meta.json inside medicine-guide/.
+ *   5. The OTA data-update module (tools/inject-data-update.cjs):
+ *      native/data-update.js into medicine-guide/, loaded right
+ *      after the native shell, plus the static data-tag rewrite.
+ *   6. The pre-launch support modules (tools/inject-prelaunch.cjs):
+ *      report-error.js / crash-log.js / appearance.js into
+ *      medicine-guide/ (approved 2026-12-27, wired 2026-12-27).
+ *   7. The alternate-icon picker + unlock points
+ *      (tools/inject-app-icon.cjs): app-icon.js / icon-points.js
+ *      into medicine-guide/ (approved 2026-12-27, wired 2026-12-27).
+ *      All script injection (steps 3, 6, 7) judges presence on
+ *      comment-stripped HTML with a real-tag match and inserts
+ *      before the LAST </body>: snippet documentation comments
+ *      carry tags and a literal "</body>" as prose.
  *
  * Additions live under bundle/additions/ in this repo and are copied
  * verbatim; their sizes are recorded in bundle/additions.json.
@@ -42,6 +68,7 @@ const { applyStandaloneTransform } = require('./standalone-transform.cjs');
 const { buildDataFoundation } = require('./data-foundation.cjs');
 const { buildAppExtras } = require('./app-extras.cjs');
 const { injectNativeShell } = require('./inject-native-shell.cjs');
+const { injectDataUpdate } = require('./inject-data-update.cjs');
 
 const root = path.join(__dirname, '..');
 
@@ -150,6 +177,12 @@ console.log('standalone transform: ' + transformReport.pages.length + ' pages ch
 const shell = injectNativeShell(outDir, path.join(root, 'native', 'native-shell.js'));
 console.log('native shell: ' + JSON.stringify(shell));
 
+// OTA data-update module: must land right after the native shell in
+// every guide page (it intercepts the data reads that follow), so it
+// runs after injectNativeShell and before the app modules below.
+const dataUpdate = injectDataUpdate(outDir);
+console.log('data update: ' + JSON.stringify(dataUpdate));
+
 const appModules = ['data-foundation.js', 'safety-info.js', 'disclaimer.js'];
 for (const m of appModules) {
   fs.copyFileSync(path.join(root, 'native', m), path.join(outDir, 'medicine-guide', m));
@@ -161,15 +194,39 @@ for (const entry of fs.readdirSync(path.join(outDir, 'medicine-guide'))) {
   let html = fs.readFileSync(p, 'utf8');
   let changed = false;
   for (const m of appModules) {
-    if (html.includes(m)) continue;
-    if (html.includes('</body>')) {
-      html = html.replace('</body>', '<script src="' + m + '"></script>\n</body>');
+    // Presence must mean a REAL <script src="m"> tag, and the
+    // insertion point is the LAST </body> in the file — the same
+    // rule inject-app-icon.cjs and inject-prelaunch.cjs use.
+    // Snippet documentation comments have carried module tags and
+    // a literal "</body>" as prose; the old includes()/replace()
+    // pair buried injected tags inside such a comment (found
+    // 2026-12-27 by the icon-switch lane).
+    const tagRe = new RegExp('<script[^>]*src="' + m.replace(/\./g, '\\.') + '"');
+    const liveHtml = html.replace(/<!--[\s\S]*?-->/g, '');
+    if (tagRe.test(liveHtml)) continue;
+    const at = html.lastIndexOf('</body>');
+    if (at >= 0) {
+      html = html.slice(0, at) + '<script src="' + m + '"></script>\n' + html.slice(at);
       changed = true;
     }
   }
   if (changed) { fs.writeFileSync(p, html); dfInjected++; }
 }
 console.log('app modules (' + appModules.join(', ') + ') injected into ' + dfInjected + ' pages');
+
+// --- pre-launch support modules (error report / crash log / appearance) --------
+// Wiring requested by tools/inject-prelaunch.cjs (2026-12-27 lane);
+// runs right after the app-modules block, as documented there.
+const { injectPrelaunch } = require('./inject-prelaunch.cjs');
+const prelaunch = injectPrelaunch(outDir);
+console.log('prelaunch modules: ' + JSON.stringify(prelaunch));
+
+// --- in-app alternate-icon picker + unlock points ------------------------------
+// Wiring requested by tools/inject-app-icon.cjs (2026-12-27 lane);
+// sits next to the injectPrelaunch wiring, as documented there.
+const { injectAppIcon } = require('./inject-app-icon.cjs');
+const appIcon = injectAppIcon(outDir);
+console.log('app-icon module: ' + JSON.stringify(appIcon));
 
 // --- data foundation build ---------------------------------------------------------
 const df = buildDataFoundation(outDir);
