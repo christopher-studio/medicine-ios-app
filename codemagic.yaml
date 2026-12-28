@@ -75,6 +75,15 @@ workflows:
           test -f ios/App/App/public/index.html || { echo "FATAL: ios/App/App/public is missing from the checkout. The Xcode project references it as a folder in Resources; without it xcodebuild fails deep in the build (build #4, 2026-12-27). Web assets must be uploaded to this repo — check .gitignore has no public entry."; exit 1; }
           test -f ios/App/App.xcodeproj/xcshareddata/xcschemes/App.xcscheme || { echo "FATAL: shared scheme App.xcscheme is missing from the checkout; xcodebuild -scheme App cannot run without it."; exit 1; }
           echo "public files in checkout: $(find ios/App/App/public -type f | wc -l)"
+          python3 - <<'PYEOF'
+          import plistlib, os, sys
+          with open('ios/App/App/Info.plist','rb') as f: pl = plistlib.load(f)
+          alts = pl.get('CFBundleIcons',{}).get('CFBundleAlternateIcons',{})
+          missing = [k for k in alts if not os.path.isfile('ios/App/App/Assets.xcassets/%s.appiconset/Contents.json' % k)]
+          if missing:
+              print('FATAL: Info.plist CFBundleAlternateIcons references asset catalogs missing from the checkout: %s. Apple rejects the delivery with ITMS-90895 and the build never appears in App Store Connect (builds #7/#8, 2026-12-28).' % missing); sys.exit(1)
+          print('alternate icons OK:', sorted(alts))
+          PYEOF
       - name: Install Node dependencies (Podfile reads node_modules)
         script: |
           npm ci
@@ -135,6 +144,15 @@ workflows:
           test -f ios/App/App/public/index.html || { echo "FATAL: ios/App/App/public is missing from the checkout. The Xcode project references it as a folder in Resources; without it build-ipa fails with 'The file \"public\" couldn't be opened' (build #4, 2026-12-27). Web assets must be uploaded to this repo — check .gitignore has no public entry."; exit 1; }
           test -f ios/App/App.xcodeproj/xcshareddata/xcschemes/App.xcscheme || { echo "FATAL: shared scheme App.xcscheme is missing from the checkout; build-ipa cannot run without it."; exit 1; }
           echo "public files in checkout: $(find ios/App/App/public -type f | wc -l)"
+          python3 - <<'PYEOF'
+          import plistlib, os, sys
+          with open('ios/App/App/Info.plist','rb') as f: pl = plistlib.load(f)
+          alts = pl.get('CFBundleIcons',{}).get('CFBundleAlternateIcons',{})
+          missing = [k for k in alts if not os.path.isfile('ios/App/App/Assets.xcassets/%s.appiconset/Contents.json' % k)]
+          if missing:
+              print('FATAL: Info.plist CFBundleAlternateIcons references asset catalogs missing from the checkout: %s. Apple rejects the delivery with ITMS-90895 and the build never appears in App Store Connect (builds #7/#8, 2026-12-28).' % missing); sys.exit(1)
+          print('alternate icons OK:', sorted(alts))
+          PYEOF
       - name: Install Node dependencies (Podfile reads node_modules)
         script: |
           npm ci
